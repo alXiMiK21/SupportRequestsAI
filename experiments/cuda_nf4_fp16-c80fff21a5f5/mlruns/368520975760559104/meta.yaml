@@ -1,0 +1,9 @@
+artifact_location: file:///content/drive/MyDrive/SupportRequestsAI/cuda_nf4_fp16-c80fff21a5f5/mlruns/368520975760559104
+creation_time: 1796062915370
+effective_trace_archival_retention: null
+experiment_id: '368520975760559104'
+last_update_time: 1796062915370
+lifecycle_stage: active
+name: iis_variant5_ticket_triage
+trace_location: null
+workspace: default

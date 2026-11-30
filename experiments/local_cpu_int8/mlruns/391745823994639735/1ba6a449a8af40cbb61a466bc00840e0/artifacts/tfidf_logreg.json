@@ -1,0 +1,182 @@
+[
+  {
+    "ticket_id": "ru-a-163",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.22548342997666632,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.16729578548745233,
+          "email": 0.0992161023021681,
+          "hardware": 0.14464679651844337,
+          "network": 0.22548342997666632,
+          "security": 0.2233986731771771,
+          "software": 0.1399592125380927
+        },
+        "priority": {
+          "critical": 0.04625776487177904,
+          "high": 0.19330991095974126,
+          "low": 0.37272881712414446,
+          "medium": 0.38770350704433515
+        }
+      }
+    },
+    "latency_s": 0.0021930459915893152
+  },
+  {
+    "ticket_id": "ru-a-161",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2997754391509236,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1565884615186884,
+          "email": 0.05356820854944057,
+          "hardware": 0.22170455905300177,
+          "network": 0.2997754391509236,
+          "security": 0.12765420562034535,
+          "software": 0.14070912610760025
+        },
+        "priority": {
+          "critical": 0.05974937431549117,
+          "high": 0.1829026842676878,
+          "low": 0.1191296484513463,
+          "medium": 0.6382182929654747
+        }
+      }
+    },
+    "latency_s": 0.0018599460017867386
+  },
+  {
+    "ticket_id": "ru-a-162",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.41423122871477835,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.08159762954546139,
+          "email": 0.08481613395594517,
+          "hardware": 0.11500774253957978,
+          "network": 0.41423122871477835,
+          "security": 0.06858016277150752,
+          "software": 0.2357671024727278
+        },
+        "priority": {
+          "critical": 0.04627837885525938,
+          "high": 0.7303435607609666,
+          "low": 0.08759968818080265,
+          "medium": 0.13577837220297131
+        }
+      }
+    },
+    "latency_s": 0.0017173289961647242
+  },
+  {
+    "ticket_id": "ru-a-176",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3302990283526798,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.13935735366570498,
+          "email": 0.0720592785241687,
+          "hardware": 0.08212039546272129,
+          "network": 0.3938514524947473,
+          "security": 0.16593039648041336,
+          "software": 0.14668112337224443
+        },
+        "priority": {
+          "critical": 0.2947168594003821,
+          "high": 0.3302990283526798,
+          "low": 0.08694437460886195,
+          "medium": 0.28803973763807617
+        }
+      }
+    },
+    "latency_s": 0.0017740379989845678
+  },
+  {
+    "ticket_id": "ru-a-164",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.31302807474745037,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.13753181813456006,
+          "email": 0.10370341421600206,
+          "hardware": 0.21824980990199566,
+          "network": 0.31302807474745037,
+          "security": 0.09230430319817681,
+          "software": 0.13518257980181506
+        },
+        "priority": {
+          "critical": 0.09870750522548731,
+          "high": 0.2557566249842635,
+          "low": 0.13885123282381692,
+          "medium": 0.5066846369664323
+        }
+      }
+    },
+    "latency_s": 0.00167308199161198
+  }
+]

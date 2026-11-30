@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/SupportRequestsAI/cuda_nf4_fp16-c80fff21a5f5/mlruns/368520975760559104/85469576b9e04ede99f592d145ec48c7/artifacts
+end_time: 1796063198369
+entry_point_name: ''
+experiment_id: '368520975760559104'
+lifecycle_stage: active
+run_id: 85469576b9e04ede99f592d145ec48c7
+run_name: test:hybrid
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796063196312
+status: 3
+tags: []
+user_id: root

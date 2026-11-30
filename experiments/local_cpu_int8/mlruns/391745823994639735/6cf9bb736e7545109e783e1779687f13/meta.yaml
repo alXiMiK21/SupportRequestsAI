@@ -1,0 +1,14 @@
+artifact_uri: file:///home/artem/Documents/VScode/SupportRequestsAI/experiments/local_cpu_int8/mlruns/391745823994639735/6cf9bb736e7545109e783e1779687f13/artifacts
+end_time: 1795772224260
+entry_point_name: ''
+experiment_id: '391745823994639735'
+lifecycle_stage: active
+run_id: 6cf9bb736e7545109e783e1779687f13
+run_name: test:tfidf_logreg
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795772224234
+status: 3
+tags: []
+user_id: artem

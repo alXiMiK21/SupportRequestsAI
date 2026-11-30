@@ -1,0 +1,59 @@
+{
+  "data_manifest_sha256": "9eb3a441f4101319d3a786b7468497076a2db4cfe066103ec160f3e7cba24d2f",
+  "selection": {
+    "source": "validation",
+    "run_id": "eb89b6a9190447ad9eb7c91b98decff4",
+    "threshold": 0.55,
+    "validation_sha256": "f178b29e54e3dc4f4dd961f352390167eb91ee6ca4424524f6886aed43dea1ee",
+    "train_sha256": "4b3c282b835d0cfde2e512472964577a2bd5fa0e3d9768e1fc9963d31779987e",
+    "fingerprint": {
+      "assets": {
+        "configs/data.yaml": "6d55246873297b738b559b8941e8384bd6bffe355e193dabf827ebe3b54962d0",
+        "configs/experiment.yaml": "605fb1b86365b06dbd3074f5c5fe6aeea942e4c97618527c2d260523416ae008",
+        "configs/models.yaml": "48616806807682c3dbb000fc3c0d2db0c732037075ffa920c8ab5d1426aa6c39",
+        "configs/rules.yaml": "e2bb1c2f40512ec2d921a46ac63c7e7c1075431128bb3a30fa20ed667a72acc6",
+        "src/baseline/classifiers.py": "6fdc7cf42fdac039eda4892c02c22d6b630e8d64afc4baee731c619e9481bbe7",
+        "src/data/freeze_review.py": "ff2618c109de1480146ff8116c16b6e60bacd1fc6993629323dcd14511ea47d1",
+        "src/data/prepare.py": "2eac084bb999a97dcedc96969e5e68410b00b9af2e8796e301579cf60839c234",
+        "src/evaluation/metrics.py": "9ebd335dba9f4beb9c29d8dcda91730f12436b04f94b76807d2b4b8a48b259b9",
+        "src/evaluation/plots.py": "7183f2e685a1ee92fd8a9cb2fa53eac3a7935ed2b70ad445045dabe6bff4bd77",
+        "src/evaluation/run.py": "cefa5e8b88d211660f7cce64698a4e1b4d6ead1e97e6e28e3b5121e559762044",
+        "src/evaluation/statistics.py": "5b5642519a3fc3127a7d5ac3946a0753be3094cff350bbd092a28c19c63eb2ab",
+        "src/hybrid/__init__.py": "b24b08c7ee9c041fe6946ef9fe3f87cc5729f4e72acdb228774216a929d3bcc4",
+        "src/hybrid/router.py": "dc6e70f7af477598e0e42773cf3b6a09736286492c70adc16f7b18c3b096b419",
+        "src/llm/classifier.py": "609c5fc451fdf54d3fb433e1691b438d26dfe5653003dccba76e84d7a13109c5",
+        "src/preprocessing/text.py": "99f396a9b886433eaf8fda289b62bce48cb0a23cc974cae6a7390cf0dc888328",
+        "src/rules/__init__.py": "93d277045281853aa1bf03b8efb516b17dbbedc7a59104aa82d97b2d2bc5cc56",
+        "src/rules/engine.py": "f8e9b6f61add6f65dfb29e7c03c36eb92685c1f1b6721da565faa1fe0d345c52",
+        "src/schemas/result.py": "d3074d15b61a7b5e90cb62e781d06e6817ce26d0629e1ab101e0c341d677bd6c"
+      },
+      "packages": {
+        "python": "3.12.14",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.6.1",
+        "pydantic": "2.14.1",
+        "pyyaml": "6.0.3",
+        "pyarrow": "23.0.1",
+        "torch": "2.11.0+cpu",
+        "transformers": "5.20.2",
+        "tokenizers": "0.23.3",
+        "accelerate": null,
+        "bitsandbytes": null,
+        "mlflow": "3.18.0",
+        "matplotlib": "3.10.0"
+      },
+      "execution_mode": "cpu_dynamic_int8",
+      "device": {
+        "name": "CPU",
+        "torch": "2.11.0+cpu",
+        "cuda": null,
+        "threads": 6
+      },
+      "prompt_sha256": "637f5bd6f26562f0e5b36bacc196ece447bf2bed7222579ceef2a8987a68558c",
+      "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "seed": 42
+    }
+  }
+}

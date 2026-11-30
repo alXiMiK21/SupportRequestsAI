@@ -1,0 +1,69 @@
+{
+  "scope": "validation_only",
+  "study": "post_primary_cost_replay",
+  "validation_rows": 180,
+  "primary_validation_run_id": "0bbf1d4c23c0430397a0493ec5836d23",
+  "execution_mode": "cuda_nf4_fp16",
+  "validation_data_sha256": "f178b29e54e3dc4f4dd961f352390167eb91ee6ca4424524f6886aed43dea1ee",
+  "validation_cache_sha256": "0fa1e903065b26463e686bfb8c2ca2ea0910d123b50cd8d41fd1a9a4097f04bc",
+  "primary_threshold_grid_sha256": "4101f4e6f76fb2496dc8abbbfedec95e29ced134453644406238b5ef5b0bdeeb",
+  "verified_metrics_at_each_threshold": [
+    "category_macro_f1",
+    "critical_recall",
+    "critical_without_escalation_count",
+    "llm_call_count",
+    "llm_call_rate",
+    "escalation_count",
+    "abstention_count"
+  ],
+  "cost_weights": {
+    "category_error_weight": {
+      "hardware": 2,
+      "software": 1,
+      "network": 3,
+      "access": 3,
+      "email": 2,
+      "security": 5
+    },
+    "priority_order": [
+      "low",
+      "medium",
+      "high",
+      "critical"
+    ],
+    "priority_underestimate_per_step": 2,
+    "priority_overestimate_per_step": 1,
+    "priority_abstention": 2,
+    "critical_without_escalation": 12,
+    "human_escalation": 1,
+    "llm_call": 0.1
+  },
+  "primary": {
+    "threshold": 0.55,
+    "expected_cost": 1.7316666666666671,
+    "category_macro_f1": 0.8159274587846017,
+    "critical_recall": 0.7058823529411765,
+    "critical_without_escalation_count": 4,
+    "llm_call_count": 77,
+    "llm_call_rate": 0.42777777777777776,
+    "escalation_count": 35,
+    "abstention_count": 11,
+    "cost_selected": true,
+    "primary_selected": true
+  },
+  "cost_selected": {
+    "threshold": 0.55,
+    "expected_cost": 1.7316666666666671,
+    "category_macro_f1": 0.8159274587846017,
+    "critical_recall": 0.7058823529411765,
+    "critical_without_escalation_count": 4,
+    "llm_call_count": 77,
+    "llm_call_rate": 0.42777777777777776,
+    "escalation_count": 35,
+    "abstention_count": 11,
+    "cost_selected": true,
+    "primary_selected": true
+  },
+  "cost_difference": 0.0,
+  "cost_sweep_sha256": "77ba2ec96fa3b8614fa19e551021cab23c4c7ce2672fb5a1402a3bdfc3f3b7e0"
+}

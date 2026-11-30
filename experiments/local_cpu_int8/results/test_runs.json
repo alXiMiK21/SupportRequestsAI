@@ -1,0 +1,8 @@
+{
+  "majority": "5711e3734c3142998ba0804e3900bcc5",
+  "tfidf_logreg": "6cf9bb736e7545109e783e1779687f13",
+  "rules": "baf7b7ecf52f453b94bfdc5e8c4848cb",
+  "small_llm": "145a2005416b49219ee7aa3463fe7320",
+  "hybrid": "e22719d499134f93981cc23567c895b8",
+  "tfidf_logreg_en_train": "b47a21c26fb3455bbe0224967a5852fb"
+}

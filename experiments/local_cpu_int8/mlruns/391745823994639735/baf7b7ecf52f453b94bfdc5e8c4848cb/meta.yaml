@@ -1,0 +1,14 @@
+artifact_uri: file:///home/artem/Documents/VScode/SupportRequestsAI/experiments/local_cpu_int8/mlruns/391745823994639735/baf7b7ecf52f453b94bfdc5e8c4848cb/artifacts
+end_time: 1795772224395
+entry_point_name: ''
+experiment_id: '391745823994639735'
+lifecycle_stage: active
+run_id: baf7b7ecf52f453b94bfdc5e8c4848cb
+run_name: test:rules
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795772224368
+status: 3
+tags: []
+user_id: artem

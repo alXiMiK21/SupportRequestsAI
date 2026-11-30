@@ -1,0 +1,246 @@
+{
+  "stage": "bilingual_inputs_prepared",
+  "seed": 42,
+  "input_sha256": {
+    "data/synthetic/ru_development_a.csv": "39a4ecab03803b4e7db224c1d9c60a0d12645c828bffd0e8e1471b70b20fc204",
+    "data/synthetic/ru_development_b.csv": "cedf3c7b1f6d246279036dcb75b8edb2e90de5e4ede934c1ea3f3bf0775f4d19",
+    "data/eval/ru_test_unreviewed.csv": "966605b8d3e872b3cf96bc27f013e0204f03cf2fe3bec8059f324e1322d968e4"
+  },
+  "manual_review": {
+    "status": "pending",
+    "confirmed_rows": 0,
+    "required_rows": 100
+  },
+  "partitions": {
+    "train": {
+      "rows": 320,
+      "families": 64,
+      "category": {
+        "access": 55,
+        "email": 50,
+        "hardware": 55,
+        "network": 60,
+        "security": 50,
+        "software": 50
+      },
+      "priority": {
+        "critical": 26,
+        "high": 98,
+        "low": 76,
+        "medium": 120
+      },
+      "characters": {
+        "min": 99,
+        "mean": 150.2,
+        "max": 215
+      }
+    },
+    "validation": {
+      "rows": 80,
+      "families": 16,
+      "category": {
+        "access": 10,
+        "email": 10,
+        "hardware": 20,
+        "network": 10,
+        "security": 15,
+        "software": 15
+      },
+      "priority": {
+        "critical": 8,
+        "high": 26,
+        "low": 19,
+        "medium": 27
+      },
+      "characters": {
+        "min": 114,
+        "mean": 159.6,
+        "max": 235
+      }
+    },
+    "test": {
+      "rows": 100,
+      "families": 20,
+      "category": {},
+      "priority": {},
+      "characters": {
+        "min": 49,
+        "mean": 150.3,
+        "max": 365
+      }
+    }
+  },
+  "leakage": {
+    "cross_split_pairs": 65600,
+    "shared_family_ids": [],
+    "exact_cross_split_pairs": 0,
+    "near_cross_split_pairs": 0,
+    "candidates": []
+  },
+  "english": {
+    "raw_files": {
+      "train": {
+        "rows": 3218,
+        "sha256": "b298c34c5bc8af396d6970f92486ded6fe548e7ad314303b732b1cbd3fd72837"
+      },
+      "validation": {
+        "rows": 374,
+        "sha256": "371026a9bd395944bed456931a248d91826267b5f03a60ca65e2ef324891d4e1"
+      },
+      "test": {
+        "rows": 404,
+        "sha256": "39e7d2d0e0b203282a9bc246b44cd3f3ca854dc22076ef49e133b0024c8a3e39"
+      }
+    },
+    "raw_category": {
+      "Access/Accounts": 724,
+      "Email": 442,
+      "Hardware": 548,
+      "Network": 515,
+      "Other": 318,
+      "Printer": 369,
+      "Security": 325,
+      "Software": 755
+    },
+    "raw_priority": {
+      "Critical": 423,
+      "High": 1149,
+      "Low": 902,
+      "Medium": 1522
+    },
+    "raw_generator": {
+      "template": 3996
+    },
+    "raw_null_values": {
+      "body": 0,
+      "category": 0,
+      "id": 0,
+      "priority": 0,
+      "source": 0,
+      "subject": 0,
+      "template_id": 0
+    },
+    "raw_blank_strings": {
+      "body": 0,
+      "category": 0,
+      "id": 0,
+      "priority": 0,
+      "source": 0,
+      "subject": 0,
+      "template_id": 0
+    },
+    "source_families_crossing_published_splits": 32,
+    "preprocessing_counts": {
+      "contact_like_text_masked": 18,
+      "excluded_category": 318,
+      "removed_exact_duplicates": 0
+    },
+    "before_project_split": {
+      "rows": 3678,
+      "families": 65,
+      "category": {
+        "access": 724,
+        "email": 442,
+        "hardware": 917,
+        "network": 515,
+        "security": 325,
+        "software": 755
+      },
+      "priority": {
+        "critical": 423,
+        "high": 1117,
+        "low": 733,
+        "medium": 1405
+      },
+      "characters": {
+        "min": 56,
+        "mean": 208.5,
+        "max": 518
+      }
+    },
+    "group_seed": 46,
+    "partitions": {
+      "train": {
+        "rows": 2101,
+        "families": 38,
+        "category": {
+          "access": 417,
+          "email": 205,
+          "hardware": 654,
+          "network": 293,
+          "security": 214,
+          "software": 318
+        },
+        "priority": {
+          "critical": 203,
+          "high": 640,
+          "low": 443,
+          "medium": 815
+        },
+        "characters": {
+          "min": 64,
+          "mean": 210.6,
+          "max": 518
+        }
+      },
+      "validation": {
+        "rows": 100,
+        "families": 15,
+        "category": {
+          "access": 9,
+          "email": 24,
+          "hardware": 24,
+          "network": 15,
+          "security": 5,
+          "software": 23
+        },
+        "priority": {
+          "critical": 9,
+          "high": 28,
+          "low": 20,
+          "medium": 43
+        },
+        "characters": {
+          "min": 77,
+          "mean": 203.4,
+          "max": 338
+        }
+      },
+      "test": {
+        "rows": 100,
+        "families": 12,
+        "category": {
+          "access": 30,
+          "email": 6,
+          "hardware": 9,
+          "network": 13,
+          "security": 10,
+          "software": 32
+        },
+        "priority": {
+          "critical": 19,
+          "high": 32,
+          "low": 18,
+          "medium": 31
+        },
+        "characters": {
+          "min": 72,
+          "mean": 203.3,
+          "max": 383
+        }
+      }
+    }
+  },
+  "bilingual_leakage": {
+    "cross_split_pairs": 955980,
+    "shared_family_ids": [],
+    "exact_cross_split_pairs": 0,
+    "near_cross_split_pairs": 0,
+    "candidates": []
+  },
+  "output_sha256": {
+    "data/processed/train.csv": "4b3c282b835d0cfde2e512472964577a2bd5fa0e3d9768e1fc9963d31779987e",
+    "data/processed/validation.csv": "f178b29e54e3dc4f4dd961f352390167eb91ee6ca4424524f6886aed43dea1ee",
+    "data/eval/en_test.csv": "7cf2a9b6f44dccafba43e8acf8264d04f55c1e45a1afd353eefb7b31d852ccc2"
+  }
+}

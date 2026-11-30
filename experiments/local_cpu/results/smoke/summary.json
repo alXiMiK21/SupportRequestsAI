@@ -1,0 +1,209 @@
+{
+  "mode": "cpu_fp32",
+  "load_s": 17.06428450498788,
+  "runs": {
+    "majority": {
+      "run_id": "ad41eacd4e6e492a83083109176b702b",
+      "classification_rows": 5,
+      "operations": {
+        "critical_count": 1,
+        "critical_detected_count": 0,
+        "critical_missed_count": 1,
+        "critical_predicted_count": 0,
+        "critical_recall": 0.0,
+        "critical_without_escalation_count": 1,
+        "noncritical_escalation_count": 0,
+        "escalation_count": 0,
+        "escalation_rate": 0.0,
+        "abstention_count": 0,
+        "abstention_rate": 0.0,
+        "llm_call_count": 0,
+        "llm_call_rate": 0.0,
+        "llm_validation_count": 0,
+        "llm_invalid_count": 0,
+        "llm_invalid_rate": null,
+        "rule_coverage_count": 0,
+        "rule_observation_count": 0,
+        "rule_coverage": null,
+        "latency_count": 5,
+        "latency_s_mean": 6.667260313406587e-05,
+        "latency_s_median": 1.5238998457789421e-05,
+        "latency_s_p95": 0.0002182580035878345,
+        "branches": {
+          "majority": {
+            "n": 5,
+            "llm_call_count": 0,
+            "latency_count": 5,
+            "latency_s_mean": 6.667260313406587e-05,
+            "latency_s_median": 1.5238998457789421e-05,
+            "latency_s_p95": 0.0002182580035878345
+          }
+        }
+      }
+    },
+    "tfidf_logreg": {
+      "run_id": "c0505f029f6442529b3f5777dac24e30",
+      "classification_rows": 5,
+      "operations": {
+        "critical_count": 1,
+        "critical_detected_count": 0,
+        "critical_missed_count": 1,
+        "critical_predicted_count": 0,
+        "critical_recall": 0.0,
+        "critical_without_escalation_count": 1,
+        "noncritical_escalation_count": 0,
+        "escalation_count": 0,
+        "escalation_rate": 0.0,
+        "abstention_count": 0,
+        "abstention_rate": 0.0,
+        "llm_call_count": 0,
+        "llm_call_rate": 0.0,
+        "llm_validation_count": 0,
+        "llm_invalid_count": 0,
+        "llm_invalid_rate": null,
+        "rule_coverage_count": 0,
+        "rule_observation_count": 0,
+        "rule_coverage": null,
+        "latency_count": 5,
+        "latency_s_mean": 0.0021556833991780875,
+        "latency_s_median": 0.0021746270067524165,
+        "latency_s_p95": 0.0024005485989619046,
+        "branches": {
+          "tfidf_logreg": {
+            "n": 5,
+            "llm_call_count": 0,
+            "latency_count": 5,
+            "latency_s_mean": 0.0021556833991780875,
+            "latency_s_median": 0.0021746270067524165,
+            "latency_s_p95": 0.0024005485989619046
+          }
+        }
+      }
+    },
+    "rules": {
+      "run_id": "e719113c6ef042f7a65be086715f74cc",
+      "classification_rows": 5,
+      "operations": {
+        "critical_count": 1,
+        "critical_detected_count": 0,
+        "critical_missed_count": 1,
+        "critical_predicted_count": 0,
+        "critical_recall": 0.0,
+        "critical_without_escalation_count": 1,
+        "noncritical_escalation_count": 3,
+        "escalation_count": 3,
+        "escalation_rate": 0.6,
+        "abstention_count": 3,
+        "abstention_rate": 0.6,
+        "llm_call_count": 0,
+        "llm_call_rate": 0.0,
+        "llm_validation_count": 0,
+        "llm_invalid_count": 0,
+        "llm_invalid_rate": null,
+        "rule_coverage_count": 2,
+        "rule_observation_count": 5,
+        "rule_coverage": 0.4,
+        "latency_count": 5,
+        "latency_s_mean": 0.00032716899877414105,
+        "latency_s_median": 0.00034728398895822465,
+        "latency_s_p95": 0.0003653014020528644,
+        "branches": {
+          "rules": {
+            "n": 5,
+            "llm_call_count": 0,
+            "latency_count": 5,
+            "latency_s_mean": 0.00032716899877414105,
+            "latency_s_median": 0.00034728398895822465,
+            "latency_s_p95": 0.0003653014020528644
+          }
+        }
+      }
+    },
+    "small_llm": {
+      "run_id": "5c1843644bff4c4d8f624425038c6268",
+      "classification_rows": 5,
+      "operations": {
+        "critical_count": 1,
+        "critical_detected_count": 0,
+        "critical_missed_count": 1,
+        "critical_predicted_count": 0,
+        "critical_recall": 0.0,
+        "critical_without_escalation_count": 1,
+        "noncritical_escalation_count": 3,
+        "escalation_count": 3,
+        "escalation_rate": 0.6,
+        "abstention_count": 3,
+        "abstention_rate": 0.6,
+        "llm_call_count": 5,
+        "llm_call_rate": 1.0,
+        "llm_validation_count": 5,
+        "llm_invalid_count": 3,
+        "llm_invalid_rate": 0.6,
+        "rule_coverage_count": 0,
+        "rule_observation_count": 0,
+        "rule_coverage": null,
+        "latency_count": 5,
+        "latency_s_mean": 17.7195292229997,
+        "latency_s_median": 5.907023003994254,
+        "latency_s_p95": 53.88016092699835,
+        "branches": {
+          "small_llm": {
+            "n": 5,
+            "llm_call_count": 5,
+            "latency_count": 5,
+            "latency_s_mean": 17.7195292229997,
+            "latency_s_median": 5.907023003994254,
+            "latency_s_p95": 53.88016092699835
+          }
+        }
+      }
+    },
+    "hybrid": {
+      "run_id": "901ec0d3b3c440e9b2589428e1440815",
+      "classification_rows": 5,
+      "operations": {
+        "critical_count": 1,
+        "critical_detected_count": 0,
+        "critical_missed_count": 1,
+        "critical_predicted_count": 0,
+        "critical_recall": 0.0,
+        "critical_without_escalation_count": 1,
+        "noncritical_escalation_count": 3,
+        "escalation_count": 3,
+        "escalation_rate": 0.6,
+        "abstention_count": 3,
+        "abstention_rate": 0.6,
+        "llm_call_count": 5,
+        "llm_call_rate": 1.0,
+        "llm_validation_count": 5,
+        "llm_invalid_count": 3,
+        "llm_invalid_rate": 0.6,
+        "rule_coverage_count": 2,
+        "rule_observation_count": 5,
+        "rule_coverage": 0.4,
+        "latency_count": 5,
+        "latency_s_mean": 6.466956271402887,
+        "latency_s_median": 6.201688740999089,
+        "latency_s_p95": 8.049624403612688,
+        "branches": {
+          "hybrid_fallback": {
+            "n": 3,
+            "llm_call_count": 3,
+            "latency_count": 3,
+            "latency_s_mean": 7.10121625000708,
+            "latency_s_median": 6.719906006008387,
+            "latency_s_p95": 8.215839203313227
+          },
+          "hybrid_llm": {
+            "n": 2,
+            "llm_call_count": 2,
+            "latency_count": 2,
+            "latency_s_mean": 5.515566303496598,
+            "latency_s_median": 5.515566303496598,
+            "latency_s_p95": 5.802554201752355
+          }
+        }
+      }
+    }
+  }
+}

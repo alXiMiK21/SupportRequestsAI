@@ -1,0 +1,5 @@
+system,comparator,metric,estimate,adjustment,slice,n,n_families,n_critical,confidence,lower,upper,valid_iterations,iterations
+hybrid,rules,category_macro_f1,-0.13683268767794832,none,pooled,200,32,42,0.95,-0.21846502309439125,-0.06549364021595583,2000,2000
+hybrid,rules,category_macro_f1,-0.13683268767794832,bonferroni,pooled,200,32,42,0.975,-0.23119288703399019,-0.05433583676354542,2000,2000
+hybrid,small_llm,category_macro_f1,0.3991645111996237,none,pooled,200,32,42,0.95,0.2758040782217704,0.473036360482719,2000,2000
+hybrid,small_llm,category_macro_f1,0.3991645111996237,bonferroni,pooled,200,32,42,0.975,0.2628623920667937,0.48642738488429393,2000,2000

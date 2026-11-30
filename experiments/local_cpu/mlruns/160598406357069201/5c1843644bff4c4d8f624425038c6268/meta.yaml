@@ -1,0 +1,14 @@
+artifact_uri: file:///home/artem/Documents/VScode/SupportRequestsAI/experiments/local_cpu/mlruns/160598406357069201/5c1843644bff4c4d8f624425038c6268/artifacts
+end_time: 1795771430711
+entry_point_name: ''
+experiment_id: '160598406357069201'
+lifecycle_stage: active
+run_id: 5c1843644bff4c4d8f624425038c6268
+run_name: smoke:small_llm
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795771430696
+status: 3
+tags: []
+user_id: artem

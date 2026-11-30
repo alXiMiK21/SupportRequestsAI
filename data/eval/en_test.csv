@@ -1,0 +1,577 @@
+ticket_id,text,category,priority,responsible_team,is_critical,source,language,scenario_family_id,split,source_ticket_id,source_partition,source_template_id,source_generator
+en-tkt-00001,"SAP error
+Dear Service Desk,
+
+I get a blank white page when I open SAP. Screenshot attached. I cannot do my job until this is fixed. Please treat this as an emergency. Our support line is down and customers can't reach us.
+
+Kind regards,
+Daniel",software,critical,application_support,True,open_hf_synthetic,en,en-Software/4,test,tkt-00001,train,Software/4/2,template
+en-tkt-00012,"The company VPN not working
+Hiya,
+
+The company VPN fails with 'Connection attempt has failed' when I work from home. Whenever is convenient. Just me, my colleagues are fine.
+
+thx",network,low,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-00012,train,Network/1/0,template
+en-tkt-00172,"URGENT: Please install Docker Desktop
+Hi IT,
+
+I need Docker Desktop but the installler asks for an admin password. It's in the approved software list I think.
+
+My manager has approved this. ust me, my colleagues are fine. Also, I still cannot see the HR SharePoint site, but that can wait.
+
+thx",software,high,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-00172,train,Software/1/1,template
+en-tkt-00177,"Can't print shipping labels
+Respected IT team,
+
+The shipping label printer at the dispatch desk only prints blank labels. The courier collects at 10am. I need this sorted before my 10am meeting.
+
+Kindly help on priority.",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Printer/6,test,tkt-00177,validation,Printer/6/1,template
+en-tkt-00196,"Account removal for leaver
+Dear Service Desk,
+
+Daniel leaves on Wednesday, please disable their accounts at 5pm.
+
+Best regards,
+Daniel (Engineering)",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-00196,train,Access/Accounts/6/0,template
+en-tkt-00200,"Role change in Salesforce
+Hi!
+
+I need an account for Salesforce, my manager has approved it. Only me so far.
+
+cheers, Carlos",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-00200,train,Access/Accounts/4/0,template
+en-tkt-00212,"Authenticator issue
+Hello team,
+
+It says my verification code is wrong every time. Whenever you get a chance.
+
+Kindly do the needful.",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-00212,train,Access/Accounts/2/2,template
+en-tkt-00213,"Leaver: disable account
+Good morning,
+
+Aisha is leaving the company, kindly remove their access after their last day. Would be good to get this sorted this week.
+
+Thank you in advance.
+Aisha",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-00213,validation,Access/Accounts/6/1,template
+en-tkt-00273,"Is this allowed?
+Hello IT team,
+
+Can I install a passsword manager on my work laptop? Ticket number from last time was INC03482. Whenever is convenient.
+
+Best regards,
+Arjun (Finance)",security,low,information_security,False,open_hf_synthetic,en,en-Security/8,test,tkt-00273,validation,Security/8/1,template
+en-tkt-00311,"MFA problem
+Good morning,
+
+It says my verificaton code is wrong every time.
+
+Best regards,
+Mei (Legal)",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-00311,train,Access/Accounts/2/2,template
+en-tkt-00319,"Can't print shipping labels
+The shipping label printer at the dispatch desk only prints blank labels. Please actually fix it this time. I can't do my job until this is fixed.
+
+Arjun",hardware,critical,workplace_support,True,open_hf_synthetic,en,en-Printer/6,test,tkt-00319,validation,Printer/6/1,template
+en-tkt-00351,"Lost/stolen device
+Hello team,
+
+I think I lost my machine bag at the airport. We can't work at all. The device has all our customer records on it. Please treat this as an emergency.
+
+Please revert at the earliest.",security,critical,information_security,True,open_hf_synthetic,en,en-Security/5,test,tkt-00351,train,Security/5/2,template
+en-tkt-00356,"Role change in the HR portal
+I need an account for the HR portal, my manager has approved it. I've been waiting two days for a reply already. It's only affecting me as far as I know.
+
+Fatima",access,low,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-00356,train,Access/Accounts/4/0,template
+en-tkt-00360,"Account removal for leaver
+Dear Service Desk,
+
+Carlos is leaving the company, please remove their access after their last day. Please forward their email to their manager. HR has confirmed the date.
+
+Ticket number from last time was INC015482. It's making everything take twice as long. Whenever you get a chance.
+
+Best regards,
+Carlos (Engineering)",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-00360,validation,Access/Accounts/6/1,template
+en-tkt-00437,"MFA problem
+Hello IT team,
+
+It says my verification code is wrong every time. I can manage without it for now.
+
+Many thanks,
+Olga",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-00437,train,Access/Accounts/2/2,template
+en-tkt-00475,"lost work device
+my work laptop was stolen from my car last night. nobody else has mentioned it.",security,high,information_security,False,open_hf_synthetic,en,en-Security/5,test,tkt-00475,train,Security/5/0,template
+en-tkt-00524,"URGENT - Access to the HR portal
+Dear IT Support,
+
+I can log in to the HR portal but I can't see the approvals screen anymore. The ticket from last month was closed without a fix.
+
+I need the same access as Ben. Would be good to get this sorted this week. It's slowing me down quite a bit.
+
+Best regards,
+Ben (Finance)",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-00524,train,Access/Accounts/4/1,template
+en-tkt-00546,"ASAP: Security policy question
+can i install a password manager on my work laptop? just want to check before i do it.
+
+i'm working from home today. it keeps intterrupting my work. it's only affecting me as far as i know.
+
+thanks!",security,medium,information_security,False,open_hf_synthetic,en,en-Security/8,test,tkt-00546,validation,Security/8/1,template
+en-tkt-00567,"Update problem
+Hiya,
+
+the windows updte failed with error 0x800f0922 and keeps retrying. not urgent.
+
+thx",software,medium,application_support,False,open_hf_synthetic,en,en-Software/3,test,tkt-00567,train,Software/3/1,template
+en-tkt-00569,"label printer down
+The warehouse label printer sttopped printing and we can't ship orders. The courier collects at noon. I already restarted my laptop. We have a deadline at noon today.
+
+Sent from my phone, sorry for typos",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Printer/6,test,tkt-00569,train,Printer/6/0,template
+en-tkt-00612,"Security policy question
+Hiya,
+
+What's the policy on pasting company documents into online AI tools? Just want to check before I do it. No rush. I have a workaround for now.
+
+Thanks a lot",security,low,information_security,False,open_hf_synthetic,en,en-Security/8,test,tkt-00612,train,Security/8/2,template
+en-tkt-00619,"Hard drive problem?
+Dear Service Desk,
+
+My laptop says the disk is failing and to back up my files. I'm presenting to a client this afternoon.
+
+Kind regards,
+Omar",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Hardware/9,test,tkt-00619,test,Hardware/9/2,template
+en-tkt-00676,"the hr portal error
+The HR portal shows Internal Server Error when I try to submit a form. Everyone sitting near me has the same issue.",software,medium,application_support,False,open_hf_synthetic,en,en-Software/4,test,tkt-00676,train,Software/4/0,template
+en-tkt-00677,"Request
+Hi
+
+My laptop is making a clicking noise and files take forever to open. Nobody else has mentioned it. It keeps interrupting my work.
+
+Sent from Outlook for Android",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/9,test,tkt-00677,train,Hardware/9/0,template
+en-tkt-00767,"(no subject)
+Hiya,
+
+could you please install adobe photoshop on my machine? i need it for a project.
+
+thanks!",software,low,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-00767,validation,Software/1/0,template
+en-tkt-00786,"URGENT - Update failed
+Hello IT team,
+
+After the latest patch my laptop is really slow and apps take ages to open. I left it overnight and it was still stuck.
+
+There's plenty of disk space. My manager asked me to raise a ticket. I cannot do my job until this is fixed.
+
+Thank you in advance.
+Grace",software,high,application_support,False,open_hf_synthetic,en,en-Software/3,test,tkt-00786,train,Software/3/2,template
+en-tkt-00818,"Update failed
+Hiya,
+
+After the macOS update my laptop is super slow and apps take ages to open. I tried logging out and back in. ould someone look at it before tomorrow?
+
+cheers, Fatima",software,low,application_support,False,open_hf_synthetic,en,en-Software/3,test,tkt-00818,train,Software/3/2,template
+en-tkt-00905,"Leaver: disable account
+Mei leaves on Friday, please disable their accounts at 5pm. Please forward their email to their manager. We cannot work at all.
+
+Sent from Outlook for Android",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-00905,train,Access/Accounts/6/0,template
+en-tkt-00925,"!! Can't use VPN from home
+Hello IT team,
+
+VPN disconnects every 10 to 15 minutes. It worked yesterday froom the same place. It's only affecting me as far as I know. Please call me ASAP on ext. 2290. I can't do any work at all.
+
+Thank you in advance.
+Lucas",network,high,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-00925,train,Network/1/2,template
+en-tkt-00942,"re: role change in the hr portal
+i can log in to the hr portal but i can't see the approvals screen anymore. whenever you get a chance.",access,low,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-00942,train,Access/Accounts/4/1,template
+en-tkt-00985,"Confluence down?
+Hi IT,
+
+Confluence shows Internal Server Error when I try to submit a form.
+
+thanks!",software,critical,application_support,True,open_hf_synthetic,en,en-Software/4,test,tkt-00985,train,Software/4/0,template
+en-tkt-01073,"High priority: Issue with Outlook
+Hi!
+
+I can browse the internet fine but Outlook says Trying to connect.... Im totally blocked.
+
+thanks!",email,high,messaging_support,False,open_hf_synthetic,en,en-Email/2,test,tkt-01073,validation,Email/2/1,template
+en-tkt-01154,"Issue with Outlook
+i can browse the internet fine but outlook says trying to connect.... i restarted outlook and my laptop. webmail works fine.
+
+its not a big deal. whenever is convenient. nobody else has mentioned it.
+
+thanks!",email,low,messaging_support,False,open_hf_synthetic,en,en-Email/2,test,tkt-01154,validation,Email/2/1,template
+en-tkt-01194,"Cisco AnyConnect not working
+Respected IT team,
+
+Cisco AnyConnect disconnects every 10 to 15 minutes. I'm totally blocked. We need help right now. I'm on stage at the client conference in 30 minutes and need this.
+
+Thanks and regards,
+Olga",network,critical,network_operations,True,open_hf_synthetic,en,en-Network/1,test,tkt-01194,train,Network/1/2,template
+en-tkt-01196,"URGENT: Need Visio installed
+Hi IT,
+
+I need Visio but the installer asks for an admin password. Every minute counts here. It's slowing me down quite a bit. Nobody else has mentioned it.
+
+thanks!",software,medium,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-01196,train,Software/1/1,template
+en-tkt-01317,"The HR portal not loading
+The HR portal shows 'Internal Server Error' when I try to submit a form. Please actually fix it this time. I cleared my browser cache. I can't do my job until this is fixed. Whenever is convenient. This is customer-facing: clients can't reach our support line.
+
+Thanks.",software,critical,application_support,True,open_hf_synthetic,en,en-Software/4,test,tkt-01317,train,Software/4/0,template
+en-tkt-01447,"Work laptop won't boot properly
+Hiya,
+
+My notebook is making a clicking noise and files take forever to open. I haven't backed up my desktop folder recently. I turned it off straight away.
+
+I'm on a Mac. We need help ight now. I can't do my job until this is fixed.
+
+thanks!",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Hardware/9,test,tkt-01447,train,Hardware/9/0,template
+en-tkt-01472,"ASAP: Jira not loading
+Respected IT team,
+
+I get a blank white page when I open Jira. I'm losing time every day because of this.
+
+Kindly do the needful.",software,high,application_support,False,open_hf_synthetic,en,en-Software/4,test,tkt-01472,train,Software/4/2,template
+en-tkt-01533,"VPN problem
+IT,
+
+I get error 809 when I try to connect to the VPN. I restarted my router. I tried logging out and back in. Please actually fix it this time. I'm totally blocked. Our managing director needs this sorted before flying out today.
+
+Aisha",network,critical,network_operations,True,open_hf_synthetic,en,en-Network/1,test,tkt-01533,train,Network/1/3,template
+en-tkt-01556,"Is this allowed?
+Good morning,
+
+Can I install a password manager on my work machine? No rush.
+
+Best regards,
+Olga (Finance)",security,medium,information_security,False,open_hf_synthetic,en,en-Security/8,test,tkt-01556,validation,Security/8/1,template
+en-tkt-01622,"Authenticator issue
+Dear IT Support,
+
+I got a new phone and the Authenticator app no longer has my work account. The time on my phone is set automatically. My old phone was wiped.
+
+Would be good to get this sorted htis week. Just me, my colleagues are fine. I can still work but it's frustrating.
+
+Best regards,
+Sophie (Procurement)",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-01622,train,Access/Accounts/2/0,template
+en-tkt-01645,"SAP access
+Hi
+
+My SAP access was removed after my team change. It's slowing me dwn quite a bit.
+
+Sent from Outlook for Android",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-01645,train,Access/Accounts/4/2,template
+en-tkt-01677,"Update failed
+Hello team,
+
+My laptop has been stuck on 'Working on updates 35%' for an hour. I left it overnight and it was still stuck. My manager asked me to raise a ticket. It keeps interrupting my work.
+
+Please revert at the earliest.",software,high,application_support,False,open_hf_synthetic,en,en-Software/3,test,tkt-01677,train,Software/3/0,template
+en-tkt-01700,"Problem with SAP
+Dear Sir/Madam,
+
+SAP shows 'Internal Server Error' when I try to submit a form. It does the same thing in a different browser.
+
+Screenshot attached. I'm on a Mac. No rush.
+
+Kindly help on priority.",software,low,application_support,False,open_hf_synthetic,en,en-Software/4,test,tkt-01700,train,Software/4/0,template
+en-tkt-01711,"Authenticator issue
+Dear Sir/Madam,
+
+I got a new phone and the Authenticator app no longer has my work account. I cannot do any work at all. I'm on stage at the client conference in 30 minutes and need this. Please treat this as an emergency.
+
+Please revert at the earliest.",access,critical,identity_access,True,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-01711,train,Access/Accounts/2/0,template
+en-tkt-01721,"Security policy question
+Hiya,
+
+Can I install a password manager on my work laptop? Whenever you get a chance.
+
+thx",security,medium,information_security,False,open_hf_synthetic,en,en-Security/8,test,tkt-01721,validation,Security/8/1,template
+en-tkt-01724,"Role change in NetSuite
+IT,
+
+My NetSuite access was removed after my team change. Please actually fix it this time. Ticket number from last time was INC05482. It's only affecting me as far as I know. Would be good to get this sorted this week. It keeps interrupting my work.
+
+Thanks.",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-01724,train,Access/Accounts/4/2,template
+en-tkt-01864,"Device missing
+Hello team,
+
+I left my company phone in a taxi. It was locked with a PIN. I'm wroking from home today. I can't do my job until this is fixed. Everyone sitting near me has the same issue. This needs immediate attention.
+
+Thanks and regards,
+Hannah",security,high,information_security,False,open_hf_synthetic,en,en-Security/5,test,tkt-01864,train,Security/5/1,template
+en-tkt-01872,"!! (no subject)
+Hi IT,
+
+I get a blank whiite page when I open NetSuite. We can't work at all. All 80 people at Leeds are affected. Please call me ASAP on ext. 2290.
+
+Thanks a lot",software,critical,application_support,True,open_hf_synthetic,en,en-Software/4,test,tkt-01872,train,Software/4/2,template
+en-tkt-01901,"Outlook problem
+Hi,
+
+Outlook is stuck on 'Loading profile'. I restarted Outlook and my laptop. Honestly this keeps happening. I can manage without it for now. Not urgent.
+
+Thanks.",email,low,messaging_support,False,open_hf_synthetic,en,en-Email/2,test,tkt-01901,train,Email/2/0,template
+en-tkt-01952,"URGENT: Please install Adobe Photoshop
+Hiya,
+
+requesting dobe photoshop for my role, i don't have it in softwaer center. i'm totally blocked.",software,high,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-01952,train,Software/1/2,template
+en-tkt-01963,"Outlook problem
+Respected IT team,
+
+I can browse the internet fine but Outlook says 'Trying to connect...'. I'm working from home today. It's only affecting me as far as I know. I need this sorted before my 3pm meeting. I can't do any work at all. Also, the Wi-Fi in the kitchen is a bit weak.
+
+Thanks and regards,
+Carlos",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/2,test,tkt-01963,validation,Email/2/1,template
+en-tkt-02016,"Software install request: Postman
+Respected IT team,
+
+I need Postman but the installer asks for an admin password. I'm on a Mac if that matters. It's slowing me down quite a bit. No rush. It's only affecting me as far as I know.
+
+Thanks and regards,
+Yuki",software,low,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-02016,train,Software/1/1,template
+en-tkt-02026,"Leaver: disable account
+Good morning,
+
+Fatima leaves on Thursday, kindly disable their accounts at 5pm. Please forward their email to their manager.
+
+HR has confirmed the date. I'm completely stuck.
+
+Best regards,
+Fatima (Sales)",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-02026,train,Access/Accounts/6/0,template
+en-tkt-02037,"mfa problem
+It says my verification code is wrong every time. Nobody else has mentioned it.",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-02037,train,Access/Accounts/2/2,template
+en-tkt-02075,"Outlook not working
+Good morning,
+
+I can browse the internet fine but Outlook says 'Trying to connect...'.
+
+Thank you in advance.
+Aisha",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/2,test,tkt-02075,validation,Email/2/1,template
+en-tkt-02080,"Role change in Salesforce
+Respected IT team,
+
+My Salesforce access was removed after my team change. Just me, my colleagues are fine. Not urgent. Unrelated, but is it okay to use my personal USB stick for presentations?
+
+Please revert at the earliest.",access,low,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-02080,train,Access/Accounts/4/2,template
+en-tkt-02097,"Fwd: Can't use VPN from home
+Hello IT team,
+
+GlobalProtect disconnects every 10 to 15 minutes. I can't do my job until this is fixed.
+
+Many thanks,
+James",network,critical,network_operations,True,open_hf_synthetic,en,en-Network/1,test,tkt-02097,train,Network/1/2,template
+en-tkt-02128,"VPN problem
+Hi IT,
+
+forticlient disconnects every 10 to 15 minutes. my home internet works fine otherwise. it worked yesterday from the same place.
+
+its more of a request than a problem. please could it be fixed today? nobody else has mentioned it.
+
+thx",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-02128,train,Network/1/2,template
+en-tkt-02138,"Software install request: Python
+I need Python but the installer asks for an admin password. Honestly this keeps happening.
+
+I'm on a Mac if that matters. My manager has approved this. I can still work but it's frustrating.",software,medium,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-02138,train,Software/1/1,template
+en-tkt-02154,"The company VPN not working
+The company VPN fails with 'Connection attempt has failed' when I work from home. This is the third time I've reported this. Whenever is convenient.
+
+Thanks.",network,low,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-02154,train,Network/1/0,template
+en-tkt-02296,"Notepad++ request
+Morning all,
+
+Could you please install Notepad++ on my laptop? I need it for a project. Its in the approved software list I think. Im on a Mac if that matters.
+
+Im working from home today. Its only affecting me as far as I know. Im totally blocked. Not urgent.
+
+thx",software,high,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-02296,validation,Software/1/0,template
+en-tkt-02374,"Problem with Salesforce
+Good morning,
+
+Salesforce shows 'Internal Server Error' when I try to submit a form. In the next few days if possible.
+
+Best regards,
+Priya (Legal)",software,medium,application_support,False,open_hf_synthetic,en,en-Software/4,test,tkt-02374,train,Software/4/0,template
+en-tkt-02458,"The ERP not loading
+Hiya,
+
+The ERP is extremmely slow today, pages take over a minute to load while othr sites are fine. I cleared my browser cache. Screenshot attached.
+
+It does the same thing in a different browser. Every deaprtment is reporting it. I'm totally blocked. Please could it be fixed today?",software,critical,application_support,True,open_hf_synthetic,en,en-Software/4,test,tkt-02458,train,Software/4/1,template
+en-tkt-02476,"The expenses portal down?
+reports in the expenses portal are still showing last weeks data. it does the same thing in a different browser.
+
+cheers, Mei",software,medium,application_support,False,open_hf_synthetic,en,en-Software/4,test,tkt-02476,train,Software/4/3,template
+en-tkt-02515,"Leaver: disable account
+Good morning,
+
+Omar leaves on Wednesday, please disable their accounts at 5pm. HR has confirmed the date. It's only affecting me as far as I know. No rush. PS: the scanner on our floor sometimes takes ages to send.
+
+Thank you in advance.
+Omar",access,low,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-02515,train,Access/Accounts/6/0,template
+en-tkt-02573,"The expenses portal error
+Hiya,
+
+RReports in the expenses portal are still showing last week's data. Could someone look at it before Wednesday? It's only affecting me as far as I know. I'm losing time every day because of this.
+
+thx",software,medium,application_support,False,open_hf_synthetic,en,en-Software/4,test,tkt-02573,train,Software/4/3,template
+en-tkt-02705,"VPN problem
+Dear Service Desk,
+
+The VPN connects but then I cannot reach any internal sites. My manager asked me to raise a ticket. We cannot work at all. We need help right now.
+
+Thank you in advance.
+Olga",network,critical,network_operations,True,open_hf_synthetic,en,en-Network/1,test,tkt-02705,train,Network/1/1,template
+en-tkt-02763,"Problem with SAP
+Respected IT team,
+
+SAP is extremely slow today, pages take over a minute to load while other sites are fine. The whole Operations team is affected. It's slowing me down quiite a bit.
+
+Please revert at the earliest.",software,low,application_support,False,open_hf_synthetic,en,en-Software/4,test,tkt-02763,train,Software/4/1,template
+en-tkt-02831,"VPN problem
+I get error 809 when I try to connect to the VPN. My home internet works fine otherwise. I restarted my router. It workeed yesterday from the same place.
+
+I'm in the Leeds office this week. It's only affecting me as far as I know. I have a workaround for now. Would be good to get this sorted this week.
+
+thx",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-02831,train,Network/1/3,template
+en-tkt-02839,"MFA not working
+Hiya,
+
+it says my verification code is wrong every time. please call me asap on [contact]. i'm losing time every day because of this. just me, my colleagues are fine.
+
+cheers, Aisha",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-02839,train,Access/Accounts/2/2,template
+en-tkt-02865,"Fwd: The company VPN not working
+Hiya,
+
+The VPN connects but then I cannot reach any internal sites. Nobody else has mentioned it. It's more of a request than a problem.
+
+cheers, Mei",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-02865,train,Network/1/1,template
+en-tkt-02897,"URGENT - Lost work device
+my work computer was stolen from my car last night. we need help right now. we cant work at all. it loosk like its spreading to other machines.
+
+cheers, Lucas",security,critical,information_security,True,open_hf_synthetic,en,en-Security/5,test,tkt-02897,train,Security/5/0,template
+en-tkt-02911,"Problem after update
+hey team
+
+After the macOS update my computer is super slow and apps take ages to open. There's plenty of disk space. I'm totally blocked. Payroll has to be submitted by end of day. Only me so far.
+
+Thanks a lot",software,high,application_support,False,open_hf_synthetic,en,en-Software/3,test,tkt-02911,train,Software/3/2,template
+en-tkt-02971,"Workday access
+Dear Service Desk,
+
+I need an account for Workday, my manager has approved it. The ticket from last month was closed without a fix. I need the same access as Carlos.
+
+Many thanks,
+Carlos",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-02971,train,Access/Accounts/4/0,template
+en-tkt-03000,"Salesforce down?
+Respected IT team,
+
+Reports in Salesforce are still showing last week's data. I already restarted my laptop. I can't do my job until this is fixed. We need help right now. We're losing sales every minute this is down.
+
+Please revert at the earliest.",software,critical,application_support,True,open_hf_synthetic,en,en-Software/4,test,tkt-03000,train,Software/4/3,template
+en-tkt-03014,"Update problem
+After the latest patch my machine is really slow and apps take ages to open. I'm totally blocked.",software,high,application_support,False,open_hf_synthetic,en,en-Software/3,test,tkt-03014,train,Software/3/2,template
+en-tkt-03040,"RE: The CRM down?
+the crm is extremely slow today, pages take over a minute to load while other sites are fine. payroll has to be submitted by end of day.",software,critical,application_support,True,open_hf_synthetic,en,en-Software/4,test,tkt-03040,train,Software/4/1,template
+en-tkt-03081,"Laptop disk issue
+Hello IT team,
+
+Windows says 'No bootable device found' when I start up. This is for our CEO, who is presenting to investors at 11:30. Please call me ASAP on [contact].
+
+Kind regards,
+Lucas",hardware,critical,workplace_support,True,open_hf_synthetic,en,en-Hardware/9,test,tkt-03081,train,Hardware/9/1,template
+en-tkt-03094,"High priority: Access to SAP
+Hello team,
+
+I need an account for SAP, my manager has approved it. I'm on a Mac. We have a deadline at 9am tomorrow today. I'm losing time every day because of this.
+
+Thanks and regards,
+Fatima",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-03094,train,Access/Accounts/4/0,template
+en-tkt-03103,"Fwd: Role change in NetSuite
+Hiya,
+
+i can log in to netsuite but i cannot see the approvals screen anymore. whenever is convenient. its making everything take twice as long. nobody else has mentioned it.
+
+Thanks a lot",access,low,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-03103,train,Access/Accounts/4/1,template
+en-tkt-03137,"Issue
+Outlook search doesnt find any emails older than a week. Its only affecting me as far as I know.",email,high,messaging_support,False,open_hf_synthetic,en,en-Email/2,test,tkt-03137,train,Email/2/2,template
+en-tkt-03214,"need python installed
+Hi
+
+Can you please install Python on my laptop? I need it for a project. Im totally blocked.
+
+Sent from my iPhone",software,high,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-03214,validation,Software/1/0,template
+en-tkt-03225,"lost/stolen device
+Hi
+
+I left my company phone in a taxi. It was locked with a PIN. Files on the Marketing team files are being changed too. I'm completely stuck. Please treat this as an emergency.
+
+Sent from Outlook for Android",security,critical,information_security,True,open_hf_synthetic,en,en-Security/5,test,tkt-03225,train,Security/5/1,template
+en-tkt-03288,"Account removal for leaver
+Hannah is leaving the company, please remove their access after their last day. Please forward their email to their manager. Honestly this keeps happening.
+
+HR has confirmed the date. I can still work but it's frustrating. I need this sorted before my 11:30 meeting.",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-03288,validation,Access/Accounts/6/1,template
+en-tkt-03357,"High priority: Update stuck
+Dear Service Desk,
+
+My laptop has been stuck on 'Working on updates 35%' for an hour. I already restarted my laptop. I'm losing time every day because of this. Could someone look at it before Thursday?
+
+Best regards,
+Olga (Engineering)",software,medium,application_support,False,open_hf_synthetic,en,en-Software/3,test,tkt-03357,train,Software/3/0,template
+en-tkt-03374,"MFA not working
+i got a new phone and the authenticator app no longer has my work account. whenever is convenient.",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-03374,train,Access/Accounts/2/0,template
+en-tkt-03390,"MFA not working
+Hi,
+
+I got a new phone and the Authenticator app no longer has my work account. My old phone was wiped. Honestly this keeps happening.
+
+The time on my phone is set automatically. We cannot work at all. I'm on stage at the client conference in 30 minutes and need this.",access,critical,identity_access,True,open_hf_synthetic,en,en-Access/Accounts/2,test,tkt-03390,train,Access/Accounts/2/0,template
+en-tkt-03495,"!! Can't use VPN from home
+Hi!
+
+I get error 809 when I try to connect to the VPN. I already restarted my machine. I'm completely stuck. Please call me ASAP on ext. 2290.",network,high,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-03495,train,Network/1/3,template
+en-tkt-03570,"high priority: vpn not working
+Hi
+
+vpn disconnects every 10 to 15 minutes. i restarted my router. im on a mac. payroll has to be submitted by end of day. i cannot do any work at all. ps: the battery on my laptop isnt great anymore, no rush on that one.
+
+Sent from my iPhone",network,high,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-03570,train,Network/1/2,template
+en-tkt-03604,"hard drive problem?
+My laptop says the disk is failing and to back up my files. Just me, my colleagues are fine.",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/9,test,tkt-03604,test,Hardware/9/2,template
+en-tkt-03712,"High priority: Please install MATLAB
+i need matlab but the installer asks for an admin password. i'm totally blocked.",software,high,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-03712,train,Software/1/1,template
+en-tkt-03713,"sap not loading
+Hi
+
+i get a blank white page when i open sap. it does the same thing in a different browser. i cleared my rowser cache. my manager asked me to raise a ticket.
+
+whenever you get a chance. everyone sitting near me has the ssame issue. i'm losing time every day because of this. while i have you, the coffee machine is brroken again!
+
+Sent from my phone, sorry for typos",software,medium,application_support,False,open_hf_synthetic,en,en-Software/4,test,tkt-03713,train,Software/4/2,template
+en-tkt-03734,"RE: Hard drive problem?
+Hi,
+
+My computer is making a clicking noise and files take forever to open. I've been waiting two days for a reply already. I haven't backed up my desktop folder recently. I'm presenting to a client this afternoon. This is for our CEO, who is presenting to investors at 11:30. I'm completely stuck.",hardware,critical,workplace_support,True,open_hf_synthetic,en,en-Hardware/9,test,tkt-03734,train,Hardware/9/0,template
+en-tkt-03758,"Access to the booking system
+Respected IT team,
+
+I need an account for the booking system, my manager has approved it. It's more of a request than a problem. Could someone look at it before Thursday?
+
+Please revert at the earliest.",access,low,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/4,test,tkt-03758,train,Access/Accounts/4/0,template
+en-tkt-03779,"VPN problem
+Hi IT,
+
+The company VPN fails with 'Connection attempt has failed' when I work from home. Sometime this week would be great. It's slowing me down quite a bit.",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/1,test,tkt-03779,train,Network/1/0,template
+en-tkt-03928,"URGENT: Account removal for leaver
+Dear IT Support,
+
+Kwame is leaving the company, please remove their access after their last day. HR has confirmed the date. I'm working from home today. We need help right now. I'm totally blocked.
+
+Thank you in advance.
+Kwame",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-03928,validation,Access/Accounts/6/1,template
+en-tkt-03933,"URGENT: Account removal for leaver
+Hi IT,
+
+rahul leaves on tomorrow, kindly disable their accounts at 5pm. sometime this week would be great. it's making everything take twice as long.
+
+thanks!",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-03933,train,Access/Accounts/6/0,template
+en-tkt-03935,"Not working
+i need postman but the installer asks for an admin password.",software,medium,application_support,False,open_hf_synthetic,en,en-Software/1,test,tkt-03935,train,Software/1/1,template
+en-tkt-03939,"Leaver request for Kwame
+Kwame is leaving the company, please remove their access after their last day. Its only affecting me as far as I know.
+
+Sent from Outlook for Android",access,low,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/6,test,tkt-03939,validation,Access/Accounts/6/1,template

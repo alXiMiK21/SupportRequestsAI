@@ -1,0 +1,493 @@
+[
+  {
+    "ticket_id": "ru-a-163",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: equipment_mention. Правила приоритета: limited_impact.",
+    "status": "classified",
+    "branch": "rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "input_facts": {
+        "hardware_object": [
+          1,
+          2
+        ],
+        "limited_impact": [
+          2
+        ]
+      },
+      "firings": [],
+      "category": {
+        "selected_label": "hardware",
+        "rule_id": "equipment_mention",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "equipment_mention",
+            "label": "hardware",
+            "premises": [
+              "hardware_object"
+            ],
+            "rule_priority": 30,
+            "specificity": 1
+          }
+        ]
+      },
+      "priority": {
+        "selected_label": "low",
+        "rule_id": "limited_impact",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "limited_impact",
+            "label": "low",
+            "premises": [
+              "limited_impact"
+            ],
+            "rule_priority": 53,
+            "specificity": 1
+          }
+        ]
+      },
+      "suspected_critical_signals": []
+    },
+    "latency_s": 0.0004737570125143975
+  },
+  {
+    "ticket_id": "ru-a-161",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: equipment_symptom. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "input_facts": {
+        "hardware_object": [
+          1
+        ],
+        "hardware_symptom": [
+          1
+        ],
+        "software_symptom": [
+          1,
+          3
+        ],
+        "functional_fault": [
+          1
+        ]
+      },
+      "firings": [
+        {
+          "rule_id": "hardware_context",
+          "premises": [
+            "hardware_object",
+            "hardware_symptom"
+          ],
+          "conclusions": [
+            "physical_fault"
+          ]
+        },
+        {
+          "rule_id": "disruptions_are_faults",
+          "premises": [
+            "physical_fault",
+            "functional_fault"
+          ],
+          "conclusions": [
+            "reported_fault"
+          ]
+        }
+      ],
+      "category": {
+        "selected_label": "hardware",
+        "rule_id": "equipment_symptom",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "equipment_symptom",
+            "label": "hardware",
+            "premises": [
+              "physical_fault"
+            ],
+            "rule_priority": 81,
+            "specificity": 1
+          },
+          {
+            "rule_id": "equipment_mention",
+            "label": "hardware",
+            "premises": [
+              "hardware_object"
+            ],
+            "rule_priority": 30,
+            "specificity": 1
+          }
+        ]
+      },
+      "priority": {
+        "selected_label": "medium",
+        "rule_id": "unspecified_fault_extent",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "unspecified_fault_extent",
+            "label": "medium",
+            "premises": [
+              "reported_fault"
+            ],
+            "rule_priority": 35,
+            "specificity": 1
+          }
+        ]
+      },
+      "suspected_critical_signals": []
+    },
+    "latency_s": 0.0003929939994122833
+  },
+  {
+    "ticket_id": "ru-a-162",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: physical_failure. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "input_facts": {
+        "hardware_object": [
+          1
+        ],
+        "hardware_symptom": [
+          1
+        ],
+        "hardware_signature": [
+          1
+        ]
+      },
+      "firings": [
+        {
+          "rule_id": "hardware_context",
+          "premises": [
+            "hardware_object",
+            "hardware_symptom"
+          ],
+          "conclusions": [
+            "physical_fault"
+          ]
+        },
+        {
+          "rule_id": "disruptions_are_faults",
+          "premises": [
+            "physical_fault"
+          ],
+          "conclusions": [
+            "reported_fault"
+          ]
+        }
+      ],
+      "category": {
+        "selected_label": "hardware",
+        "rule_id": "physical_failure",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "physical_failure",
+            "label": "hardware",
+            "premises": [
+              "hardware_signature"
+            ],
+            "rule_priority": 89,
+            "specificity": 1
+          },
+          {
+            "rule_id": "equipment_symptom",
+            "label": "hardware",
+            "premises": [
+              "physical_fault"
+            ],
+            "rule_priority": 81,
+            "specificity": 1
+          },
+          {
+            "rule_id": "equipment_mention",
+            "label": "hardware",
+            "premises": [
+              "hardware_object"
+            ],
+            "rule_priority": 30,
+            "specificity": 1
+          }
+        ]
+      },
+      "priority": {
+        "selected_label": "medium",
+        "rule_id": "unspecified_fault_extent",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "unspecified_fault_extent",
+            "label": "medium",
+            "premises": [
+              "reported_fault"
+            ],
+            "rule_priority": 35,
+            "specificity": 1
+          }
+        ]
+      },
+      "suspected_critical_signals": []
+    },
+    "latency_s": 0.0003607760008890182
+  },
+  {
+    "ticket_id": "ru-a-176",
+    "category": "network",
+    "priority": "critical",
+    "responsible_team": "network_operations",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.75,
+    "explanation": "Правила категории: network_transport. Правила приоритета: mass_service_outage.",
+    "status": "classified",
+    "branch": "rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "input_facts": {
+        "network_object": [
+          2
+        ],
+        "network_symptom": [
+          1
+        ],
+        "network_signature": [
+          1
+        ],
+        "broad_scope": [
+          1
+        ],
+        "essential_service": [
+          2
+        ],
+        "service_outage": [
+          2
+        ],
+        "major_impact": [
+          2
+        ]
+      },
+      "firings": [
+        {
+          "rule_id": "current_service_disruption",
+          "premises": [
+            "service_outage",
+            "major_impact"
+          ],
+          "conclusions": [
+            "ongoing_disruption"
+          ]
+        },
+        {
+          "rule_id": "critical_service_scope",
+          "premises": [
+            "essential_service",
+            "broad_scope",
+            "ongoing_disruption"
+          ],
+          "conclusions": [
+            "essential_service_incident"
+          ]
+        },
+        {
+          "rule_id": "possible_service_scope",
+          "premises": [
+            "broad_scope",
+            "ongoing_disruption"
+          ],
+          "conclusions": [
+            "unconfirmed_broad_impact"
+          ]
+        },
+        {
+          "rule_id": "network_context",
+          "premises": [
+            "network_object",
+            "network_symptom"
+          ],
+          "conclusions": [
+            "connection_fault"
+          ]
+        },
+        {
+          "rule_id": "disruptions_are_faults",
+          "premises": [
+            "connection_fault",
+            "service_outage"
+          ],
+          "conclusions": [
+            "reported_fault"
+          ]
+        }
+      ],
+      "category": {
+        "selected_label": "network",
+        "rule_id": "network_transport",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "network_transport",
+            "label": "network",
+            "premises": [
+              "network_signature"
+            ],
+            "rule_priority": 94,
+            "specificity": 1
+          },
+          {
+            "rule_id": "network_service",
+            "label": "network",
+            "premises": [
+              "connection_fault"
+            ],
+            "rule_priority": 82,
+            "specificity": 1
+          },
+          {
+            "rule_id": "network_mention",
+            "label": "network",
+            "premises": [
+              "network_object"
+            ],
+            "rule_priority": 30,
+            "specificity": 1
+          }
+        ]
+      },
+      "priority": {
+        "selected_label": "critical",
+        "rule_id": "mass_service_outage",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "mass_service_outage",
+            "label": "critical",
+            "premises": [
+              "essential_service_incident"
+            ],
+            "rule_priority": 120,
+            "specificity": 1
+          },
+          {
+            "rule_id": "blocked_work",
+            "label": "high",
+            "premises": [
+              "major_impact"
+            ],
+            "rule_priority": 90,
+            "specificity": 3
+          },
+          {
+            "rule_id": "unspecified_fault_extent",
+            "label": "medium",
+            "premises": [
+              "reported_fault"
+            ],
+            "rule_priority": 35,
+            "specificity": 1
+          }
+        ]
+      },
+      "suspected_critical_signals": [
+        "unconfirmed_broad_impact"
+      ]
+    },
+    "latency_s": 0.00042324699461460114
+  },
+  {
+    "ticket_id": "ru-a-164",
+    "category": "unknown",
+    "priority": "medium",
+    "responsible_team": "service_desk",
+    "is_critical": false,
+    "escalation_required": true,
+    "confidence": 0.0,
+    "explanation": "Правила категории: вывод отсутствует. Правила приоритета: degraded_service.",
+    "status": "partial_abstention",
+    "branch": "rules",
+    "reason": "insufficient_rule_evidence",
+    "rule_covered": false,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "input_facts": {
+        "degraded_work": [
+          2
+        ]
+      },
+      "firings": [],
+      "category": {
+        "selected_label": "unknown",
+        "rule_id": null,
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": []
+      },
+      "priority": {
+        "selected_label": "medium",
+        "rule_id": "degraded_service",
+        "conflict": false,
+        "conflicting_candidates": [],
+        "candidates": [
+          {
+            "rule_id": "degraded_service",
+            "label": "medium",
+            "premises": [
+              "degraded_work"
+            ],
+            "rule_priority": 65,
+            "specificity": 1
+          }
+        ]
+      },
+      "suspected_critical_signals": []
+    },
+    "latency_s": 0.00031257000227924436
+  }
+]

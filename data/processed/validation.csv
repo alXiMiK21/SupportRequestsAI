@@ -1,0 +1,638 @@
+ticket_id,text,category,priority,responsible_team,is_critical,source,language,scenario_family_id,split,source_ticket_id,source_partition,source_template_id,source_generator
+ru-a-161,"На стойке самообслуживания часть экрана не реагирует на касания. Кнопки можно выбрать подключённой мышкой, но посетители об этом не знают и застревают.",hardware,medium,workplace_support,False,course_ru_synthetic,ru,ru-a-touchscreen-dead-zones,validation,,,,codex_llm
+ru-a-162,"После открытия приёмной сенсор киоска совсем не воспринимает нажатия. Подключать периферию по регламенту нельзя, это единственный терминал печати талонов.",hardware,high,workplace_support,False,course_ru_synthetic,ru,ru-a-touchscreen-dead-zones,validation,,,,codex_llm
+ru-a-163,Для экранного киоска на втором этаже нужен осмотр: возле края один участок хуже реагирует. Пока киоск в резерве и посетителям не нужен.,hardware,low,workplace_support,False,course_ru_synthetic,ru,ru-a-touchscreen-dead-zones,validation,,,,codex_llm
+ru-a-164,"Касаюсь верхней строки, откликается нижняя. Сотрудник может провести посетителя через тот же шаг на служебном ПК, получается медленно.",hardware,medium,workplace_support,False,course_ru_synthetic,ru,ru-a-touchscreen-dead-zones,validation,,,,codex_llm
+ru-a-165,"На экране записи всё отображается, но нажать согласие нельзя ни в одной точке. Группа уже собралась у единственного киоска, подтвердить очередь через него невозможно.",hardware,high,workplace_support,False,course_ru_synthetic,ru,ru-a-touchscreen-dead-zones,validation,,,,codex_llm
+ru-a-166,"Слушаю речь в гарнитуре, меня на той стороне не слышно. Запись с отдельного микрофона идёт, но во время телефонной смены руками переключать неудобно.",hardware,medium,workplace_support,False,course_ru_synthetic,ru,ru-a-desk-headset-mic,validation,,,,codex_llm
+ru-a-167,"У запасной гарнитуры переломился гибкий держатель микрофона. Другой набор у нас есть, нужна замена к следующей смене.",hardware,low,workplace_support,False,course_ru_synthetic,ru,ru-a-desk-headset-mic,validation,,,,codex_llm
+ru-a-168,"Все вызовы на единственном месте консультанта идут без моего звука. Микрофон проверили в двух программах, молчит; сегодняшнюю живую консультацию проводить пока не на чем.",hardware,high,workplace_support,False,course_ru_synthetic,ru,ru-a-desk-headset-mic,validation,,,,codex_llm
+ru-a-169,"Наушники нормальные, микрофон фыркает от малейшего движения штекера. Если не трогать, собеседник слышит, но много фраз приходится повторять.",hardware,medium,workplace_support,False,course_ru_synthetic,ru,ru-a-desk-headset-mic,validation,,,,codex_llm
+ru-a-170,"Хочу подобрать подушечки и новый шнур микрофона для гарнитуры дежурного. Она ещё работает, заказ можно добавить в план.",hardware,low,workplace_support,False,course_ru_synthetic,ru,ru-a-desk-headset-mic,validation,,,,codex_llm
+ru-a-171,"Только приложение для просмотра PDF печатает листы пустыми. Из браузера файл выходит с текстом, но оттуда неудобно выбрать нужный масштаб.",software,medium,application_support,False,course_ru_synthetic,ru,ru-a-offline-pdf-print-render,validation,,,,codex_llm
+ru-a-172,"У всех утверждённых форм на предварительном просмотре есть печати, а на выходе из программы они пропадают. Формы нужны к выдаче сегодня, другого приложения на этом рабочем месте нет.",software,high,application_support,False,course_ru_synthetic,ru,ru-a-offline-pdf-print-render,validation,,,,codex_llm
+ru-a-173,"Подскажите, где в просмотрщике поменять режим печати двусторонней формы. Свои сегодняшние документы уже подготовил.",software,low,application_support,False,course_ru_synthetic,ru,ru-a-offline-pdf-print-render,validation,,,,codex_llm
+ru-a-174,"При печати PDF окно говорит «не удалось отрисовать», другие файлы с этого же устройства выходят. Приходится сначала сохранять страницы в картинку.",software,medium,application_support,False,course_ru_synthetic,ru,ru-a-offline-pdf-print-render,validation,,,,codex_llm
+ru-a-175,"Программа открытия PDF падает при переходе к печати, даже если выбрать виртуальное сохранение. До отправки пакета несколько минут, напечатать заверенные копии на этой машине не удалось.",software,high,application_support,False,course_ru_synthetic,ru,ru-a-offline-pdf-print-render,validation,,,,codex_llm
+ru-a-176,"Потери пакетов с каждой минутой растут сразу в пяти корпусах. Клиенты приёмной кампании уже не могут загрузить никаких документов, мобильная связь у дежурных не даёт обхода для их терминалов.",network,critical,network_operations,True,course_ru_synthetic,ru,ru-a-growing-campus-loss,validation,,,,codex_llm
+ru-a-177,"При непрерывной проверке связи заметны пачки потерянных пакетов. Через мобильную точку у меня стабильно, на проводном кампусном сегменте веб тоже открывается, но страдает голос.",network,medium,network_operations,False,course_ru_synthetic,ru,ru-a-growing-campus-loss,validation,,,,codex_llm
+ru-a-178,"У регистраторов этой площадки пинг пропадает длинными сериями, после чего формы сохранения падают. Отдел прекратил сегодняшнее оформление, другая площадка работает.",network,high,network_operations,False,course_ru_synthetic,ru,ru-a-growing-campus-loss,validation,,,,codex_llm
+ru-a-179,"На запасной площадке заметил редкие потери пакетов ночью. Днём пользователи не жалуются, прошу посмотреть историю оборудования к следующей неделе.",network,low,network_operations,False,course_ru_synthetic,ru,ru-a-growing-campus-loss,validation,,,,codex_llm
+ru-a-180,"Видеопотоки и страницы нескольких университетских систем одновременно перестали доходить у пользователей из разных зданий. Мониторинг показывает нарастающую потерю трафика между корпусами, общие сервисы недоступны в текущую аттестацию.",network,critical,network_operations,True,course_ru_synthetic,ru,ru-a-growing-campus-loss,validation,,,,codex_llm
+ru-a-181,"К общей папке подключаюсь нормально, но нужный каталог выдаёт «доступ запрещён». У коллеги читается, основные документы пока прошу скопировать вручную.",access,medium,identity_access,False,course_ru_synthetic,ru,ru-a-shared-folder-permission,validation,,,,codex_llm
+ru-a-182,"Новый сотрудник выйдет в понедельник. Просьба добавить ему право чтения на папку с пустыми бланками, оформление сегодня не пострадает.",access,low,identity_access,False,course_ru_synthetic,ru,ru-a-shared-folder-permission,validation,,,,codex_llm
+ru-a-183,"У всей дежурной группы исчезло разрешение записи на папку итогов. Читаем без проблем, но опубликовать обязательные результаты сегодня не можем.",access,high,identity_access,False,course_ru_synthetic,ru,ru-a-shared-folder-permission,validation,,,,codex_llm
+ru-a-184,"После перевода вижу прежние папки, новую по адресу нахожу, только вход запрещён. До конца дня есть старые задачи, а старт новых откладывается.",access,medium,identity_access,False,course_ru_synthetic,ru,ru-a-shared-folder-permission,validation,,,,codex_llm
+ru-a-185,"На рабочем месте входит в профиль, сеть и папка открыты, но сохранить изменённый файл разрешения нет. Нужна запись до закрытия выдачи, передать готовый документ больше некуда.",access,high,identity_access,False,course_ru_synthetic,ru,ru-a-shared-folder-permission,validation,,,,codex_llm
+ru-a-186,"В свой ящик вхожу, дополнительный общий ящик из списка исчез. Коллега пересылает запросы, но ответы задерживаются.",email,medium,messaging_support,False,course_ru_synthetic,ru,ru-a-delegated-mailbox-open,validation,,,,codex_llm
+ru-a-187,Нужно добавить общий ящик в список подключаемых в почтовом клиенте с будущей недели. Веб-доступ пока есть и работает.,email,low,messaging_support,False,course_ru_synthetic,ru,ru-a-delegated-mailbox-open,validation,,,,codex_llm
+ru-a-188,"Ящик приёмной больше не появляется ни в клиенте, ни в веб-интерфейсе у текущей смены. Прямо сегодня через него надо обрабатывать входящие обращения, другие сотрудники недоступны.",email,high,messaging_support,False,course_ru_synthetic,ru,ru-a-delegated-mailbox-open,validation,,,,codex_llm
+ru-a-189,"Открывает общий почтовый ящик только по полной ссылке, обычный список пустой. На служебном компьютере ссылку каждый раз ищем заново.",email,medium,messaging_support,False,course_ru_synthetic,ru,ru-a-delegated-mailbox-open,validation,,,,codex_llm
+ru-a-190,Во время передачи обязанностей нужно заблаговременно настроить просмотр общего ящика для сменщика. Рабочая смена сейчас читает почту как обычно.,email,low,messaging_support,False,course_ru_synthetic,ru,ru-a-delegated-mailbox-open,validation,,,,codex_llm
+ru-a-191,"Не можем найти служебный ноутбук после выездной консультации. В нём могли остаться документы смены, связи с устройством нет, просим оперативно проверить состояние.",security,high,information_security,False,course_ru_synthetic,ru,ru-a-lost-managed-device,validation,,,,codex_llm
+ru-a-192,"Рабочий планшет пропал днём; теперь на нём появляется неизвестная активность, которую видит служба в журнале. На устройстве есть открытая сессия с доступом к служебным данным.",security,critical,information_security,True,course_ru_synthetic,ru,ru-a-lost-managed-device,validation,,,,codex_llm
+ru-a-193,"Забыли закреплённый за отделом выключенный и запертый ноутбук в закрытой аудитории. Охрана проверит вечером, хочется зафиксировать заявку на случай, если там его не будет.",security,medium,information_security,False,course_ru_synthetic,ru,ru-a-lost-managed-device,validation,,,,codex_llm
+ru-a-194,"Готовим выездную смену заранее: куда сообщать о потере университетского планшета? Устройства на месте, нужен порядок действий.",security,low,information_security,False,course_ru_synthetic,ru,ru-a-lost-managed-device,validation,,,,codex_llm
+ru-a-195,"После окончания регистрации хватились дежурного телефона. Последняя активность штатная, пропажа ещё не подтверждена охраной, но нужно быстро определить, был ли доступ с момента потери.",security,high,information_security,False,course_ru_synthetic,ru,ru-a-lost-managed-device,validation,,,,codex_llm
+ru-a-196,"На общем сервисе продолжают появляться новые администраторы из группы обычных пользователей. У дежурных нет согласованных изменений, права уже использованы для отключения уведомлений.",security,critical,information_security,True,course_ru_synthetic,ru,ru-a-unexpected-admin-change,validation,,,,codex_llm
+ru-a-197,"При сверке журнала нашли неожиданное добавление одного пользователя в администраторы. Изменение уже отменено, повторов пока нет, заявку просим рассмотреть сегодня.",security,high,information_security,False,course_ru_synthetic,ru,ru-a-unexpected-admin-change,validation,,,,codex_llm
+ru-a-198,"Система прислала уведомление о смене роли, в интерфейсе роль осталась старой. Операций от почты администратора не видно, подскажите, с чем сверить.",security,medium,information_security,False,course_ru_synthetic,ru,ru-a-unexpected-admin-change,validation,,,,codex_llm
+ru-a-199,"Проверяем настройки доступа к основному реестру и видим, что вносятся массовые правки ролей прямо сейчас. Ни одна из текущих смен их не делает, ограниченные страницы становятся доступны посторонним группам.",security,critical,information_security,True,course_ru_synthetic,ru,ru-a-unexpected-admin-change,validation,,,,codex_llm
+ru-a-200,Нужно заранее подписаться на уведомления о назначении администраторов в тестовой системе. Никто сейчас роли не меняет.,security,low,information_security,False,course_ru_synthetic,ru,ru-a-unexpected-admin-change,validation,,,,codex_llm
+ru-b-161,"Проектор в лектории геологической коллекции стал светить очень тускло. Изображения пластов переслали группе, но отметки на стене практически не разобрать.",hardware,medium,workplace_support,False,course_ru_synthetic,ru,ru-b-geology-projector-lamp,validation,,,,codex_llm
+ru-b-162,"На запасном проекторе появилось предупреждение о ресурсе лампы. На этой неделе показы запланированы в другом зале, можно заменить на профилактике.",hardware,low,workplace_support,False,course_ru_synthetic,ru,ru-b-geology-projector-lamp,validation,,,,codex_llm
+ru-b-163,"Погас световой блок потолочного проектора прямо перед защитой карт. Питание и звук есть, а второй установки в аудитории нет. На бумаге нет больших схем.",hardware,high,workplace_support,False,course_ru_synthetic,ru,ru-b-geology-projector-lamp,validation,,,,codex_llm
+ru-b-164,"Показываем слайды, проектор несколько раз щёлкает и даёт жёлтое пятно в центре. На другом входе то же самое, курс заканчиваем с переносным экраном.",hardware,medium,workplace_support,False,course_ru_synthetic,ru,ru-b-geology-projector-lamp,validation,,,,codex_llm
+ru-b-165,"Лампа проектора для показа полевых разрезов перегорела, его меню не видно даже без кабеля. Экскурсионная группа уже сидит, весь маршрут построен вокруг коллективного показа.",hardware,high,workplace_support,False,course_ru_synthetic,ru,ru-b-geology-projector-lamp,validation,,,,codex_llm
+ru-b-166,"На резервном брайлевском принтере одна игла стала печатать точку бледнее. Основной в порядке, добавьте осмотр в следующий цикл обслуживания.",hardware,low,workplace_support,False,course_ru_synthetic,ru,ru-b-braille-embosser-head,validation,,,,codex_llm
+ru-b-167,"Устройство для тиснения выдаёт пропуски в одной и той же позиции даже на своей тестовой строке. Самые короткие листы делаем вручную, большой выпуск задерживается.",hardware,medium,workplace_support,False,course_ru_synthetic,ru,ru-b-braille-embosser-head,validation,,,,codex_llm
+ru-b-168,"На единственном брайлевском принтере в ресурсной комнате заклинил ударный узел. Раздатки для сегодняшнего обязательного тестирования ещё не готовили, другого аппарата у организаторов нет.",hardware,high,workplace_support,False,course_ru_synthetic,ru,ru-b-braille-embosser-head,validation,,,,codex_llm
+ru-b-169,"После десятка листов тиснение на одной дорожке совсем плоское. Шаблон проверен контрольным шрифтом, переставляем текст ниже по странице, но расход бумаги вырос.",hardware,medium,workplace_support,False,course_ru_synthetic,ru,ru-b-braille-embosser-head,validation,,,,codex_llm
+ru-b-170,"Брайлер из выездного комплекта при прокрутке стучит, пара точек недодавлена. До следующего выезда месяц, текущие материалы уже размножили.",hardware,low,workplace_support,False,course_ru_synthetic,ru,ru-b-braille-embosser-head,validation,,,,codex_llm
+ru-b-171,"На компьютерах цифровой лаборатории после обновы не видит модуль калибровки. Измеритель на контрольном ПК читает нормально, пока перенесли сверку туда.",software,medium,application_support,False,course_ru_synthetic,ru,ru-b-digitallab-calibration-driver,validation,,,,codex_llm
+ru-b-172,"Новая версия драйвера исключила весь ряд калибровочных адаптеров из списка устройств. Сегодня контрольная серия измерений для группы, других совместимых станций нет.",software,high,application_support,False,course_ru_synthetic,ru,ru-b-digitallab-calibration-driver,validation,,,,codex_llm
+ru-b-173,"Устанавливаем рабочее место для следующего курса электроники. Нужен подходящий драйвер старого калибратора, срок подготовки через три недели.",software,low,application_support,False,course_ru_synthetic,ru,ru-b-digitallab-calibration-driver,validation,,,,codex_llm
+ru-b-174,"В приложении лаборатории кнопка «проверить датчик» стала серой после переустановки драйвера. Снять показания ещё можем, предварительную проверку проводим на старом месте.",software,medium,application_support,False,course_ru_synthetic,ru,ru-b-digitallab-calibration-driver,validation,,,,codex_llm
+ru-b-175,"Калибратор определяется правильно на слепке прошлой версии, на всех новых образах запись об устройстве пропала. Проверку обязательных практических измерений сегодня провести не можем.",software,high,application_support,False,course_ru_synthetic,ru,ru-b-digitallab-calibration-driver,validation,,,,codex_llm
+ru-b-176,"Редактор субтитров закрывается при автоматическом совмещении второй дорожки с речью. Первый файл свели вручную, на всю серию так уйдёт больше времени.",software,medium,application_support,False,course_ru_synthetic,ru,ru-b-caption-aligner-crash,validation,,,,codex_llm
+ru-b-177,"Приложение для выравнивания субтитров вылетает на любом материале после последнего обновления. До начала открытого курса меньше часа, готовых доступных версий роликов нет.",software,high,application_support,False,course_ru_synthetic,ru,ru-b-caption-aligner-crash,validation,,,,codex_llm
+ru-b-178,"В учебном примере выравниватель языка падает, если клип пустой. На текущей подборке работа идёт, хочется поправить к следующим занятиям.",software,low,application_support,False,course_ru_synthetic,ru,ru-b-caption-aligner-crash,validation,,,,codex_llm
+ru-b-179,"Берёт звук, доходит до 98 процентов и закрывается без файла. Напечатанные таймкоды сохранились, собирать можно, но долго.",software,medium,application_support,False,course_ru_synthetic,ru,ru-b-caption-aligner-crash,validation,,,,codex_llm
+ru-b-180,"Пакетная подготовка всех роликов выпуска остановилась на первом клипе с сообщением внутренней ошибки программы синхронизации. Субтитры обязательно нужны для публикации сегодня, старый инструмент сняли.",software,high,application_support,False,course_ru_synthetic,ru,ru-b-caption-aligner-crash,validation,,,,codex_llm
+ru-b-181,"Идёт федеральный срок сдачи выпускных работ, а внешний маршрут до университетского центра приёма пропал. Из нескольких регионов нет соединения, шлюз отвечает только внутри здания, поток поступлений остановился сейчас.",network,critical,network_operations,True,course_ru_synthetic,ru,ru-b-thesis-upload-wan,validation,,,,codex_llm
+ru-b-182,"Из нашего филиала через магистраль не грузится ни приёмная страница, ни хранилище выпускных работ. В другом городе всё работает; у группы истекает окно отправки сегодня.",network,high,network_operations,False,course_ru_synthetic,ru,ru-b-thesis-upload-wan,validation,,,,codex_llm
+ru-b-183,"Шлюз приёма дипломов иногда недоступен с внешних провайдеров, в комплексе по локальной сети открывается сразу. Студенты стали приезжать на площадку, срок завтра вечером.",network,medium,network_operations,False,course_ru_synthetic,ru,ru-b-thesis-upload-wan,validation,,,,codex_llm
+ru-b-184,"На пробной площадке загрузки обнаружили, что резервный маршрут выбирается с задержкой. Официальный приём через месяц, реально никто ещё не отправляет.",network,low,network_operations,False,course_ru_synthetic,ru,ru-b-thesis-upload-wan,validation,,,,codex_llm
+ru-b-185,"Обновление маршрута не восстановило связность центра сдачи работ, мониторинг видит потерю трафика от всех внешних узлов и нескольких кампусов. Платформа действует локально, массовая недоступность длится в период сдачи.",network,critical,network_operations,True,course_ru_synthetic,ru,ru-b-thesis-upload-wan,validation,,,,codex_llm
+ru-b-186,"В систему курсов вхожу, но мой предмет после перевода на другую программу не появился. Материалы пока скидывает староста, прошу проверить зачисление в группу.",access,medium,identity_access,False,course_ru_synthetic,ru,ru-b-lms-enrollment-sync,validation,,,,codex_llm
+ru-b-187,"Обновите списки слушателей в новом курсе, пожалуйста. Преподаватель ещё настраивает задания, приглашения студентам запланированы через две недели.",access,low,identity_access,False,course_ru_synthetic,ru,ru-b-lms-enrollment-sync,validation,,,,codex_llm
+ru-b-188,"У всей новой группы пустой список дисциплин, хотя у старого потока тот же портал открывается. Обязательное первое задание истекает сегодня, преподаватель не может добавить людей сам.",access,high,identity_access,False,course_ru_synthetic,ru,ru-b-lms-enrollment-sync,validation,,,,codex_llm
+ru-b-189,"Списки в учебном отделе обновились, в кабинете дисциплины я всё ещё гость. Читаю материалы, задания сохраняются отдельно до появления прав сдачи.",access,medium,identity_access,False,course_ru_synthetic,ru,ru-b-lms-enrollment-sync,validation,,,,codex_llm
+ru-b-190,"После объединения потоков только переведённые студенты перестали видеть экзаменационный курс. Остальные уже запустили попытки, время для нашей группы идёт, вход в систему есть.",access,high,identity_access,False,course_ru_synthetic,ru,ru-b-lms-enrollment-sync,validation,,,,codex_llm
+ru-b-191,"В почте конференции все заявки с небольшим PDF исчезают из входящих, а тестовое письмо без файла пришло. Приём закрывается сегодня вечером, документы принимают только вложениями.",email,high,messaging_support,False,course_ru_synthetic,ru,ru-b-conference-attachment-filter,validation,,,,codex_llm
+ru-b-192,"У двух докладчиков почтовый фильтр убрал программу из письма без ошибки доставки. Получили копию через портал, нужно сохранить оригинальные вложения в ящике оргкомитета.",email,medium,messaging_support,False,course_ru_synthetic,ru,ru-b-conference-attachment-filter,validation,,,,codex_llm
+ru-b-193,"До открытия приёма проверили, что почтовый ящик конференции задерживает пробный архив во входящем фильтре. Сейчас можно настроить допустимые форматы спокойно.",email,low,messaging_support,False,course_ru_synthetic,ru,ru-b-conference-attachment-filter,validation,,,,codex_llm
+ru-b-194,"На одном исходном письме видно значок вложения, в нашем ящике остался только текст. У коллеги маршрут другой, он уже перенёс файл в общую папку.",email,medium,messaging_support,False,course_ru_synthetic,ru,ru-b-conference-attachment-filter,validation,,,,codex_llm
+ru-b-195,"Подтверждения авторов доставились, но у каждого сообщения исчез подписанный лист. Последний день оформления докладов, по регламенту эти письма должны быть с оригиналами.",email,high,messaging_support,False,course_ru_synthetic,ru,ru-b-conference-attachment-filter,validation,,,,codex_llm
+ru-b-196,"На учебном терминале выдачи оборудования появился неизвестный экран возврата. Данные тренировочные, ничего не вводили, устройство выключили. Нужно уточнить, откуда взялся экран.",security,medium,information_security,False,course_ru_synthetic,ru,ru-b-lending-terminal-compromise,validation,,,,codex_llm
+ru-b-197,"Терминал выдачи сам показал операцию, которую дежурный не начинал, и в журнале неизвестный вход. Остановили работу одного пункта, просим проверить возможную компрометацию.",security,high,information_security,False,course_ru_synthetic,ru,ru-b-lending-terminal-compromise,validation,,,,codex_llm
+ru-b-198,"Несколько пунктов проката показывают подтверждённые неавторизованные операции из терминалов, события идут до сих пор. Уходит информация из записей выдачи, общей остановки через доступные средства добиться не удалось.",security,critical,information_security,True,course_ru_synthetic,ru,ru-b-lending-terminal-compromise,validation,,,,codex_llm
+ru-b-199,"Собираем материалы по завершённой тренировке на макете терминала. Инцидент был учебный, реальных записей нет, нужен плановый разбор странного экрана выдачи.",security,low,information_security,False,course_ru_synthetic,ru,ru-b-lending-terminal-compromise,validation,,,,codex_llm
+ru-b-200,"При возврате оборудования терминал внезапно перешёл в чужой сеанс, после чего появился неизвестный запрос на выгрузку. Аппарат отключён, другие пункты пока без симптомов.",security,high,information_security,False,course_ru_synthetic,ru,ru-b-lending-terminal-compromise,validation,,,,codex_llm
+en-tkt-00101,"Can't send email
+Respected IT team,
+
+I get 'Mailbox full' when I try to send anything. My manager asked me to raise a ticket. In the next few days if possible. I can still work but it's frustrating.
+
+Please revert at the earliest.",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-00101,train,Email/1/2,template
+en-tkt-00146,"High priority: Word keeps changing my document
+Track changes in Word won't turn off on a contract I'm editing. I'm presenting to a client this afternoon. We can't work at all.
+
+Sent from my phone, sorry for typos",software,high,application_support,False,open_hf_synthetic,en,en-Software/7,validation,tkt-00146,validation,Software/7/1,template
+en-tkt-00147,"Battery not holding charge
+the trackpad is lifting up, i think the battery might be swollen. it keeps interrupting my work.",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/4,validation,tkt-00147,test,Hardware/4/2,template
+en-tkt-00197,"Data leak?
+A file with customer data was shared publicly via a link. Please actually fix it this time. I tried logging out and back in. I have admin rights on SAP. Please treat this as an emergency. I'm totally blocked.",security,critical,information_security,True,open_hf_synthetic,en,en-Security/7,validation,tkt-00197,train,Security/7/1,template
+en-tkt-00291,"guest wi-fi
+We have visitors coming on Thursday who will need guest Wi-Fi. It keeps interrupting my work.",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/6,validation,tkt-00291,train,Network/6/0,template
+en-tkt-00334,"Problem sending emails
+IT,
+
+I get 'Mailbox full' when I try to send anything. I already restarted my laptop. Honestly this keeps happening. Only me so far. In the next few days if possible.
+
+Rahul",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-00334,train,Email/1/2,template
+en-tkt-00339,"Request
+Hi IT,
+
+The big screen in meeting room 3A shows nothing when we plug in. The room panel says the device is offline.
+
+The remote has new batteries. The whole Payroll team is affected. Sometime this week would be great.",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/8,validation,tkt-00339,train,Hardware/8/0,template
+en-tkt-00349,"Account locked out
+Respected IT team,
+
+I keep getting locked out every morning even affter resetting my password. I can't do my job until this is fixed.
+
+Kindly help on priority.",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-00349,train,Access/Accounts/1/1,template
+en-tkt-00377,"RE: Something using all the CPU
+Good morning,
+
+Task Manager shows a process called 'Antimalware Service' using most of the memory. I only have Outlook and Excel open.
+
+I've restarted it a few times. I can manage without it for now.
+
+Kind regards,
+Carlos",software,low,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-00377,train,Software/10/2,template
+en-tkt-00383,"Laptop very slow
+Good morning,
+
+Task Manager shows a process called 'Antimalware Service' using most of the memory. Whenever is convenient. It's not stopping me from working.
+
+Kind regards,
+James",software,low,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-00383,train,Software/10/2,template
+en-tkt-00423,"Visitor Wi-Fi access
+Dear IT Support,
+
+We have visitors coming on Wednesday who will need guest Wi-Fi. They're from a client, around 6 people. I'm completely stuck.
+
+Kind regards,
+Mei",network,high,network_operations,False,open_hf_synthetic,en,en-Network/6,validation,tkt-00423,train,Network/6/0,template
+en-tkt-00451,"Slow internet today
+Hi,
+
+Video calls are choppy and freeze for people in the Engineering area. This is my first week so srry if it's a silly question. Honestly this keeps happening. The whole Engineering team is affected. It keeps interrupting my work.
+
+Daniel",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-00451,train,Network/3/2,template
+en-tkt-00543,"Fwd: Request
+Dear IT Support,
+
+The conference camera in Thames isn't working. The room panel says the device is offline. I'm on a Mac. Just me, my colleagues are fine. Whenever you get a chance.
+
+Kind regards,
+Hannah",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/8,validation,tkt-00543,train,Hardware/8/1,template
+en-tkt-00553,"Laptop battery draining fast
+my battery goes from 100% to 20% in about an hour. i can't do any work at all.",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Hardware/4,validation,tkt-00553,test,Hardware/4/0,template
+en-tkt-00575,"Computer running slow
+Hi,
+
+Something is using 100% CPU and my laptop is basically unusable. This is the third time I've reported this. It's making everything take twice as long.",software,medium,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-00575,test,Software/10/1,template
+en-tkt-00577,"slow network
+Video calls are choppy and freeze for people in the Marketing area. The whole Marketing team is affected.",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-00577,train,Network/3/2,template
+en-tkt-00622,"Fan very loud
+The laptop gets really hot and the fan is loud all the time. Honestly this keeps happening. It's more of a request than a problem.",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/5,validation,tkt-00622,train,Hardware/5/0,template
+en-tkt-00666,"Slow network
+downloads crawl at about 1 mbps in the office. i need this sorted before my noon meeting.
+
+Sent from Outlook for Android",network,high,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-00666,validation,Network/3/1,template
+en-tkt-00764,"Email sending issue
+hey team
+
+My emails are stuck in the Outbox. Sending from webmail works.
+
+The internet works fine. Ticket number from last time was INC08482.
+
+Thanks a lot",email,high,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-00764,train,Email/1/1,template
+en-tkt-00784,"Locked out again
+Good morning,
+
+My account is locked after too many attempts. This is for our CEO, who is presenting to investors at 11:30. Please treat this as an emergency. We can't work at all.
+
+Many thanks,
+Tom",access,critical,identity_access,True,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-00784,train,Access/Accounts/1/0,template
+en-tkt-00787,"Laptop battery draining fast
+Hi
+
+the trackpad is lifting up, i think the battery might be swollen. no rush. nobody else has mentioned it. it's slowing me down quite a bit.
+
+Sent from Outlook for Android",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/4,validation,tkt-00787,test,Hardware/4/2,template
+en-tkt-00807,"Locked out again
+I keep getting locked out every morning even after resetting my password. I've been waiting two days for a reply already. Could someone look at it before Friday? It's not stopping me from working.
+
+Mei",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-00807,train,Access/Accounts/1/1,template
+en-tkt-00858,"request
+Our outgoing emails are being rejected as spam by customers' mail servers. Every department is reporting it.",email,critical,messaging_support,True,open_hf_synthetic,en,en-Email/7,validation,tkt-00858,train,Email/7/1,template
+en-tkt-00893,"Laptop very slow
+Hello IT team,
+
+Task Manager shows a process called 'Antimalware Service' using most of the memory. I've restarted it a few times. Only me so far. I can manage without it for now.
+
+Best regards,
+Olga (Payroll)",software,low,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-00893,train,Software/10/2,template
+en-tkt-00934,"RE: Can't send email
+Hi IT,
+
+my emails are stuck in the outbox. its not a big deal.",email,low,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-00934,train,Email/1/1,template
+en-tkt-00937,"!! Something using all the CPU
+Hello IT team,
+
+Something is using 100% CPU and my laptop is basically unusable. Ticket number from last time was INC010482. Whenever you get a chance. I can't do any work at all.
+
+Kind regards,
+Olga",software,high,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-00937,test,Software/10/1,template
+en-tkt-00955,"Problem with Word
+Word keeps changing my document formatting every time I save.",software,medium,application_support,False,open_hf_synthetic,en,en-Software/7,validation,tkt-00955,train,Software/7/0,template
+en-tkt-01018,"Email outage?
+Hello IT team,
+
+We haven't received any email for the last hour. The bounce message mentions an SPF failure. Nobody in the company can work. I can't do my job until this is fixed. Please treat this as an emergency.
+
+Thank you in advance.
+Ben",email,critical,messaging_support,True,open_hf_synthetic,en,en-Email/7,validation,tkt-01018,train,Email/7/0,template
+en-tkt-01142,"asap: laptop battery draining fast
+My battery goes from 100% to 20% in about an hour. Batteery health in settings says 'Service recommended'. The laptop is about three years old.
+
+I already restarted my laptop. No rush. We can't work at all.
+
+Sent from my iPhone",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Hardware/4,validation,tkt-01142,test,Hardware/4/0,template
+en-tkt-01165,"Laptop very slow
+My computer is very slow, it takes 10 minutes to start and every program lags. I've been waiting two days for a reply already. It's only affecting me as far as I know. I'm losing time every day because of this. No rush.
+
+Omar",software,high,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-01165,train,Software/10/0,template
+en-tkt-01195,"Email on my phone
+Dear IT Support,
+
+Email stopped syncing on my iPhone after I changed my password. I'm using the Outlook app.
+
+Ticket number from last time was INC010482. Nobody else has mentioned it. In the next few days if possible.
+
+Kind regards,
+Rahul",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/6,validation,tkt-01195,test,Email/6/0,template
+en-tkt-01269,"Sensitive data shared by mistake
+Good morning,
+
+I accidentally sent a spreadsheet with employee salaries to an external address. I tried to recall the message. I don't know who has opened it.
+
+I'm in the Dublin office this week. I can't do my job until this is fixed. Please could it be fixed today?
+
+Many thanks,
+Daniel",security,high,information_security,False,open_hf_synthetic,en,en-Security/7,validation,tkt-01269,validation,Security/7/0,template
+en-tkt-01451,"High priority: Firefox problems
+Hi!
+
+Firefox keeps crashing when I have more than a few tabs open. I've disabled my extensions. I already restarted my laptop. Only me so far. No rush.
+
+Thanks a lot",software,medium,application_support,False,open_hf_synthetic,en,en-Software/5,validation,tkt-01451,validation,Software/5/0,template
+en-tkt-01519,"laptop getting very hot
+My HP EliteBook 840 gets so hot it switches itself off during video calls. I keep it on a desk, not on my lap. We have a deadline at 4:30 today. We can't work at all.
+
+Sent from my phone, sorry for typos",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Hardware/5,validation,tkt-01519,train,Hardware/5/1,template
+en-tkt-01541,"Email outage?
+Dear IT Support,
+
+The invoices@ mailbox stopped receiving, and customers send payment confirmations there. The bounce message mentions an SPF failure. We need help right now. Our support line is down and customers can't reach us. We can't work at all.
+
+Kind regards,
+Carlos",email,critical,messaging_support,True,open_hf_synthetic,en,en-Email/7,validation,tkt-01541,train,Email/7/2,template
+en-tkt-01614,"Not working
+Hello team,
+
+Task Manager shows a process called 'Antimalware Service' using most of the memory. Please could it be fixed today?
+
+Thanks and regards,
+Sophie",software,high,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-01614,train,Software/10/2,template
+en-tkt-01625,"Email sending issue
+Hiya,
+
+My emails are stuck in the Outbox. Only me so far.",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-01625,train,Email/1/1,template
+en-tkt-01638,"Mailbox size warning
+Dear Service Desk,
+
+How do I archive old emails? My mailbox is at 49.5 GB. Only me so far. I can stil work but it's frustrating.
+
+Kind regards,
+James",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/5,validation,tkt-01638,train,Email/5/1,template
+en-tkt-01688,"URGENT: Display problem on Dell Latitude 7440
+i dropped my dell latitude 7440 and now the screen has a crack across the corner. no rush.",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/1,validation,tkt-01688,train,Hardware/1/1,template
+en-tkt-01749,"Problem sending emails
+Hiya,
+
+Every email I send to external addresses bounces back with '550 5.7.1'. Sending from webmail works. The internet works fine.
+
+My manager asked me to raise a ticket. It keeps interrupting my work. Would be good to get this sorted this week. Only me so far.
+
+Thanks a lot",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-01749,train,Email/1/0,template
+en-tkt-01764,"Safari problems
+Hi,
+
+Safari says my profile could not be loaded. I reinstalled it yesterday.
+
+I've disabled my extensions. I'm working from home today. Please actually fix it this time.",software,medium,application_support,False,open_hf_synthetic,en,en-Software/5,validation,tkt-01764,train,Software/5/1,template
+en-tkt-01870,"High priority: Word keeps changing my document
+Word keeps changing my document formatting every tiime I save. It ony happens with this one document. Ticket number from last time was INC04482.
+
+Im completely stuck. Im presenting to a client this afternoon. Nobody else has mentioned it.
+
+thanks!",software,high,application_support,False,open_hf_synthetic,en,en-Software/7,validation,tkt-01870,train,Software/7/0,template
+en-tkt-01934,"network very slow
+Downloads crawl at about 1 Mbps in the office. Only me so far.",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-01934,validation,Network/3/1,template
+en-tkt-02043,"URGENT - Sent data to the wrong person
+Good morning,
+
+A file with customer data was shared publicly via a link. Everyone sitting near me has the same issue. We can't work at all. Please treat this as an emergency.
+
+Kind regards,
+Rahul",security,high,information_security,False,open_hf_synthetic,en,en-Security/7,validation,tkt-02043,train,Security/7/1,template
+en-tkt-02081,"Work email on mobile
+Morning all,
+
+can you help me set up work email on my new android phone? whenever you get a chance.
+
+thanks!",email,low,messaging_support,False,open_hf_synthetic,en,en-Email/6,validation,tkt-02081,train,Email/6/1,template
+en-tkt-02116,"Locked out again
+Hello team,
+
+My account is locked after too many attempts. I think my old phone might still have my email set up with the old password. I'm on a Mac.
+
+Please could it be fixed today? I'm completely stuck. It's only affecting me as far as I know.
+
+Please revert at the earliest.",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-02116,train,Access/Accounts/1/0,template
+en-tkt-02133,"Account keeps locking
+Dear IT Support,
+
+My account is locked after too many attempts. I think my old phone might still have my email set up with the old password. We need help right now. It's for the CFO, and the board meeting starts in an hour. We can't work at all.
+
+Best regards,
+Tom (Operations)",access,critical,identity_access,True,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-02133,train,Access/Accounts/1/0,template
+en-tkt-02169,"How to archive email
+Hi IT,
+
+i keep getting warnings that my mailbox is almost full. i can manage without it for now. not urgent. nobody else has mentioned it.",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/5,validation,tkt-02169,train,Email/5/0,template
+en-tkt-02301,"Visitor Wi-Fi access
+Hello IT team,
+
+The guest Wi-Fi portal isn't sending the access code to our visitors. They're from a client, around 6 people.
+
+I can still work but it's frustrating. In the next few days if possible.
+
+Thank you in advance.
+Mei",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/6,validation,tkt-02301,train,Network/6/1,template
+en-tkt-02335,"Laptop battery draining fast
+Good morning,
+
+My battery goes from 100% to 20% in about an hour. Battery health in settings says 'Service recommended'. The laptop is about three years old.
+
+Ticket number from last time was INC05482. It's only affecting me as far as I know. Sometime this week would be great.
+
+Many thanks,
+Fatima",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/4,validation,tkt-02335,test,Hardware/4/0,template
+en-tkt-02346,"Something wrong with my screen
+The screen goes dim and I can't change the brightness. Would be good to get this sorted this week.",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/1,validation,tkt-02346,train,Hardware/1/3,template
+en-tkt-02437,"Word keeps changing my document
+Hello IT team,
+
+Track changes in Word won't turn off on a contract I'm editing. It only happens with this one document. I tried logging out and back in. I can still work but it's frustrating. It's only affecting me as far as I know. No rush.
+
+Best regards,
+Mei (Logistics)",software,low,application_support,False,open_hf_synthetic,en,en-Software/7,validation,tkt-02437,validation,Software/7/1,template
+en-tkt-02445,"battery problem
+My battery goes from 100% to 20% in about an hour. I can still wwork but its frustrating.",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/4,validation,tkt-02445,test,Hardware/4/0,template
+en-tkt-02448,"Word keeps changing my document
+hey team
+
+word keeps changign my document formatting every time i save. sometime this week would be great. separately, could you add me to the all-staff list?
+
+cheers, James",software,medium,application_support,False,open_hf_synthetic,en,en-Software/7,validation,tkt-02448,train,Software/7/0,template
+en-tkt-02472,"Laptop overheating
+Respected IT team,
+
+My work laptop gets so hot it switches itself off during video calls. It happens even with only the browser open.
+
+I keep it on a desk, not on my lap. It's only affecting me as far as I know.
+
+Kindly do the needful.",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/5,validation,tkt-02472,train,Hardware/5/1,template
+en-tkt-02519,"Issue
+Dear Sir/Madam,
+
+My battery goes from 100% to 20% in about an hour. I have a workaround for now.
+
+Kindly do the needful.",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/4,validation,tkt-02519,test,Hardware/4/0,template
+en-tkt-02545,"locked out again
+My account is locked after too many attempts. Whenever you get a chance.",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-02545,train,Access/Accounts/1/0,template
+en-tkt-02627,"Problem sending emails
+Every email I send to external addresses bounces back with '550 5.7.1'. The internet works fine. It's more of a request than a problem. Whenever you get a chance.
+
+thanks!",email,low,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-02627,train,Email/1/0,template
+en-tkt-02659,"laptop screen issue
+Hi
+
+There are coloured lines across my screen and it's getting worse. It started for about an hour. Restarting doesn't help.
+
+We can't work at all. Please could it be fixed today? Just me, my colleagues are fine.
+
+Sent from my phone, sorry for typos",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Hardware/1,validation,tkt-02659,train,Hardware/1/2,template
+en-tkt-02695,"Can't send email
+Hi
+
+My emails are stuck in the Outbox. The internet woorks fine. Sending from webmaail works.
+
+I already restarted my machine. Just me, my colleagues are fine. It keeps interrupting my work. Sometime thiis week would be great.
+
+Sent from my iPhone",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-02695,train,Email/1/1,template
+en-tkt-02698,"Account locked out
+Morning all,
+
+I keep getting locked out every morning even after resetting my password. I think my old phone might still have my email set up with the old password. Nobody else has mentioned it. While I have you, could someone instaall Notepad++ for me when you have time?
+
+thanks!",access,high,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-02698,train,Access/Accounts/1/1,template
+en-tkt-02742,"Computer running slow
+Dear IT Support,
+
+Task Manager shows a process called 'Antimalware Service' using most of the memory. I only have Outlook and Excel open. I've restarted it a few times.
+
+Kind regards,
+Arjun",software,high,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-02742,train,Software/10/2,template
+en-tkt-02747,"problem with edge
+edge keeps crashing wheen i have more than a few tabs open. i reinstalled it yesterday. it's more of a request than a problem. ps: the scanner on our floor sometimes takes ages to send.
+
+Sent from my iPhone",software,medium,application_support,False,open_hf_synthetic,en,en-Software/5,validation,tkt-02747,validation,Software/5/0,template
+en-tkt-02786,"URGENT: Slow internet today
+Respected IT team,
+
+Everything online is really slow today, copying files to the Marketing team files takes ages. I cannot do any work at all. The whole Logistics team is affected. Please could it be fixed today?
+
+Kindly do the needful.",network,high,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-02786,train,Network/3/0,template
+en-tkt-02824,"Quick question
+Hi!
+
+How do I archive old emails? My mailbox is at 49.5 GB. Whenever you get a chance.
+
+thanks!",email,low,messaging_support,False,open_hf_synthetic,en,en-Email/5,validation,tkt-02824,train,Email/5/1,template
+en-tkt-02860,"Slow network
+Dear Sir/Madam,
+
+Everything online is really slow today, copying files to the HR SharePoint site takes ages. I'm in the Pune office this week. Sometime this week would be great. It keeps interrupting my work. It's happening to everyone in my team.
+
+Thanks and regards,
+Daniel",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-02860,train,Network/3/0,template
+en-tkt-02891,"How to archive email
+Dear Service Desk,
+
+I keep getting warnings that my mailbox is almost full. Only me so far.
+
+Best regards,
+James (Payroll)",email,low,messaging_support,False,open_hf_synthetic,en,en-Email/5,validation,tkt-02891,train,Email/5/0,template
+en-tkt-02905,"problem
+track changes in word wont turn off on a contract im editing. nobody else has mentioned it. in the next few days if possible. i have a workaround for now.
+
+Sent from my phone, sorry for typos",software,medium,application_support,False,open_hf_synthetic,en,en-Software/7,validation,tkt-02905,validation,Software/7/1,template
+en-tkt-02948,"Help
+Hello IT team,
+
+Edge says my profile could not be loaded. This is my first week so sorry if it's a silly question.
+
+Many thanks,
+Aisha",software,medium,application_support,False,open_hf_synthetic,en,en-Software/5,validation,tkt-02948,train,Software/5/1,template
+en-tkt-02965,"Laptop very slow
+hey team
+
+Something is using 100% CPU and my laptop is basically unusable. I've restarted it a few times.
+
+I only have Outlook and Excel open. I tried logging out and back in. It's not stopping me from working.
+
+Thanks a lot",software,medium,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-02965,test,Software/10/1,template
+en-tkt-03012,"issue
+Hi
+
+Our outgoing emails are being rejected as spam by customers mail servers. Webmail shows the same. The bounce message mentions an SPF failure.
+
+This is my first week so sorry if its a silly question. Everyone sitting near me has the same issue. I cant do my job until this is fixed.
+
+Sent from my iPhone",email,high,messaging_support,False,open_hf_synthetic,en,en-Email/7,validation,tkt-03012,train,Email/7/1,template
+en-tkt-03022,"ASAP: Slow internet today
+Hi IT,
+
+Video calls are choppy and freeze for people in the Design area. Its worse in the afternoon. Payroll has to be submitted by end of day. 15 people in Design have the same problem.",network,high,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-03022,train,Network/3/2,template
+en-tkt-03039,"Slow network
+Hiya,
+
+downloads crawl at about 1 mbps in the office. it's worse in the afternoon. only me so far. sometime this week would be great.",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-03039,validation,Network/3/1,template
+en-tkt-03051,"Problem in meeting room Thames
+The conference camera in Thames isn't working. Honestly this keeps happening. It's only affecting me as far as I know.",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/8,validation,tkt-03051,train,Hardware/8/1,template
+en-tkt-03077,"Computer running slow
+Hiya,
+
+my computer is very slow, it takes 10 minutes to start and every progam lags. it's slowing me down quite a bit. it's only affecting me as far as i know.
+
+thanks!",software,medium,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-03077,train,Software/10/0,template
+en-tkt-03124,"urgent: mail issue
+our outgoing emails are being rejected as spam by customers' mail servers. the bounce message mentions an spf failure. i'm working from home today. i can't do any work at all. unrelated, but is it okay to use my personal usb stick for presentations?
+
+Sent from my iPhone",email,critical,messaging_support,True,open_hf_synthetic,en,en-Email/7,validation,tkt-03124,train,Email/7/1,template
+en-tkt-03125,"!! Laptop overheating
+Good morning,
+
+The machine gets really hot and the fan is loud all the time. Only me so far. We can't work at all. While I have you, Excel has been a bit slow lately, not a big deal.
+
+Many thanks,
+Lucas",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Hardware/5,validation,tkt-03125,train,Hardware/5/0,template
+en-tkt-03188,"laptop getting very hot
+the laptop gets super hot and the fan is loud all the time. it happens even with only the browser open.
+
+i keep it on a desk, not on my lap. whenever you get a chance. separately, could someone install notepad++ for me when you have time?
+
+Sent from my iPhone",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/5,validation,tkt-03188,train,Hardware/5/0,template
+en-tkt-03224,"The boardroom AV issue
+Respected IT team,
+
+The conference camera in the boardroom isn't working. We cannot work at all.
+
+Thanks and regards,
+Rahul",hardware,high,workplace_support,False,open_hf_synthetic,en,en-Hardware/8,validation,tkt-03224,train,Hardware/8/1,template
+en-tkt-03236,"Email sending issue
+Dear Sir/Madam,
+
+Every email I send to external addresses bounces back with '550 5.7.1'. The internet works fine.
+
+Sending from webmail works. I can't do my job until this is fixed. No rush.
+
+Please revert at the earliest.",email,high,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-03236,train,Email/1/0,template
+en-tkt-03295,"Locked out again
+Good morning,
+
+I keep getting locked out every morning even after resetting my password. Just me, my colleagues are fine.
+
+Kind regards,
+Grace",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-03295,train,Access/Accounts/1/1,template
+en-tkt-03315,"data leak?
+a file with customer data was shared publicly via a link. the device has all our customer records on it.",security,critical,information_security,True,open_hf_synthetic,en,en-Security/7,validation,tkt-03315,train,Security/7/1,template
+en-tkt-03320,"Meeting room equipment not working
+Hiya,
+
+The prjoector in the training rom keeps turning itself off after a few minutes. In the nexxt few days if possible. A few of us on the ground floor are affected.
+
+thx",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/8,validation,tkt-03320,train,Hardware/8/2,template
+en-tkt-03356,"Can't send email
+Dear IT Support,
+
+My emails are stuck in the Outbox. I'm completely stuck.
+
+Many thanks,
+Lucas",email,high,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-03356,train,Email/1/1,template
+en-tkt-03444,"Meeting room equipment not working
+hey team
+
+the big screen in meeting room 4.12 shows nothing when we plug in. the room panel says the device is offline. we trieed both hdmi cables on the table.
+
+the remote has new batteries. this is my first week so sorry if it's a silly question. it's more of a request than a problem. not urgent.",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/8,validation,tkt-03444,train,Hardware/8/0,template
+en-tkt-03551,"Account keeps locking
+My account is locked after too many attempts. I think my old phone might still have my email set up with the old password. I tried logging out and back in.
+
+It's making everything take twice as long. Nobody else has mentioned it. Not urgent. While I have you, who do I ask about a parking permit?
+
+Thanks a lot",access,medium,identity_access,False,open_hf_synthetic,en,en-Access/Accounts/1,validation,tkt-03551,train,Access/Accounts/1/0,template
+en-tkt-03595,"!! Chrome problems
+Good morning,
+
+Some buttons in the CRM don't woork in Chrome but do work in another browser. I've disabled my extensions. Only me so far. In the next few dayys if possible. I can still work but it's frustrating.
+
+Many thanks,
+Fatima",software,medium,application_support,False,open_hf_synthetic,en,en-Software/5,validation,tkt-03595,train,Software/5/2,template
+en-tkt-03614,"Laptop screen issue
+Good morning,
+
+The screen goes dim and I can't change the brightness. No rush.
+
+Many thanks,
+Grace",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/1,validation,tkt-03614,train,Hardware/1/3,template
+en-tkt-03647,"High priority: Guest wifi for visitors
+Respected IT team,
+
+The guest Wi-Fi portal isn't sending the access code to our visitors. I can manage without it for now.
+
+Please revert at the earliest.",network,medium,network_operations,False,open_hf_synthetic,en,en-Network/6,validation,tkt-03647,train,Network/6/1,template
+en-tkt-03657,"Visitor Wi-Fi access
+Dear Service Desk,
+
+The guest Wi-Fi portal isn't sending the access code to our visitors. I'm on a Mac. I'm presenting to a client this afternoon. I can't do any work at all.
+
+Best regards,
+Daniel (Engineering)",network,high,network_operations,False,open_hf_synthetic,en,en-Network/6,validation,tkt-03657,train,Network/6/1,template
+en-tkt-03685,"sent data to the wrong person
+i accidentally sent a spreadsheet with employee salaries to an external address. i don't know who has opened it.
+
+Sent from my iPhone",security,high,information_security,False,open_hf_synthetic,en,en-Security/7,validation,tkt-03685,validation,Security/7/0,template
+en-tkt-03765,"Email problem
+We haven't received any email for the last hour. Nobody in the company can work.",email,critical,messaging_support,True,open_hf_synthetic,en,en-Email/7,validation,tkt-03765,train,Email/7/0,template
+en-tkt-03773,"Laptop battery draining fast
+Morning all,
+
+My battery goes from 100% to 20% in about an hour. Ticket number from last time was INC06482. Just me, my colleagues are fine. I can still work but it's frustrating. Could someone look at it before Friday?
+
+thx",hardware,low,workplace_support,False,open_hf_synthetic,en,en-Hardware/4,validation,tkt-03773,test,Hardware/4/0,template
+en-tkt-03790,"Help
+ideo calls are choppy and freeze for people in the Engineering area. Honestly this keeps happening. It's not a big deal. Just me, my colleagues are fine.
+
+Thanks.",network,low,network_operations,False,open_hf_synthetic,en,en-Network/3,validation,tkt-03790,train,Network/3/2,template
+en-tkt-03815,"Visitor Wi-Fi access
+the guest wi-fi portal isnt sending the access code to our visitors. theyre from a client, arounnd 6 people.
+
+i already retsarted my laptop. its onyl affecting me as far as i know. ps: my mailbox keeps saying its almost full.
+
+Sent from my phone, sorry for typos",network,low,network_operations,False,open_hf_synthetic,en,en-Network/6,validation,tkt-03815,train,Network/6/1,template
+en-tkt-03831,"Laptop very slow
+Something is using 100% CPU and my laptop is basically unusable. I've been waiting two days for a reply already. I only have Outlook and Excel open. Whenever you get a chance. I can still work but it's frustrating. Nobody else has mentioned it. Separately, my mouse is a bit worn out, could I get a new one at some point?",software,medium,application_support,False,open_hf_synthetic,en,en-Software/10,validation,tkt-03831,test,Software/10/1,template
+en-tkt-03832,"Word keeps changing my document
+Hello IT team,
+
+Word keeps changing my document formatting every time I save. This is my first week so sorry if it's a silly question.
+
+Kind regards,
+Sophie",software,high,application_support,False,open_hf_synthetic,en,en-Software/7,validation,tkt-03832,train,Software/7/0,template
+en-tkt-03901,"Problem sending emails
+every email i send to external addresses bounces back with 550 5.7.1. nobody else has mentioned it.",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/1,validation,tkt-03901,train,Email/1/0,template
+en-tkt-03906,"Fan very loud
+Hello team,
+
+The laptop gets super hot and the fan is loud all the time. It happens even with only the browser open.
+
+I keep it on a desk, not on my lap. Would be good to get this sorted this week. Just me, my colleagues are fine.
+
+Please revert at the earliest.",hardware,medium,workplace_support,False,open_hf_synthetic,en,en-Hardware/5,validation,tkt-03906,train,Hardware/5/0,template
+en-tkt-03929,"Work email on mobile
+Dear IT Support,
+
+Email stopped syncing on my iPhone after I changed my password. I'm using the Outlook app.
+
+I'm on a Mac. Nobody else has mentioned it.
+
+Many thanks,
+Aisha",email,medium,messaging_support,False,open_hf_synthetic,en,en-Email/6,validation,tkt-03929,test,Email/6/0,template

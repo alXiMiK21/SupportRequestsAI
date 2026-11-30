@@ -1,0 +1,9 @@
+artifact_location: file:///home/artem/Documents/VScode/SupportRequestsAI/experiments/local_cpu/mlruns/160598406357069201
+creation_time: 1795771341863
+effective_trace_archival_retention: null
+experiment_id: '160598406357069201'
+last_update_time: 1795771341863
+lifecycle_stage: active
+name: iis_variant5_ticket_triage
+trace_location: null
+workspace: default

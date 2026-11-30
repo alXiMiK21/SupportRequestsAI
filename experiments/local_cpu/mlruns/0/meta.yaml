@@ -1,0 +1,9 @@
+artifact_location: file:///home/artem/Documents/VScode/SupportRequestsAI/experiments/local_cpu/mlruns/0
+creation_time: 1795771341846
+effective_trace_archival_retention: null
+experiment_id: '0'
+last_update_time: 1795771341846
+lifecycle_stage: active
+name: Default
+trace_location: null
+workspace: default

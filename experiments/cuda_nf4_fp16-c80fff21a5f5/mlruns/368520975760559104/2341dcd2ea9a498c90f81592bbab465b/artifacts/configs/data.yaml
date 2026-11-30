@@ -1,0 +1,99 @@
+schema_version: 1
+seed: 42
+model_input_fields: [text]
+
+open_source:
+  repository: shreyabatra6/it-ticket-triage
+  revision: 6b33364b81ac3189fc69504e75292c2059c8a3e1
+  download_base: https://huggingface.co/datasets/shreyabatra6/it-ticket-triage/resolve/6b33364b81ac3189fc69504e75292c2059c8a3e1
+  files:
+    train: data/train-00000-of-00001.parquet
+    validation: data/validation-00000-of-00001.parquet
+    test: data/test-00000-of-00001.parquet
+  sha256:
+    train: b298c34c5bc8af396d6970f92486ded6fe548e7ad314303b732b1cbd3fd72837
+    validation: 371026a9bd395944bed456931a248d91826267b5f03a60ca65e2ef324891d4e1
+    test: 39e7d2d0e0b203282a9bc246b44cd3f3ca854dc22076ef49e133b0024c8a3e39
+  license: Apache-2.0
+  source: open_hf_synthetic
+  language: en
+  source_fields:
+    id: id
+    text: [subject, body]
+    category: category
+    priority: priority
+    generator: source
+    template: template_id
+  category_map:
+    Hardware: hardware
+    Printer: hardware
+    Software: software
+    Network: network
+    Access/Accounts: access
+    Email: email
+    Security: security
+  excluded_categories: [Other]
+  priority_map:
+    Low: low
+    Medium: medium
+    High: high
+    Critical: critical
+  group_by_template_drop_last_segments: 1
+  regroup_all_published_splits: true
+  split_method: stratified_group_k_fold
+  fold_count: 5
+  max_candidate_seeds: 20
+  max_rows:
+    validation: 100
+    test: 100
+
+course_synthetic:
+  source: course_ru_synthetic
+  language: ru
+  family_size: 5
+  families:
+    train: 64
+    validation: 16
+    test: 20
+  rows:
+    train: 320
+    validation: 80
+    test: 100
+  test_target_priorities:
+    low: 20
+    medium: 30
+    high: 30
+    critical: 20
+  test_targets_are_generation_quotas: true
+  manual_review_required: true
+  manual_review_table: data/eval/review.xlsx
+
+taxonomy:
+  categories: [hardware, software, network, access, email, security]
+  priorities: [low, medium, high, critical]
+  critical_priorities: [critical]
+  team_by_category:
+    hardware: workplace_support
+    software: application_support
+    network: network_operations
+    access: identity_access
+    email: messaging_support
+    security: information_security
+  unknown_category: unknown
+  unknown_priority: unknown
+  fallback_team: service_desk
+
+leakage_check:
+  family_field: scenario_family_id
+  text_hash: sha256
+  near_duplicate_review:
+    word_trigram_jaccard_minimum: 0.80
+    char_ngram_cosine_minimum: 0.90
+    char_ngram_range: [3, 5]
+
+paths:
+  processed_train: data/processed/train.csv
+  processed_validation: data/processed/validation.csv
+  processed_test: data/processed/test.csv
+  eval_manifest: data/eval/manifest.json
+  leakage_report: results/leakage_report.md

@@ -1,0 +1,107 @@
+[
+  {
+    "ticket_id": "ru-a-163",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Языковая модель предложила категорию и приоритет по тексту обращения.",
+    "status": "classified",
+    "branch": "small_llm",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "prompt_version": "triage_v1"
+    },
+    "latency_s": 1.9635841070121387
+  },
+  {
+    "ticket_id": "ru-a-161",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Языковая модель предложила категорию и приоритет по тексту обращения.",
+    "status": "classified",
+    "branch": "small_llm",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "prompt_version": "triage_v1"
+    },
+    "latency_s": 1.7654248789913254
+  },
+  {
+    "ticket_id": "ru-a-162",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Языковая модель предложила категорию и приоритет по тексту обращения.",
+    "status": "classified",
+    "branch": "small_llm",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "prompt_version": "triage_v1"
+    },
+    "latency_s": 1.7921948150033131
+  },
+  {
+    "ticket_id": "ru-a-176",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Языковая модель предложила категорию и приоритет по тексту обращения.",
+    "status": "classified",
+    "branch": "small_llm",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "prompt_version": "triage_v1"
+    },
+    "latency_s": 1.8871220370056108
+  },
+  {
+    "ticket_id": "ru-a-164",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Языковая модель предложила категорию и приоритет по тексту обращения.",
+    "status": "classified",
+    "branch": "small_llm",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "prompt_version": "triage_v1"
+    },
+    "latency_s": 1.834603972005425
+  }
+]
