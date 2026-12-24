@@ -1,0 +1,239 @@
+schema_version: 1
+
+# Regexes see NFKC case-folded clauses. A fact's exclusion applies only to
+# its matching clause so a denied issue does not hide a later affirmative report.
+fact_patterns:
+  hardware_object:
+    patterns:
+      - '\b(?:принтер|монитор|проектор|сканер|картридж|копир|клавиатур|экран|ноутбук|системни|батаре|зарядк|веб.?камер|гарнитур|микрофон|наушник|штекер|сенсор|киоск|тиснени|брайлер|мыш[ьи]|кулер|док.станц)\w*'
+      - '\b(?:printers?|scanners?|copiers?|monitors?|displays?|projectors?|webcams?|laptops?|keyboards?|desktops?|headsets?|chargers?|batter(?:y|ies)|screens?|fans?|dock(?:ing stations?)?|usb ports?|hdmi|toner)\b'
+  hardware_symptom:
+    patterns:
+      - 'не (?:включа|заряжа|печата|сканиру|реагиру|загружа|видит сигнал|воспринимает нажат)|замят|зажев|заклини|черн\w* экран|трещин|мерца|люфт|перегрев|гудит|искрит|отключаетс|перелом|перегорел|молчит|тускло|бледн|фыркает|щелкает|пятно в цент|полос\w* на (?:экране|изображении)|нет (?:изображения|сигнала)'
+      - '\b(?:paper jam|jammed|toner|black screen|no signal|flicker\w*|overheat\w*|cracked|swollen|charging|won''t (?:charge|turn on|power on|boot|print)|stuck in the (?:tray|queue)|not printing|prints? blank|the screen is blank|loud fan)\b'
+  hardware_signature:
+    patterns:
+      - 'замяти\w* бумаги|кончил[аи]сь бумага|физическ\w* поврежден|разб[еи]т\w* (?:экран|корпус)|вздул\w* аккумулятор|нет питания (?:у|на рабочих мест)|обесточ\w* (?:зал|компьютер|рабоч\w* мест)|сенсор\w* (?:киоск\w* )?.{0,20}не (?:реагиру|воспринимает)|микрофон.{0,20}(?:молчит|фыркает|не (?:работает|записывает))|ламп\w* (?:проект\w* )?.{0,15}перегорел'
+      - '\b(?:paper jams?|paper tray|print quality|cracked screen|physical damage|swollen battery|stopped charging|power supply failed|no power to the workstations)\b'
+  software_object:
+    patterns:
+      - '\b(?:программ|приложен|компилятор|сборк|обновлен|операционн|драйвер|лицензи|табличн|редактор|плагин|браузер|платформ|портал|сервис|модул|выгрузк|просмотрщик|выравниват|установщик|обнов[ау]|pdf|lms|moodle|windows|linux|андроид|каталог (?:приложен|по))\w*'
+      - '\b(?:apps?|applications?|software|compiler|build|moodle|lms|windows|excel|sap|browser|portal|licenses?|software updates?|powerpoint|vpn client installer|driver|accounting package|installer|plug-ins?|extensions?|dashboard|runtime|desktop app)\b'
+  software_symptom:
+    patterns:
+      - 'не (?:запуска|устанавли|сохраня|открыва|появля|выгружа|отобража|реагиру|видит модул)|не удалось (?:сохран|загруз|установ|отрисов)|сбой|ошибк|вылета|зависа|зацикли|застр|падает|код (?:500|502|503)|обновлен|вылет|закрыва\w* (?:при|без)|сер\w* кнопк|кнопк\w* .*стал\w* сер'
+      - '\b(?:crash\w*|freez\w*|hangs?|\w+ error|error code|not responding|won''t (?:open|launch|install|start|save|update)|fail\w* to (?:launch|install|update|save)|broken|install|updates?|license expired|read.only|blank page|incompatible)\b'
+  software_signature:
+    patterns:
+      - 'ошибк\w* компиляц|компилятор|лицензи\w* (?:истек|законч|отозван|не продл)|сервер лицензий|установ\w* программ|приложен\w* (?:пада|вылета|зависа)|син\w* экран|обновлен\w* (?:ос|windows|драйвера)'
+      - '\b(?:blue screen of death|failed to install|installing the software|compiler error|application crash|application license|software license|license server|lms module|windows update)\b'
+  network_object:
+    patterns:
+      - '\b(?:wi[ -]?fi|vpn|впн|вай[ -]?фай|dns|dhcp|ssid|lan|интернет|маршрутизатор|роутер|туннел|сетев\w* (?:порт|кабел|адрес|узе|адаптер)|точк\w* доступа|связ[ьи]|связност|пинг|трафик|пропускн\w* способност|шлюз|сетк|сет[ьи])\w*'
+      - '\b(?:network|internet|vpn|wi-?fi|wireless|dns|dhcp|ssid|router|lan|ethernet|connection|access points?|tunnel|latency|packet loss|bandwidth)\b'
+  network_symptom:
+    patterns:
+      - 'соединени\w* (?:рвет|разрыва|пропада)|обрыв|потер\w* (?:связи|пакет|трафик)|не (?:соединя|подключа|разреша|видит сет)|пропада|пропал|нестабил|неопознанн|тормоз|без связи|вне кампуса|переподключ|не присваива\w* адрес|нет соединени|не восстановил\w* связност|связ\w* .{0,15}не работа'
+      - '\b(?:disconnected|drop\w* (?:connection|traffic|packets)|keeps dropping|slow (?:internet|connection)|can''t (?:connect|reach the network)|cannot connect|won''t connect|fails? to connect|connection fail\w*|connection attempt has failed|no (?:internet|connection)|packet loss|limited connectivity|unidentified network|connection timeout|unreachable)\b'
+  network_signature:
+    patterns:
+      - 'потер\w* (?:пакет|трафик)|потерянн\w* пакет|пинг (?:пропада|не проходит)|не разреша\w* (?:имен|адрес)|по (?:прямому )?(?:айпи|ip.адресу) (?:работа|открыва)|неопознанн\w* сет|обрыв\w* (?:vpn|впн|туннел)|(?:vpn|впн)\w* не подсоедин|не получа\w* (?:ip|сетев\w* адрес)|маршрут\w* .{0,28}пропал\w*|шлюз отвечает только внутри'
+      - '\b(?:packet loss|dns lookup failed|can''t resolve host|cannot obtain an ip address|unidentified network|vpn (?:tunnel )?(?:drop\w*|disconnect\w*|keeps timing out)|no internet access)\b'
+  access_object:
+    patterns:
+      - '\b(?:парол|доступ|уч[её]тк|уч[её]тн\w* запис|аккаунт|авторизац|аутентификац|мфа|mfa|код подтверждени|вход|роль|права|разрешени|делегирован|блокировк|профиль|пропуск)\w*'
+      - '\b(?:passwords?|accounts?|permissions?|roles?|login|sign.in|authentication|mfa|2fa|sso|verification codes?|user rights|credentials|access requests?|access denied|single sign.on)\b'
+  access_symptom:
+    patterns:
+      - 'отказ\w* в доступ|нет (?:прав|доступа)|не (?:входит|пускает|могу зайти|приход\w* код|принима\w* пароль|прохо\w* подтвержд|дают (?:прав|созд)|разреша\w* (?:созд|редакт))|заблокир|сброс\w* парол|неверн\w* (?:парол|код)|снят\w* роль|убра\w* (?:прав|роль)|отозва\w* доступ'
+      - '\b(?:access denied|permission denied|no (?:access|permission\w*)|lock\w* out|account lock\w*|reset (?:my |the )?password|wrong (?:password|code)|incorrect password|can''t (?:sign|log) in|cannot (?:sign|log) in|mfa (?:fail\w*|issue|problem)|give \w+ access|need access|permissions? request|temporary access)\b'
+  identity_signature:
+    patterns:
+      - 'не пр[ои]хо\w* (?:мфа|mfa|провер\w* код|подтверждени|авторизаци)|заблокирован\w* (?:уч[её]тк|аккаунт)|(?:парол|аккаунт)\w* заблок|сброс\w* парол|неверн\w* проверочн\w* код|mfa (?:не |выдает )|запрос(?:ить)? (?:роль|права)|доступ запрещен|вход запрещен|прав\w* (?:чтения|редактирова|записи)|исчезл\w* разрешени\w* запис|сохран\w* .{0,25}разрешени\w* нет|числюсь гостем|остал\w* гостем|провери\w* зачислени\w* в групп'
+      - '\b(?:locked out|account (?:was |is )?locked|reset (?:my |the )?password|can''t (?:log|sign) in|cannot (?:log|sign) in|mfa (?:is )?(?:fail\w*|not working)|permission denied|need(?:ed)? (?:admin|editor|viewer) rights)\b'
+  email_object:
+    patterns:
+      - '\b(?:почт|письм|ящик|рассыл|вложени|календар|подпись|входящ|исходящ|outlook|smtp|spf|dkim)\w*'
+      - '\b(?:e-?mail|mailboxes?|shared mailbox|outlook|smtp|spf|dkim|distribution list|inbox|outbox|mail server|mail delivery|attachments?|calendars?|mailing list|message delivery)\b'
+  email_symptom:
+    patterns:
+      - 'не (?:доход|приход|достав|отправ|получ|принима|синхрон)|пропали (?:входящ|письм)|застр\w* в исходящ|письм\w* возвраща|вернул\w* с (?:ошиб|отказ)|лимит вложен|сбрасыва\w* поле отправ|от имени (?:ящика|группы)|папк\w* в (?:ящике|почте)|почтов\w* отбой'
+      - '\b(?:not receiv\w*|not send\w*|can''t send|cannot send|bounc\w*|stuck in (?:my |the )?outbox|mailbox full|not getting mails?|mail delayed|can''t receive|mail server reject\w*|mail isn''t coming|delivery fail\w*|send.as|missing attachments?)\b'
+  email_signature:
+    patterns:
+      - 'письм\w* не (?:доход|приход|достав|отправ|получ)|почт\w* не (?:достав|отправ|принима)|застря\w* в исходящ|dkim|spf|переполнен\w* (?:почтов\w* )?ящик|сбой доставки|прекратил\w* (?:поступать|доставляться) (?:письм|почт)|общ\w* (?:почтов\w* )?ящик|почтов\w* фильтр|исчез\w* из входящ|вложени\w* .*пропал\w*'
+      - '\b(?:mailbox full|mailer.daemon|bounced e-?mail|mail delivery failure|outgoing e-?mails? (?:fail|stuck|are being rejected)|e-?mails? (?:not arriving|not sending|bounce)|spf fail\w*|dkim fail\w*|missing mail)\b'
+  mail_delivery_outage:
+    patterns:
+      - 'письм\w* .{0,18}не (?:поступа|приход|доход|отправ|достав)|почт\w* .{0,18}не (?:поступа|приход|доход|отправ|достав)|внешн\w* (?:почта|сообщени\w*) .{0,20}перестал\w* (?:поступ|приход|отправ|достав)'
+      - '\b(?:outgoing e-?mails? are being rejected|haven''t received any e-?mail|e-?mails? (?:stopped arriving|are not being (?:received|delivered|sent))|external mail delivery (?:failed|stopped))\b'
+    exclude: &excluded_incident
+      - '\b(?:no evidence of|no signs of|not an? active|not confirmed|unconfirmed|false alarm|drill|hypothetical|example only|simulation|test scenario)\b|нет (?:свидетельств|признаков|подтверждени)|не (?:подтвержден|произошло)|ложн\w* тревог|учебн\w* (?:пример|тревог)|имитац|тренировочн\w* (?:сценар|сигнал)|если бы'
+  security_signal:
+    patterns:
+      - 'фишинг|вредонос|антивирус|вымога|подозрительн\w* (?:письм|вложени|файл|запрос|ссылк|активност|действи|процесс)|несанкционирован|неавторизован|компрометац|утечк|троян|зашифрован\w* файл|чуж\w* (?:вход|сеанс|сесси|действи)|неизвестн\w* (?:вход|сесси|процесс|активност|запрос)|подмен\w* (?:профил|отправ)|попрос\w* (?:назвать|прислать) код|ложн\w* (?:письм|рассылк)|карантин|инцидент\w* (?:был\w* )?учебн|(?:потер\w*|пропаж\w*) (?:служебн\w* |университетск\w* )?(?:телефон|ноутбук|планшет)|не може\w* найти (?:служебн\w* )?(?:ноутбук|телефон|планшет)|назначени\w* администратор'
+      - '\b(?:phishing|ransomware|malware|trojan|virus warning|antivirus|data leak|data exposure|unauthori[sz]ed|unrecognized (?:login|session|device)|suspicious (?:link|attachment|sign.in|e-?mail|activity)|extortion|scam|fake (?:payroll|invoice|login|helpdesk)|stolen device|credentials? stolen|clicked a (?:strange|malicious) link)\b'
+  credible_harm:
+    patterns:
+      - 'файл\w* (?:массово )?зашифрован\w*|требу\w* (?:выкуп|платеж за расшифров)|антивирус\w* не смог\w* (?:удал|блокир)|несанкционирован\w* (?:вход\w* продолжа|изменени|де[йи]стви)|подтвержденн\w* неавторизован\w* операци|(?:чужие|неизвестные|незнакомые) (?:сессии|действия) продолжа|изменени\w* без (?:их )?действи\w*|операци\w* без участия владельц|в открытом доступе (?:файл\w* )?(?:с персональными|служебн\w* данн)|данн\w* (?:утекли|опубликован\w* без согласия)|появля\w* новые администратор|чуж\w* (?:сеанс|сессия) остается активн|ограниченн\w* .{0,24}доступн\w* посторонн'
+      - '\b(?:files (?:are|were) encrypted|demand(?:s|ed|ing)? (?:a )?ransom|couldn''t remove (?:the )?(?:trojan|virus|malware)|data (?:was exposed|is publicly accessible)|customer data was shared publicly|unauthori[sz]ed (?:changes|transactions) (?:are ongoing|already occurred|continue)|unknown sessions? (?:still active|continue)|credentials? (?:were )?stolen and (?:are being|were) used)\b'
+    exclude: *excluded_incident
+  weak_harm:
+    patterns:
+      - 'сигнал\w* продолж|появля\w* неизвестн\w* (?:активност|процесс)|(?<!не )\bоткры\w* подозрительн\w* влож|после открыти\w* вложени\w* (?:антивирус|защит)|(?<!не )\bотправи\w* (?:код|парол)|(?<!не )\bввел\w* (?:код|парол) по ссылк|заблоки\w* критич\w* операци|данн\w* могли (?:утечь|раскрыть)'
+      - '\b(?:after opening the attachment|(?<!never )(?<!not )sent (?:them )?(?:a |the )?code|(?<!never )(?<!not )entered my password|may have (?:leaked|been compromised)|unknown session|suspicious activity (?:persists|continued)|repeated malware warning)\b'
+    exclude: *excluded_incident
+  broad_scope:
+    patterns:
+      - '(?:во всех|у всех|сразу во всех|сразу у всех|в разных|из разных|в нескольких|нескольк\w*|двух и более|пяти|всех) (?:корпус|здани|подразделен|институт|факульт|площадк|кампус|филиал|регион|поток|служб)\w*|по всему (?:кампусу|университету|предприятию)|общеуниверситетск|кампус и общежит|массово недоступ|ни (?:одно|одна) из (?:отдел|дежур|подраздел)'
+      - '\b(?:organization.wide|company.wide|campus.wide|multiple (?:campuses|sites|departments|offices)|everyone in the company|all (?:employees|sites|departments|branches|campuses)|every department|across the (?:company|university|campus)|all users|all production sites|nobody in the company)\b'
+    exclude: *excluded_incident
+  essential_service:
+    patterns:
+      - 'ключев\w* сервис|центральн\w* (?:узе|почт|сервер|платформ|портал|сервис|ресурс)|\b(?:lms|moodle|vpn|впн|wi[ -]?fi|dns|dhcp)\b|единый вход|приемн\w* (?:кампани|комисси)|центр\w* (?:сдач|прием)|экзаменационн\w* (?:систем|сред|сервис|платформ|материал)|аттестаци|учебн\w* сервис|университетск\w* (?:сет|почт|портал|сервис|платформ|систем)|общ\w* (?:экзамен|тестирован)|диспетчеризац'
+      - '\b(?:critical service|core system|production service|central (?:network|server|portal|mail)|main (?:platform|portal|system)|university mail|student portal|vpn|wi-?fi|dns|dhcp|single sign.on|sso|public site|exam platform|lms|moodle|enrollment portal|intake service)\b'
+  service_outage:
+    patterns:
+      - 'отказал\w*|остановил\w*|обесточ|перестал\w* (?:работ|отправ|поступ|проход|принима|выда|разреш|подключ|доход)|не (?:работает|работают|доступен|доступна|доступны|открываются|открывается|могут (?:войти|подключиться|работать|сдать|загрузить))|недоступ|отказано в доступе|пропала связь|потер\w* связь|не вид\w* центральн|общ\w* отказ|погас\w* (?:точки|узлы)|нет соединени'
+      - '\b(?:service outage|major outage|\w+ (?:is|are) down|unavailable|offline|stopped (?:working|responding|delivering)|can''t work|cannot work|unable to (?:access|connect)|everyone (?:is |was )?affected|disruption|server failure)\b'
+    exclude: *excluded_incident
+  past_or_resolved:
+    patterns:
+      - 'работа восстановлен|проблем\w* (?:решена|устранена)|сбой устранен|было (?:вчера|раньше|год назад) и (?:прошло|уже исправлено)|закры\w* незнаком\w* сесси|не повторял\w*|ложн\w* тревог|купирован'
+      - '\b(?:(?<!not )(?:restored|resolved)|working again|incident was closed|situation is contained|last year|historical attempt|false alarm|only a drill|test scenario)\b'
+  active_time:
+    patterns:
+      - '\b(?:сейчас|сегодня|прямо сейчас|до сих пор|продолжа\w*|постоянно|еще идет|в этот момент|одновременно|стартовал\w*|со вчерашн\w*|длится|в текущ\w* (?:смену|аттестаци\w*|экзамен\w*))\b'
+      - '\b(?:now|ongoing|currently|still|right now|at the moment|continues?|since this morning|today|this afternoon|keeps happening)\b'
+  major_impact:
+    patterns:
+      - 'не (?:могу|можем|может|могут) (?:работать|продолж\w*|начат\w*|заверш\w*|сдать|принять|подтверд\w*|подготов\w*|загрузить)|(?:сдать|провести|опубликовать|подтвердить|продолжить) .{0,35}не (?:могу|может|можем|могут|удалось)|(?:продолж|подтверд|опубликов|провес)\w* .{0,35}невозмож|работа (?:встала|останов\w*|заблок\w*)|не получаетс\w* (?:обработ\w*|свер\w*|оформ\w*)|прекратил\w* .{0,20}оформлен|сорв\w* (?:занят|сесс|срок|экзамен)|под угрозой|не (?:удастся|удалось) (?:провести|согласовать|напечатать)'
+      - '\b(?:can''t work|cannot work|work is blocked|can''t do my job|can''t do (?:any )?work|nobody in the company can work|unable to work|unable to submit|completely stuck|entire (?:team|class) is blocked|nothing works|cannot perform (?:my|our) work|blocked from finishing|lost access to all)\b'
+  exact_deadline:
+    patterns:
+      - 'до (?:конца (?:дня|смены)|вечера|начала занятия|обеда)|срок (?:сегодня|до вечера|истека\w*)|дедлайн (?:сегодня|через|утром|вечером)|(?:экзамен|защит|контрольн|зачет|заседани|сдач|пересдач|прием заявлен)\w* (?:сегодня|начал|идет|через|уже)|сегодня (?:сдач|экзамен|нужно (?:передать|подать|сдать|принять|разослать))|через (?:час|полчаса|\d+ минут)|к ближайш\w* заседани|(?:нужн\w*|закрыва\w*|истека\w*) .{0,24}сегодня|(?:прием|регистрац|экзамен|сдач|защит|занят)\w* .{0,15}(?:идет|начал\w*)|прямо перед (?:экзамен|защит)|(?:несколько минут|меньше часа) до'
+      - '\b(?:due (?:today|tonight|this afternoon)|deadline (?:is )?(?:today|this (?:morning|afternoon)|in an hour|at \d)|exam (?:now|today|in progress)|by (?:end of day|noon|tonight)|during (?:an|the) exam|a live exam|meeting (?:today|at \d|starts in))\b'
+  degraded_work:
+    patterns:
+      - 'медлен|с задержк|задержива|меша\w* работ|заметно хуже|замедл|периодическ|неудобн|через раз|прерыва|время от времени|иногда пропада|продолжа\w* работу с огранич|приходится .{0,24}(?:вручную|повторять|искать|копировать)|больше времени|пока .{0,24}(?:вручную|локально|пересылают|скидывает)|практич\w* не разобрать|расход .{0,15}вырос'
+      - '\b(?:slow\w*|intermittent\w*|lag\w*|stutter\w*|sometimes|degraded|delay\w*|takes longer|twice as long|losing (?:time|minutes)|reduces productivity|occasional\w*)\b'
+    exclude:
+      - '\b(?:no delays?|not slow|no performance impact)\b|без задержек|не медленн|не меша\w* работ|без влияния на работу'
+  workaround:
+    patterns:
+      - 'обход\w* (?:есть|работа|получил)|удал\w* (?:продолж|законч|провести|войти|откры)|(?:вхож|отправля|работа\w*|пересел|продолжа\w*) (?:с сосед|через резерв|на друг|локально|с личн|через друго)|(?:друг\w* (?:ноутбук|адрес|компьютер)|резерв\w* (?:способ|канал|аппарат))\w* (?:работ|доступ)|откры\w* (?:по адрес|через браузер|скачанн\w* копи)|пересла\w* .*дошл|после этого открыва|другие (?:места|устройства) (?:есть|работа)'
+      - '\b(?:workaround (?:is )?available|can still work|worked from another|works on another|able to continue|backup (?:works|is working)|using another (?:device|account|computer|address)|can use (?:the )?web client|work around it|still usable)\b'
+    exclude:
+      - '\b(?:no work.?around|can''t use the backup|backup is unavailable)\b|обхода нет|резерв недоступен|(?:нет|не наш\w*) (?:штатного )?обхода'
+  no_workaround:
+    patterns:
+      - 'обхода нет|обход\w* нет|нет (?:резерв\w*|свободн\w* мест|обход\w*)|резерв\w* (?:недоступ|занят|не работа)|без обхода|резерв\w* .*с тем же образ'
+      - '\b(?:no work.?around|no spare devices?|no other seats?|backups? (?:also fail|unavailable)|nothing else works|alternative (?:is )?unavailable)\b'
+  routine_request:
+    patterns:
+      - '\b(?:подскажите|посоветуйте|можно ли|планово|при случае|не срочно|без спешки|как (?:провер|посмотр|настро|убра)\w*|где (?:можно|посмотр)\w*|памятк\w*|на следующ\w* недел\w*|при следующ\w* обход\w*|в следующ\w* семестр\w*|заблаговременно|заранее|на профилактик\w*|планов\w* (?:осмотр|разбор)|заказ можно добавить в план|в следующ\w* цикл обслуживан\w*)\b'
+      - '\b(?:how (?:can|do|to)|could you (?:tell me|advise)|when convenient|whenever (?:convenient|possible)|when you get a chance|not urgent|no rush|routine request|for next week|looking for instructions|could you recommend)\b'
+  limited_impact:
+    patterns:
+      - 'один(?: |ом |а |ой )+(?:комп|пользовател|разъем|этаж|партнер|кабинет|стенд)|пока (?:работа|все работа)|работа не страдает|не пострадает|на работу не влия|только у меня|на сборку не влия|планов\w* просьб|пока .{0,16}в резерве|на запасн\w* (?:проектор|принтер|устройств|мест)|другой .{0,16}у нас есть|пользователи не жалуются|работа идет'
+      - '\b(?:only (?:me|my device|one user)|just me|my colleagues are fine|others can still work|no impact|no deadline|only one (?:person|device|desk|partner))\b'
+  functional_fault:
+    patterns:
+      - 'не (?:работа|реагиру|принима|пуска|отправля|сохраня|появля|запуска|видит|разреша)|пропа\w*|исчез\w*|отказ\w*|недоступ\w*|зависа|сбой|ограничен\w*|выда\w* ошибк|перестал\w*|обрыва|не хватает прав|отключилс'
+      - '\b(?:fail\w*|errors?|unavailable|doesn''t work|not working|stopped|can''t open|missing|was blocked|blocked|cannot access|can''t access|does not respond|denied)\b'
+
+# Derived facts may enable later derivations. Only raw facts appear in
+# negative premises, so agenda order cannot invalidate a derived fact.
+derive_facts:
+  - {id: hardware_context, all: [hardware_object, hardware_symptom], add: [physical_fault], rule_priority: 60}
+  - {id: software_context, all: [software_object, software_symptom], add: [application_fault], rule_priority: 60}
+  - {id: network_context, all: [network_object, network_symptom], add: [connection_fault], rule_priority: 60}
+  - {id: access_context, all: [access_object, access_symptom], add: [identity_fault], rule_priority: 60}
+  - {id: mail_context, all: [email_object, email_symptom], add: [mail_fault], rule_priority: 60}
+  - id: current_service_disruption
+    all: [service_outage]
+    any: [active_time, major_impact, exact_deadline, no_workaround]
+    none: [past_or_resolved]
+    add: [ongoing_disruption]
+    rule_priority: 100
+  - id: critical_service_scope
+    all: [essential_service, broad_scope, ongoing_disruption]
+    add: [essential_service_incident]
+    rule_priority: 110
+  - id: critical_mail_scope
+    all: [mail_delivery_outage, broad_scope]
+    none: [past_or_resolved]
+    add: [essential_service_incident]
+    rule_priority: 110
+  - id: possible_service_scope
+    all: [broad_scope, ongoing_disruption]
+    add: [unconfirmed_broad_impact]
+    rule_priority: 90
+  - id: current_security_incident
+    all: [credible_harm]
+    none: [past_or_resolved]
+    add: [active_security_incident]
+    rule_priority: 110
+  - id: possible_security_incident
+    all: [security_signal, weak_harm]
+    none: [past_or_resolved]
+    add: [unconfirmed_active_security]
+    rule_priority: 90
+  - id: disputed_security_status
+    all: [credible_harm, past_or_resolved]
+    add: [conflicting_critical_status]
+    rule_priority: 85
+  - id: disputed_outage_status
+    all: [essential_service, broad_scope, service_outage, active_time, past_or_resolved]
+    add: [conflicting_critical_status]
+    rule_priority: 85
+  - id: disruptions_are_faults
+    any: [physical_fault, application_fault, connection_fault, identity_fault, mail_fault, mail_delivery_outage, service_outage, functional_fault]
+    add: [reported_fault]
+    rule_priority: 30
+
+category_proposals:
+  - {id: security_active, all: [active_security_incident], category: security, rule_priority: 125, confidence: supported}
+  - {id: security_specific, all: [security_signal], category: security, rule_priority: 110, confidence: supported}
+  - {id: current_mail_outage, all: [mail_delivery_outage], category: email, rule_priority: 99, confidence: supported}
+  - {id: mail_delivery, all: [email_signature], category: email, rule_priority: 98, confidence: supported}
+  - {id: identity_login, all: [identity_signature], category: access, rule_priority: 96, confidence: supported}
+  - {id: network_transport, all: [network_signature], category: network, rule_priority: 94, confidence: supported}
+  - {id: application_failure, all: [software_signature], category: software, rule_priority: 89, confidence: supported}
+  - {id: physical_failure, all: [hardware_signature], category: hardware, rule_priority: 89, confidence: supported}
+  - {id: mail_service, all: [mail_fault], category: email, rule_priority: 86, confidence: supported}
+  - {id: authorization_failure, all: [identity_fault], category: access, rule_priority: 85, confidence: supported}
+  - {id: network_service, all: [connection_fault], category: network, rule_priority: 82, confidence: supported}
+  - {id: equipment_symptom, all: [physical_fault], category: hardware, rule_priority: 81, confidence: supported}
+  - {id: application_symptom, all: [application_fault], category: software, rule_priority: 80, confidence: supported}
+  - {id: network_mention, all: [network_object], category: network, rule_priority: 30, confidence: weak}
+  - {id: equipment_mention, all: [hardware_object], category: hardware, rule_priority: 30, confidence: weak}
+  - {id: software_mention, all: [software_object], category: software, rule_priority: 30, confidence: weak}
+  - {id: access_mention, all: [access_object], category: access, rule_priority: 30, confidence: weak}
+  - {id: mail_mention, all: [email_object], category: email, rule_priority: 30, confidence: weak}
+
+priority_proposals:
+  - {id: mass_service_outage, all: [essential_service_incident], priority: critical, rule_priority: 120, confidence: independent_support}
+  - {id: active_security_incident, all: [active_security_incident], priority: critical, rule_priority: 120, confidence: supported}
+  - {id: blocked_work, all: [major_impact], none: [workaround, past_or_resolved], priority: high, rule_priority: 90, confidence: supported}
+  - {id: deadline_with_fault, all: [exact_deadline, reported_fault], none: [workaround, past_or_resolved], priority: high, rule_priority: 87, confidence: supported}
+  - {id: failed_workaround, all: [reported_fault, no_workaround], none: [past_or_resolved], priority: high, rule_priority: 84, confidence: supported}
+  - {id: local_risk_to_verify, all: [security_signal, weak_harm], none: [past_or_resolved], priority: high, rule_priority: 80, confidence: supported}
+  - {id: impairment_with_workaround, all: [degraded_work, workaround], priority: medium, rule_priority: 70, confidence: supported}
+  - {id: degraded_service, all: [degraded_work], priority: medium, rule_priority: 65, confidence: supported}
+  - {id: partial_work_resumed, all: [workaround, major_impact], priority: medium, rule_priority: 64, confidence: supported}
+  - {id: advice_or_planned, all: [routine_request], priority: low, rule_priority: 62, confidence: supported}
+  - {id: resolved_issue, all: [past_or_resolved], priority: low, rule_priority: 61, confidence: supported}
+  - {id: functioning_workaround, all: [workaround], priority: low, rule_priority: 57, confidence: supported}
+  - {id: limited_impact, all: [limited_impact], priority: low, rule_priority: 53, confidence: supported}
+  - {id: unspecified_fault_extent, all: [reported_fault], priority: medium, rule_priority: 35, confidence: weak}
+  - {id: unverified_security_report, all: [security_signal], priority: medium, rule_priority: 35, confidence: weak}
+
+confidence_levels:
+  label_unknown: 0.0
+  weak: 0.55
+  supported: 0.75
+  independent_support: 0.95
+
+critical_review:
+  suspected_if_any: [unconfirmed_broad_impact, unconfirmed_active_security, conflicting_critical_status]

@@ -61,23 +61,3 @@ llm:
     allow_duplicate_keys: false
     retries: 0
     confidence: null
-
-environment:
-  reference_colab_runtime: '2026.10'
-  reference_gpu_snapshot: aaf59a1929a8b637ef5d41272647c8bee3f8fe7c
-  verify_before_experiment: true
-  reference_runtime_packages:
-    torch: '2.11.0+cu130'
-    torchvision: '0.26.0+cu130'
-  candidate_pip_versions:
-    pandas: '2.2.3'
-    scikit-learn: '1.6.1'
-    pyarrow: '23.0.1'
-    PyYAML: '6.0.3'
-    openpyxl: '3.1.5'
-    matplotlib: '3.10.0'
-    pydantic: '2.14.1'
-    transformers: '5.20.2'
-    accelerate: '1.15.0'
-    bitsandbytes: '0.50.2'
-    mlflow: '3.18.0'

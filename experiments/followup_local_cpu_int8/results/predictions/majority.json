@@ -1,0 +1,3602 @@
+[
+  {
+    "ticket_id": "ru-followup-001",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5537000510666985e-05
+  },
+  {
+    "ticket_id": "ru-followup-002",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.069099991786061e-05
+  },
+  {
+    "ticket_id": "ru-followup-003",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.6045999473135453e-05
+  },
+  {
+    "ticket_id": "ru-followup-004",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.4418999853660353e-05
+  },
+  {
+    "ticket_id": "ru-followup-005",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.4389999705599621e-05
+  },
+  {
+    "ticket_id": "ru-followup-006",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.4719999853696208e-05
+  },
+  {
+    "ticket_id": "ru-followup-007",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.5010999959486071e-05
+  },
+  {
+    "ticket_id": "ru-followup-008",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.560400050948374e-05
+  },
+  {
+    "ticket_id": "ru-followup-009",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.4086999726714566e-05
+  },
+  {
+    "ticket_id": "ru-followup-010",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.3923999833641574e-05
+  },
+  {
+    "ticket_id": "ru-followup-011",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.3097999473975506e-05
+  },
+  {
+    "ticket_id": "ru-followup-012",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.366399985476164e-05
+  },
+  {
+    "ticket_id": "ru-followup-013",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.3565999981656205e-05
+  },
+  {
+    "ticket_id": "ru-followup-014",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.5868999980739318e-05
+  },
+  {
+    "ticket_id": "ru-followup-015",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.4109999938227702e-05
+  },
+  {
+    "ticket_id": "ru-followup-016",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.3776000741927419e-05
+  },
+  {
+    "ticket_id": "ru-followup-017",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.4942000234441366e-05
+  },
+  {
+    "ticket_id": "ru-followup-018",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.3925999155617319e-05
+  },
+  {
+    "ticket_id": "ru-followup-019",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.355600034003146e-05
+  },
+  {
+    "ticket_id": "ru-followup-020",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.4158000340103172e-05
+  },
+  {
+    "ticket_id": "ru-followup-021",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.4055999599804636e-05
+  },
+  {
+    "ticket_id": "ru-followup-022",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.6580999727011658e-05
+  },
+  {
+    "ticket_id": "ru-followup-023",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.2919999790028669e-05
+  },
+  {
+    "ticket_id": "ru-followup-024",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.5345000065281056e-05
+  },
+  {
+    "ticket_id": "ru-followup-025",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.555699964228552e-05
+  },
+  {
+    "ticket_id": "ru-followup-026",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.6836999748193193e-05
+  },
+  {
+    "ticket_id": "ru-followup-027",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.6476999917358626e-05
+  },
+  {
+    "ticket_id": "ru-followup-028",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.546599989727838e-05
+  },
+  {
+    "ticket_id": "ru-followup-029",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5583999558875803e-05
+  },
+  {
+    "ticket_id": "ru-followup-030",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.518699966458371e-05
+  },
+  {
+    "ticket_id": "ru-followup-031",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.8435999663779512e-05
+  },
+  {
+    "ticket_id": "ru-followup-032",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.6598000001977198e-05
+  },
+  {
+    "ticket_id": "ru-followup-033",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 1.8256999283039477e-05
+  },
+  {
+    "ticket_id": "ru-followup-034",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 3.1722000130685046e-05
+  },
+  {
+    "ticket_id": "ru-followup-035",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.593099998193793e-05
+  },
+  {
+    "ticket_id": "ru-followup-036",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.1533999642997514e-05
+  },
+  {
+    "ticket_id": "ru-followup-037",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.485699951648712e-05
+  },
+  {
+    "ticket_id": "ru-followup-038",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.4214999939431436e-05
+  },
+  {
+    "ticket_id": "ru-followup-039",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.2340000214171596e-05
+  },
+  {
+    "ticket_id": "ru-followup-040",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.4992999897222035e-05
+  },
+  {
+    "ticket_id": "ru-followup-041",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5143999664578587e-05
+  },
+  {
+    "ticket_id": "ru-followup-042",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5171999368467368e-05
+  },
+  {
+    "ticket_id": "ru-followup-043",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.4028000552789308e-05
+  },
+  {
+    "ticket_id": "ru-followup-044",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 9.008999950310681e-05
+  },
+  {
+    "ticket_id": "ru-followup-045",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5624000045354478e-05
+  },
+  {
+    "ticket_id": "ru-followup-046",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.7426999622548465e-05
+  },
+  {
+    "ticket_id": "ru-followup-047",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.230100017186487e-05
+  },
+  {
+    "ticket_id": "ru-followup-048",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.2125000214145985e-05
+  },
+  {
+    "ticket_id": "ru-followup-049",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.189599945268128e-05
+  },
+  {
+    "ticket_id": "ru-followup-050",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.7461000172479544e-05
+  },
+  {
+    "ticket_id": "ru-followup-051",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.9545999495894648e-05
+  },
+  {
+    "ticket_id": "ru-followup-052",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.439199943182757e-05
+  },
+  {
+    "ticket_id": "ru-followup-053",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.7303000024403445e-05
+  },
+  {
+    "ticket_id": "ru-followup-054",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.727899936871836e-05
+  },
+  {
+    "ticket_id": "ru-followup-055",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.549600048951106e-05
+  },
+  {
+    "ticket_id": "ru-followup-056",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.6618999982019886e-05
+  },
+  {
+    "ticket_id": "ru-followup-057",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.7214000510866754e-05
+  },
+  {
+    "ticket_id": "ru-followup-058",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.678600048966473e-05
+  },
+  {
+    "ticket_id": "ru-followup-059",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.3210999643197283e-05
+  },
+  {
+    "ticket_id": "ru-followup-060",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.59769994954695e-05
+  },
+  {
+    "ticket_id": "ru-followup-061",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.612799926282605e-05
+  },
+  {
+    "ticket_id": "ru-followup-062",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5313999685749877e-05
+  },
+  {
+    "ticket_id": "ru-followup-063",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5229000129911583e-05
+  },
+  {
+    "ticket_id": "ru-followup-064",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.611899981275201e-05
+  },
+  {
+    "ticket_id": "ru-followup-065",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5486000595265068e-05
+  },
+  {
+    "ticket_id": "ru-followup-066",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.826100080710603e-05
+  },
+  {
+    "ticket_id": "ru-followup-067",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.3307000446948223e-05
+  },
+  {
+    "ticket_id": "ru-followup-068",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.437499915686203e-05
+  },
+  {
+    "ticket_id": "ru-followup-069",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.560800021456089e-05
+  },
+  {
+    "ticket_id": "ru-followup-070",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.543299979151925e-05
+  },
+  {
+    "ticket_id": "ru-followup-071",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5950000235752668e-05
+  },
+  {
+    "ticket_id": "ru-followup-072",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.8548000045702793e-05
+  },
+  {
+    "ticket_id": "ru-followup-073",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5377999918418936e-05
+  },
+  {
+    "ticket_id": "ru-followup-074",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.628800029924605e-05
+  },
+  {
+    "ticket_id": "ru-followup-075",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.6386000172351487e-05
+  },
+  {
+    "ticket_id": "ru-followup-076",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 3.5647000004246365e-05
+  },
+  {
+    "ticket_id": "ru-followup-077",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.557299922045786e-05
+  },
+  {
+    "ticket_id": "ru-followup-078",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.6440000510774553e-05
+  },
+  {
+    "ticket_id": "ru-followup-079",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.4621999727969524e-05
+  },
+  {
+    "ticket_id": "ru-followup-080",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.14809997487464e-05
+  },
+  {
+    "ticket_id": "ru-followup-081",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.4529999791411683e-05
+  },
+  {
+    "ticket_id": "ru-followup-082",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.588400002423441e-05
+  },
+  {
+    "ticket_id": "ru-followup-083",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.4034000489336904e-05
+  },
+  {
+    "ticket_id": "ru-followup-084",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.732800021476578e-05
+  },
+  {
+    "ticket_id": "ru-followup-085",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.7344999580236617e-05
+  },
+  {
+    "ticket_id": "ru-followup-086",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5694999749248382e-05
+  },
+  {
+    "ticket_id": "ru-followup-087",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.6562000130070373e-05
+  },
+  {
+    "ticket_id": "ru-followup-088",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.8702000236080494e-05
+  },
+  {
+    "ticket_id": "ru-followup-089",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 3.119099983450724e-05
+  },
+  {
+    "ticket_id": "ru-followup-090",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.5469999854976777e-05
+  },
+  {
+    "ticket_id": "ru-followup-091",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.9070999516989104e-05
+  },
+  {
+    "ticket_id": "ru-followup-092",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.6959000024362467e-05
+  },
+  {
+    "ticket_id": "ru-followup-093",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.436600061628269e-05
+  },
+  {
+    "ticket_id": "ru-followup-094",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.971499998238869e-05
+  },
+  {
+    "ticket_id": "ru-followup-095",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.560600023571169e-05
+  },
+  {
+    "ticket_id": "ru-followup-096",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.8096999812987633e-05
+  },
+  {
+    "ticket_id": "ru-followup-097",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.667299941094825e-05
+  },
+  {
+    "ticket_id": "ru-followup-098",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.7406999834056478e-05
+  },
+  {
+    "ticket_id": "ru-followup-099",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.471900006639771e-05
+  },
+  {
+    "ticket_id": "ru-followup-100",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29285419248244526,
+    "explanation": "Для категории и приоритета выбраны самые частые метки train.",
+    "status": "classified",
+    "branch": "majority",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "hardware": 0.29285419248244526,
+          "software": 0.15200330441966128,
+          "network": 0.14580751755472945,
+          "access": 0.1949607600165221,
+          "email": 0.10532837670384139,
+          "security": 0.1090458488228005
+        },
+        "priority": {
+          "low": 0.21437422552664187,
+          "medium": 0.3862040479140851,
+          "high": 0.3048327137546468,
+          "critical": 0.09458901280462619
+        }
+      }
+    },
+    "latency_s": 2.6433999664732255e-05
+  }
+]

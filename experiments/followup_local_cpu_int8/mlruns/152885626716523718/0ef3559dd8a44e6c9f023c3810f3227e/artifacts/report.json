@@ -1,0 +1,438 @@
+{
+  "pooled": {
+    "n": 100,
+    "tasks": {
+      "category": {
+        "accuracy": 0.32,
+        "macro_precision": 0.34768703518703514,
+        "macro_recall": 0.2917508417508417,
+        "macro_f1": 0.27845590007272325,
+        "weighted_f1": 0.2869104032620958,
+        "support": {
+          "hardware": 15,
+          "software": 22,
+          "network": 15,
+          "access": 15,
+          "email": 15,
+          "security": 18
+        },
+        "abstention_count": 2,
+        "abstention_rate": 0.02
+      },
+      "priority": {
+        "accuracy": 0.27,
+        "macro_precision": 0.25249775381850853,
+        "macro_recall": 0.26863462208289796,
+        "macro_f1": 0.23806216610004857,
+        "weighted_f1": 0.2596392423506557,
+        "support": {
+          "low": 29,
+          "medium": 33,
+          "high": 18,
+          "critical": 20
+        },
+        "abstention_count": 0,
+        "abstention_rate": 0.0
+      },
+      "responsible_team": {
+        "accuracy": 0.32,
+        "macro_precision": 0.34768703518703514,
+        "macro_recall": 0.2917508417508417,
+        "macro_f1": 0.27845590007272325,
+        "weighted_f1": 0.2869104032620958,
+        "support": {
+          "workplace_support": 15,
+          "application_support": 22,
+          "network_operations": 15,
+          "identity_access": 15,
+          "messaging_support": 15,
+          "information_security": 18
+        },
+        "abstention_count": 2,
+        "abstention_rate": 0.02
+      }
+    },
+    "operations": {
+      "critical_count": 20,
+      "critical_detected_count": 0,
+      "critical_missed_count": 20,
+      "critical_predicted_count": 1,
+      "critical_recall": 0.0,
+      "critical_without_escalation_count": 19,
+      "noncritical_escalation_count": 2,
+      "escalation_count": 3,
+      "escalation_rate": 0.03,
+      "abstention_count": 2,
+      "abstention_rate": 0.02,
+      "llm_call_count": 68,
+      "llm_call_rate": 0.68,
+      "llm_validation_count": 68,
+      "llm_invalid_count": 0,
+      "llm_invalid_rate": 0.0,
+      "rule_coverage_count": 32,
+      "rule_observation_count": 100,
+      "rule_coverage": 0.32,
+      "latency_count": 100,
+      "latency_s_mean": 2.6954962268899725,
+      "latency_s_median": 3.629188797000097,
+      "latency_s_p95": 4.356240872449916,
+      "branches": {
+        "hybrid_llm": {
+          "n": 68,
+          "llm_call_count": 68,
+          "latency_count": 68,
+          "latency_s_mean": 3.963566678323439,
+          "latency_s_median": 4.021545211999637,
+          "latency_s_p95": 4.4042669921496325
+        },
+        "hybrid_rules": {
+          "n": 32,
+          "llm_call_count": 0,
+          "latency_count": 32,
+          "latency_s_mean": 0.0008465175938567882,
+          "latency_s_median": 0.0008616205000180344,
+          "latency_s_p95": 0.0011374431001058838
+        }
+      }
+    },
+    "confusion_matrices": {
+      "category": {
+        "true_labels": [
+          "hardware",
+          "software",
+          "network",
+          "access",
+          "email",
+          "security"
+        ],
+        "prediction_labels": [
+          "hardware",
+          "software",
+          "network",
+          "access",
+          "email",
+          "security",
+          "unknown"
+        ],
+        "counts": [
+          [
+            4,
+            7,
+            0,
+            0,
+            0,
+            3,
+            1
+          ],
+          [
+            1,
+            17,
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            10,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            3,
+            0,
+            3,
+            6,
+            2,
+            0
+          ],
+          [
+            1,
+            11,
+            1,
+            0,
+            2,
+            2,
+            1
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.26666666666666666,
+            0.4666666666666667,
+            0.0,
+            0.0,
+            0.0,
+            0.2,
+            0.06666666666666667
+          ],
+          [
+            0.045454545454545456,
+            0.7727272727272727,
+            0.045454545454545456,
+            0.09090909090909091,
+            0.045454545454545456,
+            0.0,
+            0.0
+          ],
+          [
+            0.3333333333333333,
+            0.26666666666666666,
+            0.13333333333333333,
+            0.13333333333333333,
+            0.0,
+            0.13333333333333333,
+            0.0
+          ],
+          [
+            0.13333333333333333,
+            0.6666666666666666,
+            0.0,
+            0.06666666666666667,
+            0.0,
+            0.13333333333333333,
+            0.0
+          ],
+          [
+            0.06666666666666667,
+            0.2,
+            0.0,
+            0.2,
+            0.4,
+            0.13333333333333333,
+            0.0
+          ],
+          [
+            0.05555555555555555,
+            0.6111111111111112,
+            0.05555555555555555,
+            0.0,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.05555555555555555
+          ]
+        ]
+      },
+      "priority": {
+        "true_labels": [
+          "low",
+          "medium",
+          "high",
+          "critical"
+        ],
+        "prediction_labels": [
+          "low",
+          "medium",
+          "high",
+          "critical",
+          "unknown"
+        ],
+        "counts": [
+          [
+            13,
+            3,
+            12,
+            1,
+            0
+          ],
+          [
+            6,
+            6,
+            21,
+            0,
+            0
+          ],
+          [
+            1,
+            9,
+            8,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            12,
+            0,
+            0
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.4482758620689655,
+            0.10344827586206896,
+            0.41379310344827586,
+            0.034482758620689655,
+            0.0
+          ],
+          [
+            0.18181818181818182,
+            0.18181818181818182,
+            0.6363636363636364,
+            0.0,
+            0.0
+          ],
+          [
+            0.05555555555555555,
+            0.5,
+            0.4444444444444444,
+            0.0,
+            0.0
+          ],
+          [
+            0.05,
+            0.35,
+            0.6,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "responsible_team": {
+        "true_labels": [
+          "workplace_support",
+          "application_support",
+          "network_operations",
+          "identity_access",
+          "messaging_support",
+          "information_security"
+        ],
+        "prediction_labels": [
+          "workplace_support",
+          "application_support",
+          "network_operations",
+          "identity_access",
+          "messaging_support",
+          "information_security",
+          "service_desk"
+        ],
+        "counts": [
+          [
+            4,
+            7,
+            0,
+            0,
+            0,
+            3,
+            1
+          ],
+          [
+            1,
+            17,
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            10,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            3,
+            0,
+            3,
+            6,
+            2,
+            0
+          ],
+          [
+            1,
+            11,
+            1,
+            0,
+            2,
+            2,
+            1
+          ]
+        ],
+        "row_normalized": [
+          [
+            0.26666666666666666,
+            0.4666666666666667,
+            0.0,
+            0.0,
+            0.0,
+            0.2,
+            0.06666666666666667
+          ],
+          [
+            0.045454545454545456,
+            0.7727272727272727,
+            0.045454545454545456,
+            0.09090909090909091,
+            0.045454545454545456,
+            0.0,
+            0.0
+          ],
+          [
+            0.3333333333333333,
+            0.26666666666666666,
+            0.13333333333333333,
+            0.13333333333333333,
+            0.0,
+            0.13333333333333333,
+            0.0
+          ],
+          [
+            0.13333333333333333,
+            0.6666666666666666,
+            0.0,
+            0.06666666666666667,
+            0.0,
+            0.13333333333333333,
+            0.0
+          ],
+          [
+            0.06666666666666667,
+            0.2,
+            0.0,
+            0.2,
+            0.4,
+            0.13333333333333333,
+            0.0
+          ],
+          [
+            0.05555555555555555,
+            0.6111111111111112,
+            0.05555555555555555,
+            0.0,
+            0.1111111111111111,
+            0.1111111111111111,
+            0.05555555555555555
+          ]
+        ]
+      }
+    }
+  }
+}

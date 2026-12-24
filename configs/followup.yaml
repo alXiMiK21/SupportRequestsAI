@@ -1,0 +1,15 @@
+schema_version: 1
+legacy_threshold: 0.55
+thresholds: [0.55, 0.75, 0.80]
+cost_sensitivity_critical_miss: [6, 12, 24, 36]
+test_manifest: data/followup/manifest.json
+test_csv: data/followup/test.csv
+selection_order:
+  - {metric: expected_cost, order: min}
+  - {metric: critical_without_escalation_count, order: min}
+  - {metric: category_macro_f1, order: max}
+  - {metric: llm_call_count, order: min}
+  - {metric: threshold, order: min}
+comparison:
+  category_comparators: [rules, small_llm, hybrid_legacy]
+  critical_escalation_comparators: [rules, hybrid_legacy]

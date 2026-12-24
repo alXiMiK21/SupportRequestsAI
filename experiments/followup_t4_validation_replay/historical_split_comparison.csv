@@ -1,0 +1,7 @@
+split,language,tickets,families,critical_count,critical_detected_count,critical_recall,critical_without_escalation_count,rule_coverage_count,rule_coverage,rules_covered_critical
+validation,all,180,31,17,12,0.7058823529411765,4,117,0.65,17
+validation,ru,80,16,8,7,0.875,0,56,0.7,8
+validation,en,100,15,9,5,0.5555555555555556,4,61,0.61,9
+test,all,200,32,42,10,0.23809523809523808,29,105,0.525,24
+test,ru,100,20,23,7,0.30434782608695654,14,52,0.52,12
+test,en,100,12,19,3,0.15789473684210525,15,53,0.53,12

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "stage": "followup_unreviewed_prepared",
+  "rows": 100,
+  "scenario_families": 20,
+  "rows_per_family": {
+    "5": 20
+  },
+  "source_csv_sha256": "78dace8760c0cf5b1e0fe843066d8646662f5a455e3024282a16e1bc7bbebe00",
+  "blank_review_workbook_sha256": "e95a8efe9c1ba0b08530e854d985ddcdc2a43d6916c4e090f6c66eb6888692e4",
+  "manual_review_status": "pending",
+  "human_labeled_rows": 0,
+  "source": "course_ru_followup_synthetic",
+  "language": "ru",
+  "source_generator": "codex_llm",
+  "generation": {
+    "provider": "OpenAI",
+    "product": "Codex",
+    "exact_model_id": null,
+    "model_id_evidence": "Точный идентификатор версии модели генератора не зафиксирован в доступных артефактах.",
+    "date": "2026-12-24",
+    "method": "Прямая генерация текстов ассистентом Codex по новым сценариям. Код упаковки сохраняет готовые тексты в CSV и XLSX и перемешивает порядок с seed 42.",
+    "generation_instruction_verbatim": "Generate ~100 original RU IT support texts across truly new scenario families, enough likely critical examples, diverse and comparable rubric, use only synthetic data, avoid marking any gold in visible artifacts.",
+    "record_design": "20 новых сюжетов по 5 вариаций с разной формулировкой, масштабом, сроком и возможностью обхода. Сюжеты сверены по смыслу с описаниями прежних семейств. Речь об IT-поддержке, вымышленных событиях и наблюдениях. Метки генератором не записывались."
+  },
+  "leakage_check": {
+    "old_reference": "Замороженные data/processed/train.csv, validation.csv и test.csv",
+    "audit_normalization": "src.data.prepare.normalize",
+    "word_trigram_jaccard_minimum": 0.8,
+    "char_ngram_cosine_minimum": 0.9,
+    "char_ngram_range": [
+      3,
+      5
+    ],
+    "old_id_overlap": 0,
+    "old_family_id_overlap": 0,
+    "contact_like_rows": 0,
+    "pair_counts_and_maxima": {
+      "ru": {
+        "pairs": 50000,
+        "exact": 0,
+        "jaccard_max": 0.05263157894736842,
+        "cosine_max": 0.2871288029420952,
+        "candidates": []
+      },
+      "en": {
+        "pairs": 230100,
+        "exact": 0,
+        "jaccard_max": 0.0,
+        "cosine_max": 0.04536675573996835,
+        "candidates": []
+      },
+      "followup": {
+        "pairs": 4950,
+        "exact": 0,
+        "jaccard_max": 0.025,
+        "cosine_max": 0.3205620082412789,
+        "candidates": []
+      }
+    },
+    "scope_note": "Проверены нормализованные тексты и идентификаторы. Косинус по бинарным символьным n-граммам и Jaccard по словесным триграммам не исключают смысловые совпадения ниже порога."
+  }
+}

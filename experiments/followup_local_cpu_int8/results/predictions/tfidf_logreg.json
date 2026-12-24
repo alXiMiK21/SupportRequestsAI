@@ -1,0 +1,3602 @@
+[
+  {
+    "ticket_id": "ru-followup-001",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.23752615610568145,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.11199646730070223,
+          "email": 0.11604545950024732,
+          "hardware": 0.1287576262534172,
+          "network": 0.2171790747145235,
+          "security": 0.1884952161254282,
+          "software": 0.23752615610568145
+        },
+        "priority": {
+          "critical": 0.06128837652229822,
+          "high": 0.1279570647708722,
+          "low": 0.4826430695583404,
+          "medium": 0.32811148914848914
+        }
+      }
+    },
+    "latency_s": 0.003017779999936465
+  },
+  {
+    "ticket_id": "ru-followup-002",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.377482215125491,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.15635039737187076,
+          "email": 0.24674674633703664,
+          "hardware": 0.060649955323362134,
+          "network": 0.377482215125491,
+          "security": 0.09966106138775435,
+          "software": 0.05910962445448517
+        },
+        "priority": {
+          "critical": 0.23888425300935515,
+          "high": 0.5002854265288282,
+          "low": 0.0730331345357798,
+          "medium": 0.18779718592603672
+        }
+      }
+    },
+    "latency_s": 0.003352867999637965
+  },
+  {
+    "ticket_id": "ru-followup-003",
+    "category": "security",
+    "priority": "critical",
+    "responsible_team": "information_security",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.32159428241492455,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.10349542998509415,
+          "email": 0.1076992579041307,
+          "hardware": 0.04280637399325915,
+          "network": 0.09750131799245994,
+          "security": 0.5780484714640105,
+          "software": 0.07044914866104554
+        },
+        "priority": {
+          "critical": 0.32159428241492455,
+          "high": 0.3160412201023497,
+          "low": 0.131350028944381,
+          "medium": 0.23101446853834487
+        }
+      }
+    },
+    "latency_s": 0.002748832999714068
+  },
+  {
+    "ticket_id": "ru-followup-004",
+    "category": "access",
+    "priority": "low",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2750260493628676,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2750260493628676,
+          "email": 0.09867144627986778,
+          "hardware": 0.12702808735121945,
+          "network": 0.263100313991199,
+          "security": 0.04478963389452616,
+          "software": 0.1913844691203201
+        },
+        "priority": {
+          "critical": 0.0260280295617836,
+          "high": 0.1326313040141253,
+          "low": 0.6003212626038107,
+          "medium": 0.24101940382028053
+        }
+      }
+    },
+    "latency_s": 0.002458197999658296
+  },
+  {
+    "ticket_id": "ru-followup-005",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.37691938937150005,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.08782256824681202,
+          "email": 0.37904816066552394,
+          "hardware": 0.12849099156870603,
+          "network": 0.26857271415276607,
+          "security": 0.059606917249954816,
+          "software": 0.07645864811623705
+        },
+        "priority": {
+          "critical": 0.04769034612318571,
+          "high": 0.24279208696787535,
+          "low": 0.33259817753743887,
+          "medium": 0.37691938937150005
+        }
+      }
+    },
+    "latency_s": 0.002745502999459859
+  },
+  {
+    "ticket_id": "ru-followup-006",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.277064421549317,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2149872280765166,
+          "email": 0.12834714950709333,
+          "hardware": 0.1015255313614526,
+          "network": 0.277064421549317,
+          "security": 0.11110722928629443,
+          "software": 0.16696844021932605
+        },
+        "priority": {
+          "critical": 0.03408905053835954,
+          "high": 0.12537870387072333,
+          "low": 0.054742902144673554,
+          "medium": 0.7857893434462435
+        }
+      }
+    },
+    "latency_s": 0.0028618569995160215
+  },
+  {
+    "ticket_id": "ru-followup-007",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.23189787159931574,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.07290863669454489,
+          "email": 0.17542964552878357,
+          "hardware": 0.23189787159931574,
+          "network": 0.15858577991696254,
+          "security": 0.13463472663721981,
+          "software": 0.2265433396231735
+        },
+        "priority": {
+          "critical": 0.06616433894148971,
+          "high": 0.26788305484085645,
+          "low": 0.24958140556001307,
+          "medium": 0.4163712006576407
+        }
+      }
+    },
+    "latency_s": 0.0026163899992752704
+  },
+  {
+    "ticket_id": "ru-followup-008",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.26754750542739325,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.11179452238777624,
+          "email": 0.26754750542739325,
+          "hardware": 0.08419975191251926,
+          "network": 0.23223544249615338,
+          "security": 0.1759105969901723,
+          "software": 0.12831218078598575
+        },
+        "priority": {
+          "critical": 0.024097107536076853,
+          "high": 0.11664611784853748,
+          "low": 0.051489622907697485,
+          "medium": 0.8077671517076882
+        }
+      }
+    },
+    "latency_s": 0.0030293030004031607
+  },
+  {
+    "ticket_id": "ru-followup-009",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.34679178742182265,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.19093977520707553,
+          "email": 0.34679178742182265,
+          "hardware": 0.11048337591560584,
+          "network": 0.13307738531282692,
+          "security": 0.09463014915843074,
+          "software": 0.12407752698423834
+        },
+        "priority": {
+          "critical": 0.04257191660959038,
+          "high": 0.07067374900874653,
+          "low": 0.13984639087541925,
+          "medium": 0.7469079435062439
+        }
+      }
+    },
+    "latency_s": 0.002536266999413783
+  },
+  {
+    "ticket_id": "ru-followup-010",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.741759952318348,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.03714855682403533,
+          "email": 0.741759952318348,
+          "hardware": 0.03923249464406097,
+          "network": 0.03806112051879701,
+          "security": 0.08712488123860987,
+          "software": 0.056672994456148734
+        },
+        "priority": {
+          "critical": 0.04006929827889017,
+          "high": 0.09166120520863037,
+          "low": 0.04381843182367149,
+          "medium": 0.8244510646888079
+        }
+      }
+    },
+    "latency_s": 0.0029142829998818343
+  },
+  {
+    "ticket_id": "ru-followup-011",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.4894661338395777,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.07863821847682796,
+          "email": 0.4894661338395777,
+          "hardware": 0.03935759799534059,
+          "network": 0.07168798135218576,
+          "security": 0.19462595728741894,
+          "software": 0.12622411104864908
+        },
+        "priority": {
+          "critical": 0.07857941813625277,
+          "high": 0.5411771891989362,
+          "low": 0.13010085143945233,
+          "medium": 0.25014254122535867
+        }
+      }
+    },
+    "latency_s": 0.0026282859998900676
+  },
+  {
+    "ticket_id": "ru-followup-012",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.21048230894725134,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.07620546918795804,
+          "email": 0.20228317165214793,
+          "hardware": 0.15574181420295416,
+          "network": 0.1707159680427173,
+          "security": 0.1845712679669712,
+          "software": 0.21048230894725134
+        },
+        "priority": {
+          "critical": 0.05787626994247863,
+          "high": 0.23152822297455317,
+          "low": 0.15992532669260962,
+          "medium": 0.5506701803903585
+        }
+      }
+    },
+    "latency_s": 0.002890998999646399
+  },
+  {
+    "ticket_id": "ru-followup-013",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.25017886899167224,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2186731501568324,
+          "email": 0.25017886899167224,
+          "hardware": 0.09239301090808073,
+          "network": 0.1305950222886798,
+          "security": 0.1128983460846117,
+          "software": 0.1952616015701232
+        },
+        "priority": {
+          "critical": 0.08018560317135884,
+          "high": 0.3666622807121642,
+          "low": 0.1127471546842384,
+          "medium": 0.44040496143223856
+        }
+      }
+    },
+    "latency_s": 0.005715100000088569
+  },
+  {
+    "ticket_id": "ru-followup-014",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.24653864097269138,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.17031941040149196,
+          "email": 0.24653864097269138,
+          "hardware": 0.1183429128557955,
+          "network": 0.19096552703800676,
+          "security": 0.10799459282724773,
+          "software": 0.1658389159047665
+        },
+        "priority": {
+          "critical": 0.05033165799224532,
+          "high": 0.749122938589652,
+          "low": 0.0672112719947298,
+          "medium": 0.13333413142337291
+        }
+      }
+    },
+    "latency_s": 0.0029949939998914488
+  },
+  {
+    "ticket_id": "ru-followup-015",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.22428067224636594,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.21828617853318671,
+          "email": 0.16097959550106417,
+          "hardware": 0.22428067224636594,
+          "network": 0.12658748926833052,
+          "security": 0.0969673159040867,
+          "software": 0.1728987485469659
+        },
+        "priority": {
+          "critical": 0.011103358820777143,
+          "high": 0.0263942239161644,
+          "low": 0.8235423824798348,
+          "medium": 0.13896003478322358
+        }
+      }
+    },
+    "latency_s": 0.002761007000117388
+  },
+  {
+    "ticket_id": "ru-followup-016",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.6757270106815253,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.08993803337325565,
+          "email": 0.07681959731359476,
+          "hardware": 0.06317919849329395,
+          "network": 0.6757270106815253,
+          "security": 0.03456463908030964,
+          "software": 0.059771521058020506
+        },
+        "priority": {
+          "critical": 0.047657049296145865,
+          "high": 0.13373818023392703,
+          "low": 0.05858240385377217,
+          "medium": 0.7600223666161549
+        }
+      }
+    },
+    "latency_s": 0.0033652259999144007
+  },
+  {
+    "ticket_id": "ru-followup-017",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.43162501546301046,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.14242794197361325,
+          "email": 0.07047092005885601,
+          "hardware": 0.12867800260712217,
+          "network": 0.43162501546301046,
+          "security": 0.0938719841844752,
+          "software": 0.13292613571292292
+        },
+        "priority": {
+          "critical": 0.056594872415646535,
+          "high": 0.4522947268722112,
+          "low": 0.12776178119844595,
+          "medium": 0.36334861951369624
+        }
+      }
+    },
+    "latency_s": 0.0024248209992947523
+  },
+  {
+    "ticket_id": "ru-followup-018",
+    "category": "security",
+    "priority": "low",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.27394990967919886,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.20144740205881098,
+          "email": 0.10018532591122327,
+          "hardware": 0.14421678416405279,
+          "network": 0.17431232171813807,
+          "security": 0.27394990967919886,
+          "software": 0.1058882564685761
+        },
+        "priority": {
+          "critical": 0.1080743258426347,
+          "high": 0.3313594858126066,
+          "low": 0.3499779558803027,
+          "medium": 0.21058823246445596
+        }
+      }
+    },
+    "latency_s": 0.0032432819998575724
+  },
+  {
+    "ticket_id": "ru-followup-019",
+    "category": "access",
+    "priority": "high",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3679188580407826,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.3679188580407826,
+          "email": 0.2663819196489605,
+          "hardware": 0.04319567784598557,
+          "network": 0.07994855737687943,
+          "security": 0.1263811589287201,
+          "software": 0.11617382815867186
+        },
+        "priority": {
+          "critical": 0.03586027286550203,
+          "high": 0.807617532277051,
+          "low": 0.060444475719663875,
+          "medium": 0.09607771913778314
+        }
+      }
+    },
+    "latency_s": 0.0029424000003928086
+  },
+  {
+    "ticket_id": "ru-followup-020",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.36638378568950786,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.06762176645945644,
+          "email": 0.11903086848909013,
+          "hardware": 0.224440738287565,
+          "network": 0.36638378568950786,
+          "security": 0.10819498516795471,
+          "software": 0.11432785590642584
+        },
+        "priority": {
+          "critical": 0.08434387468520621,
+          "high": 0.2568732825865541,
+          "low": 0.4803453663547068,
+          "medium": 0.17843747637353297
+        }
+      }
+    },
+    "latency_s": 0.0025804959996094112
+  },
+  {
+    "ticket_id": "ru-followup-021",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2411573383999188,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.12766242841831424,
+          "email": 0.1408976933075988,
+          "hardware": 0.18302466586161736,
+          "network": 0.17030169112975155,
+          "security": 0.13695618288279926,
+          "software": 0.2411573383999188
+        },
+        "priority": {
+          "critical": 0.08020633355133146,
+          "high": 0.13950277562393176,
+          "low": 0.22391113216027178,
+          "medium": 0.556379758664465
+        }
+      }
+    },
+    "latency_s": 0.002656894000210741
+  },
+  {
+    "ticket_id": "ru-followup-022",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.41444303911503133,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.13786425219570128,
+          "email": 0.13264632468662904,
+          "hardware": 0.1135875107159671,
+          "network": 0.11359906997723723,
+          "security": 0.08785980330943396,
+          "software": 0.41444303911503133
+        },
+        "priority": {
+          "critical": 0.04263781624253665,
+          "high": 0.6224195268843995,
+          "low": 0.10478052888210662,
+          "medium": 0.23016212799095725
+        }
+      }
+    },
+    "latency_s": 0.002928249999968102
+  },
+  {
+    "ticket_id": "ru-followup-023",
+    "category": "security",
+    "priority": "low",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3763558492448231,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.05615733471833128,
+          "email": 0.09735593248232828,
+          "hardware": 0.06350753983107775,
+          "network": 0.1557514301385477,
+          "security": 0.4165811657905999,
+          "software": 0.2106465970391151
+        },
+        "priority": {
+          "critical": 0.10695074993332433,
+          "high": 0.21796540029905948,
+          "low": 0.3763558492448231,
+          "medium": 0.298728000522793
+        }
+      }
+    },
+    "latency_s": 0.0029884099994887947
+  },
+  {
+    "ticket_id": "ru-followup-024",
+    "category": "security",
+    "priority": "critical",
+    "responsible_team": "information_security",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.25718763726473615,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.171289612813205,
+          "email": 0.17475142453843812,
+          "hardware": 0.0649800534751844,
+          "network": 0.13873560032764257,
+          "security": 0.25718763726473615,
+          "software": 0.19305567158079376
+        },
+        "priority": {
+          "critical": 0.3670371649075018,
+          "high": 0.2671605579022082,
+          "low": 0.19851751161702236,
+          "medium": 0.16728476557326757
+        }
+      }
+    },
+    "latency_s": 0.00383291999969515
+  },
+  {
+    "ticket_id": "ru-followup-025",
+    "category": "security",
+    "priority": "critical",
+    "responsible_team": "information_security",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.43727597519880534,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.038639024489433675,
+          "email": 0.06476121613699502,
+          "hardware": 0.08296071435343924,
+          "network": 0.15942680716142416,
+          "security": 0.5700423166414422,
+          "software": 0.08416992121726562
+        },
+        "priority": {
+          "critical": 0.43727597519880534,
+          "high": 0.20905310098479746,
+          "low": 0.17374322030355363,
+          "medium": 0.17992770351284362
+        }
+      }
+    },
+    "latency_s": 0.0034211430001960252
+  },
+  {
+    "ticket_id": "ru-followup-026",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.39053625323282704,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.17754326832935763,
+          "email": 0.12460041263115598,
+          "hardware": 0.10764768194433916,
+          "network": 0.39053625323282704,
+          "security": 0.11959042981804005,
+          "software": 0.08008195404428002
+        },
+        "priority": {
+          "critical": 0.024803196050496194,
+          "high": 0.297713637976386,
+          "low": 0.07224387393803666,
+          "medium": 0.6052392920350811
+        }
+      }
+    },
+    "latency_s": 0.0034990959993592696
+  },
+  {
+    "ticket_id": "ru-followup-027",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29374019497969456,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.13749308878866326,
+          "email": 0.16940385558880888,
+          "hardware": 0.0657580050065387,
+          "network": 0.29374019497969456,
+          "security": 0.2658416217196533,
+          "software": 0.0677632339166413
+        },
+        "priority": {
+          "critical": 0.04061038035696294,
+          "high": 0.688480984418861,
+          "low": 0.17177937738591884,
+          "medium": 0.09912925783825723
+        }
+      }
+    },
+    "latency_s": 0.002732435999860172
+  },
+  {
+    "ticket_id": "ru-followup-028",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3036105534791371,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1179192850721446,
+          "email": 0.15176250967128305,
+          "hardware": 0.040512605625630374,
+          "network": 0.20011557366156804,
+          "security": 0.18607947249023687,
+          "software": 0.3036105534791371
+        },
+        "priority": {
+          "critical": 0.05998349451745547,
+          "high": 0.6450360622081823,
+          "low": 0.0885315874023754,
+          "medium": 0.20644885587198686
+        }
+      }
+    },
+    "latency_s": 0.0029911609999544453
+  },
+  {
+    "ticket_id": "ru-followup-029",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.24523495555407607,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.19755255844050568,
+          "email": 0.24523495555407607,
+          "hardware": 0.08119675595500475,
+          "network": 0.1254594769427535,
+          "security": 0.110687375191933,
+          "software": 0.2398688779157271
+        },
+        "priority": {
+          "critical": 0.10502563139056387,
+          "high": 0.19747845440066034,
+          "low": 0.3402065628085489,
+          "medium": 0.35728935140022694
+        }
+      }
+    },
+    "latency_s": 0.0031271540001398535
+  },
+  {
+    "ticket_id": "ru-followup-030",
+    "category": "email",
+    "priority": "low",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.33590472698179763,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.09778101304557599,
+          "email": 0.33590472698179763,
+          "hardware": 0.14315484008460508,
+          "network": 0.09786105069581698,
+          "security": 0.10332724121154024,
+          "software": 0.22197112798066407
+        },
+        "priority": {
+          "critical": 0.09542526911179244,
+          "high": 0.11743720354742211,
+          "low": 0.41874931665325754,
+          "medium": 0.3683882106875279
+        }
+      }
+    },
+    "latency_s": 0.0031875490003585583
+  },
+  {
+    "ticket_id": "ru-followup-031",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.30885864315413997,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.19307069877606542,
+          "email": 0.12558108377509591,
+          "hardware": 0.12750467131260745,
+          "network": 0.30885864315413997,
+          "security": 0.1300466606812067,
+          "software": 0.11493824230088451
+        },
+        "priority": {
+          "critical": 0.08885650880155861,
+          "high": 0.32318731615015234,
+          "low": 0.11108749077501112,
+          "medium": 0.4768686842732781
+        }
+      }
+    },
+    "latency_s": 0.0034883119997175527
+  },
+  {
+    "ticket_id": "ru-followup-032",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.25053434590092616,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.105702190033535,
+          "email": 0.1923206729797208,
+          "hardware": 0.25053434590092616,
+          "network": 0.1715783960023014,
+          "security": 0.09584363076506495,
+          "software": 0.18402076431845174
+        },
+        "priority": {
+          "critical": 0.011229812392689012,
+          "high": 0.06121139759648264,
+          "low": 0.8687548223704301,
+          "medium": 0.0588039676403983
+        }
+      }
+    },
+    "latency_s": 0.003447686000072281
+  },
+  {
+    "ticket_id": "ru-followup-033",
+    "category": "access",
+    "priority": "medium",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.42170183108075526,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.42170183108075526,
+          "email": 0.10236258993593714,
+          "hardware": 0.052386423701533125,
+          "network": 0.2305353740153042,
+          "security": 0.12223326995542615,
+          "software": 0.070780511311044
+        },
+        "priority": {
+          "critical": 0.04076990221673067,
+          "high": 0.16157130467269923,
+          "low": 0.11192470222470188,
+          "medium": 0.6857340908858681
+        }
+      }
+    },
+    "latency_s": 0.004118670000025304
+  },
+  {
+    "ticket_id": "ru-followup-034",
+    "category": "access",
+    "priority": "high",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2869497440950916,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2869497440950916,
+          "email": 0.14491065322637864,
+          "hardware": 0.050607639824238326,
+          "network": 0.24274918408937166,
+          "security": 0.20637125730108394,
+          "software": 0.0684115214638358
+        },
+        "priority": {
+          "critical": 0.30597896015781295,
+          "high": 0.4393610483011482,
+          "low": 0.05706209427662704,
+          "medium": 0.1975978972644118
+        }
+      }
+    },
+    "latency_s": 0.0027537109999684617
+  },
+  {
+    "ticket_id": "ru-followup-035",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.5476996217203732,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.0678722346493183,
+          "email": 0.5511683907097653,
+          "hardware": 0.0799148710719929,
+          "network": 0.038403813160668245,
+          "security": 0.18847823946447925,
+          "software": 0.07416245094377619
+        },
+        "priority": {
+          "critical": 0.052408750564344485,
+          "high": 0.18978414016711162,
+          "low": 0.2101074875481706,
+          "medium": 0.5476996217203732
+        }
+      }
+    },
+    "latency_s": 0.0034828859998015105
+  },
+  {
+    "ticket_id": "ru-followup-036",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3082695204310132,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.0947861765538199,
+          "email": 0.1845047095507456,
+          "hardware": 0.18673574327262324,
+          "network": 0.3082695204310132,
+          "security": 0.045888606175925765,
+          "software": 0.17981524401587234
+        },
+        "priority": {
+          "critical": 0.02223331600885969,
+          "high": 0.0542739638703308,
+          "low": 0.05370362419254106,
+          "medium": 0.8697890959282685
+        }
+      }
+    },
+    "latency_s": 0.002561291999882087
+  },
+  {
+    "ticket_id": "ru-followup-037",
+    "category": "security",
+    "priority": "critical",
+    "responsible_team": "information_security",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.5764952437992166,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.09109731103423566,
+          "email": 0.1289017680752431,
+          "hardware": 0.08728532687909388,
+          "network": 0.07791924149497645,
+          "security": 0.5764952437992166,
+          "software": 0.03830110871723438
+        },
+        "priority": {
+          "critical": 0.6525189393187165,
+          "high": 0.14098459573433664,
+          "low": 0.09134383519998819,
+          "medium": 0.11515262974695856
+        }
+      }
+    },
+    "latency_s": 0.00340133500048978
+  },
+  {
+    "ticket_id": "ru-followup-038",
+    "category": "access",
+    "priority": "low",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.4724124804272819,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.4724124804272819,
+          "email": 0.13034713715572513,
+          "hardware": 0.08153581066828704,
+          "network": 0.09094832052710788,
+          "security": 0.1035760710985213,
+          "software": 0.12118018012307673
+        },
+        "priority": {
+          "critical": 0.07993448236741985,
+          "high": 0.07099185149850716,
+          "low": 0.7282052867650494,
+          "medium": 0.1208683793690236
+        }
+      }
+    },
+    "latency_s": 0.0029623850005009444
+  },
+  {
+    "ticket_id": "ru-followup-039",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2619344317254427,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.132504607616033,
+          "email": 0.1530941407831996,
+          "hardware": 0.12826896080352648,
+          "network": 0.15771989949100254,
+          "security": 0.2619344317254427,
+          "software": 0.16647795958079567
+        },
+        "priority": {
+          "critical": 0.052036745406056024,
+          "high": 0.6711800100552615,
+          "low": 0.15190258789622849,
+          "medium": 0.1248806566424539
+        }
+      }
+    },
+    "latency_s": 0.003024854000614141
+  },
+  {
+    "ticket_id": "ru-followup-040",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.24645025555184086,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.10470154000836149,
+          "email": 0.09885509374989125,
+          "hardware": 0.21695844871315978,
+          "network": 0.24645025555184086,
+          "security": 0.15986932928041894,
+          "software": 0.1731653326963276
+        },
+        "priority": {
+          "critical": 0.08929545771622655,
+          "high": 0.1919910916771748,
+          "low": 0.5198626496810391,
+          "medium": 0.19885080092555948
+        }
+      }
+    },
+    "latency_s": 0.0026432670001668157
+  },
+  {
+    "ticket_id": "ru-followup-041",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3756338467865501,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.13128412833097136,
+          "email": 0.18496693303123896,
+          "hardware": 0.06100489736101619,
+          "network": 0.3756338467865501,
+          "security": 0.08957961254926938,
+          "software": 0.15753058194095407
+        },
+        "priority": {
+          "critical": 0.06702733206371118,
+          "high": 0.39317176853252406,
+          "low": 0.056410114633259484,
+          "medium": 0.4833907847705051
+        }
+      }
+    },
+    "latency_s": 0.0022228050002013333
+  },
+  {
+    "ticket_id": "ru-followup-042",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.23250241715720782,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2140564072729826,
+          "email": 0.11089298761103536,
+          "hardware": 0.09705652948119393,
+          "network": 0.23250241715720782,
+          "security": 0.12721782295753556,
+          "software": 0.2182738355200447
+        },
+        "priority": {
+          "critical": 0.025128695431785867,
+          "high": 0.19442262199304935,
+          "low": 0.1299181870288199,
+          "medium": 0.6505304955463449
+        }
+      }
+    },
+    "latency_s": 0.003092234999712673
+  },
+  {
+    "ticket_id": "ru-followup-043",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.36675100787177445,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1584591099005911,
+          "email": 0.11816474498867174,
+          "hardware": 0.15095362039611598,
+          "network": 0.36675100787177445,
+          "security": 0.06794800840272729,
+          "software": 0.13772350844011944
+        },
+        "priority": {
+          "critical": 0.052360623351717234,
+          "high": 0.15116553936385346,
+          "low": 0.07694168442488056,
+          "medium": 0.7195321528595489
+        }
+      }
+    },
+    "latency_s": 0.0037275390004651854
+  },
+  {
+    "ticket_id": "ru-followup-044",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.20954818569597514,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.14921508959643118,
+          "email": 0.19295406710755714,
+          "hardware": 0.12365829031736106,
+          "network": 0.20954818569597514,
+          "security": 0.18756848399475862,
+          "software": 0.13705588328791668
+        },
+        "priority": {
+          "critical": 0.0702088501924667,
+          "high": 0.2274298808218791,
+          "low": 0.43059543423344093,
+          "medium": 0.2717658347522132
+        }
+      }
+    },
+    "latency_s": 0.0034435839997968287
+  },
+  {
+    "ticket_id": "ru-followup-045",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.23803474090830345,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1263031871981325,
+          "email": 0.23803474090830345,
+          "hardware": 0.13672712157757277,
+          "network": 0.16820313027296013,
+          "security": 0.12463170996603086,
+          "software": 0.20610011007700027
+        },
+        "priority": {
+          "critical": 0.047946629434756804,
+          "high": 0.15490802225475012,
+          "low": 0.07380340651215615,
+          "medium": 0.7233419417983369
+        }
+      }
+    },
+    "latency_s": 0.003013366000232054
+  },
+  {
+    "ticket_id": "ru-followup-046",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.37962996798576976,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.21002584755289527,
+          "email": 0.41792382223944663,
+          "hardware": 0.06450430758358282,
+          "network": 0.13021618068872295,
+          "security": 0.12635842715316972,
+          "software": 0.05097141478218247
+        },
+        "priority": {
+          "critical": 0.35998883258439357,
+          "high": 0.37962996798576976,
+          "low": 0.11541132114298093,
+          "medium": 0.14496987828685576
+        }
+      }
+    },
+    "latency_s": 0.0032128570001077605
+  },
+  {
+    "ticket_id": "ru-followup-047",
+    "category": "access",
+    "priority": "high",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.39217571265904694,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.39217571265904694,
+          "email": 0.09571003903242245,
+          "hardware": 0.13327521237933543,
+          "network": 0.1564928696030046,
+          "security": 0.1285933953880581,
+          "software": 0.0937527709381325
+        },
+        "priority": {
+          "critical": 0.20112836349901764,
+          "high": 0.4199175279706546,
+          "low": 0.09735834556822762,
+          "medium": 0.2815957629621002
+        }
+      }
+    },
+    "latency_s": 0.0030122979997031507
+  },
+  {
+    "ticket_id": "ru-followup-048",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.20714817731858143,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1852997655113961,
+          "email": 0.19491021028126754,
+          "hardware": 0.13148295643061397,
+          "network": 0.20714817731858143,
+          "security": 0.1418721903259152,
+          "software": 0.13928670013222588
+        },
+        "priority": {
+          "critical": 0.058457061217161564,
+          "high": 0.11635816299177978,
+          "low": 0.4894273234045583,
+          "medium": 0.3357574523865005
+        }
+      }
+    },
+    "latency_s": 0.003277753000475059
+  },
+  {
+    "ticket_id": "ru-followup-049",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.25473214729373944,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1323343908834694,
+          "email": 0.12213556057231029,
+          "hardware": 0.25473214729373944,
+          "network": 0.1464425160253006,
+          "security": 0.20863554515851712,
+          "software": 0.13571984006666313
+        },
+        "priority": {
+          "critical": 0.0431437960139148,
+          "high": 0.039874174969131475,
+          "low": 0.8042041315079314,
+          "medium": 0.11277789750902242
+        }
+      }
+    },
+    "latency_s": 0.0025088459997277823
+  },
+  {
+    "ticket_id": "ru-followup-050",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.31762028314339164,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1884703909161764,
+          "email": 0.178012966915852,
+          "hardware": 0.03917705748531005,
+          "network": 0.31762028314339164,
+          "security": 0.07307752409578498,
+          "software": 0.20364177744348502
+        },
+        "priority": {
+          "critical": 0.23836928889130624,
+          "high": 0.4487301703444846,
+          "low": 0.17566260494367886,
+          "medium": 0.13723793582053048
+        }
+      }
+    },
+    "latency_s": 0.002824572999998054
+  },
+  {
+    "ticket_id": "ru-followup-051",
+    "category": "security",
+    "priority": "medium",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3389803551135493,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1161898340331717,
+          "email": 0.13158022804542302,
+          "hardware": 0.08732801480139435,
+          "network": 0.13379715507936704,
+          "security": 0.3389803551135493,
+          "software": 0.19212441292709473
+        },
+        "priority": {
+          "critical": 0.056643353470390616,
+          "high": 0.09741984600098844,
+          "low": 0.40200281897102613,
+          "medium": 0.44393398155759495
+        }
+      }
+    },
+    "latency_s": 0.0030861810000715195
+  },
+  {
+    "ticket_id": "ru-followup-052",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3331669887693454,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.10400020199306985,
+          "email": 0.13762219042836696,
+          "hardware": 0.15266686104729962,
+          "network": 0.3331669887693454,
+          "security": 0.16311746074559438,
+          "software": 0.10942629701632386
+        },
+        "priority": {
+          "critical": 0.14944786843742774,
+          "high": 0.30888620952425755,
+          "low": 0.12573885171584506,
+          "medium": 0.4159270703224696
+        }
+      }
+    },
+    "latency_s": 0.0023640640001758584
+  },
+  {
+    "ticket_id": "ru-followup-053",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.43160269333629553,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.07678121862036394,
+          "email": 0.08150056979470878,
+          "hardware": 0.107201702828446,
+          "network": 0.15687623619612262,
+          "security": 0.14603757922406313,
+          "software": 0.43160269333629553
+        },
+        "priority": {
+          "critical": 0.048759253333560335,
+          "high": 0.7261097110454159,
+          "low": 0.054318490711471976,
+          "medium": 0.1708125449095519
+        }
+      }
+    },
+    "latency_s": 0.0025838399997155648
+  },
+  {
+    "ticket_id": "ru-followup-054",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3724692596200202,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.14888769728162793,
+          "email": 0.10092009405907282,
+          "hardware": 0.07776299252364674,
+          "network": 0.19886147607529764,
+          "security": 0.10109848044033451,
+          "software": 0.3724692596200202
+        },
+        "priority": {
+          "critical": 0.257197777667216,
+          "high": 0.5827883747011523,
+          "low": 0.06791160698598876,
+          "medium": 0.0921022406456429
+        }
+      }
+    },
+    "latency_s": 0.003249700999731431
+  },
+  {
+    "ticket_id": "ru-followup-055",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.35209798583261237,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.10646932481863215,
+          "email": 0.10306344175566862,
+          "hardware": 0.11593766860804376,
+          "network": 0.25053875498414585,
+          "security": 0.07189282400089732,
+          "software": 0.35209798583261237
+        },
+        "priority": {
+          "critical": 0.046110822309005754,
+          "high": 0.6227247867244513,
+          "low": 0.07547394195871594,
+          "medium": 0.25569044900782706
+        }
+      }
+    },
+    "latency_s": 0.00335311599974375
+  },
+  {
+    "ticket_id": "ru-followup-056",
+    "category": "network",
+    "priority": "critical",
+    "responsible_team": "network_operations",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.4154446930327446,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1947140504534609,
+          "email": 0.09023183519446995,
+          "hardware": 0.053409298977200204,
+          "network": 0.4154446930327446,
+          "security": 0.1801424166652381,
+          "software": 0.06605770567688628
+        },
+        "priority": {
+          "critical": 0.47263498128456033,
+          "high": 0.2959990748702577,
+          "low": 0.07245772040889707,
+          "medium": 0.158908223436285
+        }
+      }
+    },
+    "latency_s": 0.003522938000060094
+  },
+  {
+    "ticket_id": "ru-followup-057",
+    "category": "security",
+    "priority": "critical",
+    "responsible_team": "information_security",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.34105137523712675,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.16692853187164014,
+          "email": 0.16738714651594,
+          "hardware": 0.05641449504330995,
+          "network": 0.14116026555319175,
+          "security": 0.34105137523712675,
+          "software": 0.12705818577879147
+        },
+        "priority": {
+          "critical": 0.7800671999494567,
+          "high": 0.09164166786087577,
+          "low": 0.06288905800419813,
+          "medium": 0.06540207418546944
+        }
+      }
+    },
+    "latency_s": 0.00403717199969833
+  },
+  {
+    "ticket_id": "ru-followup-058",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.39773696710872375,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.11700875331206648,
+          "email": 0.39773696710872375,
+          "hardware": 0.0635242688169198,
+          "network": 0.08533714226903208,
+          "security": 0.18965172262139493,
+          "software": 0.14674114587186288
+        },
+        "priority": {
+          "critical": 0.14862824812769176,
+          "high": 0.626812817816976,
+          "low": 0.06495519093685725,
+          "medium": 0.15960374311847503
+        }
+      }
+    },
+    "latency_s": 0.0026988870004061027
+  },
+  {
+    "ticket_id": "ru-followup-059",
+    "category": "email",
+    "priority": "low",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2625435648051961,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.18964367555026318,
+          "email": 0.2625435648051961,
+          "hardware": 0.21277120792869694,
+          "network": 0.11975885882319297,
+          "security": 0.05463840261161378,
+          "software": 0.16064429028103697
+        },
+        "priority": {
+          "critical": 0.012884429206168927,
+          "high": 0.023938078759352357,
+          "low": 0.907462472842357,
+          "medium": 0.05571501919212163
+        }
+      }
+    },
+    "latency_s": 0.0027086889995189267
+  },
+  {
+    "ticket_id": "ru-followup-060",
+    "category": "access",
+    "priority": "high",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2673472795354081,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2673472795354081,
+          "email": 0.05150347242468286,
+          "hardware": 0.1455870277577156,
+          "network": 0.17333583421821172,
+          "security": 0.22707926591833646,
+          "software": 0.13514712014564528
+        },
+        "priority": {
+          "critical": 0.07895655855927788,
+          "high": 0.5874910853029744,
+          "low": 0.2064831820148708,
+          "medium": 0.12706917412287685
+        }
+      }
+    },
+    "latency_s": 0.0029869720001443056
+  },
+  {
+    "ticket_id": "ru-followup-061",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.24981385159951844,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1655123052489409,
+          "email": 0.12960692535055598,
+          "hardware": 0.04689721311099949,
+          "network": 0.24981385159951844,
+          "security": 0.23743402798208899,
+          "software": 0.17073567670789627
+        },
+        "priority": {
+          "critical": 0.32908445668029945,
+          "high": 0.3909737689655685,
+          "low": 0.11203684896607145,
+          "medium": 0.16790492538806048
+        }
+      }
+    },
+    "latency_s": 0.0029420150003716117
+  },
+  {
+    "ticket_id": "ru-followup-062",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3004724845458593,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2952955249414033,
+          "email": 0.06769243009872569,
+          "hardware": 0.1261021427117225,
+          "network": 0.3004724845458593,
+          "security": 0.09022637045786248,
+          "software": 0.12021104724442687
+        },
+        "priority": {
+          "critical": 0.0860669996265943,
+          "high": 0.16045929138961706,
+          "low": 0.1406868773231735,
+          "medium": 0.6127868316606152
+        }
+      }
+    },
+    "latency_s": 0.002744983000411594
+  },
+  {
+    "ticket_id": "ru-followup-063",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.27161128484732305,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.19571760632345858,
+          "email": 0.11484081470220966,
+          "hardware": 0.27161128484732305,
+          "network": 0.13723565600118784,
+          "security": 0.1368019743748475,
+          "software": 0.14379266375097327
+        },
+        "priority": {
+          "critical": 0.07658214560026902,
+          "high": 0.427386745344311,
+          "low": 0.23416127427524602,
+          "medium": 0.2618698347801739
+        }
+      }
+    },
+    "latency_s": 0.002539480999985244
+  },
+  {
+    "ticket_id": "ru-followup-064",
+    "category": "email",
+    "priority": "low",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2615043131957574,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.10905663325205339,
+          "email": 0.2615043131957574,
+          "hardware": 0.11223694423716885,
+          "network": 0.14046454075640857,
+          "security": 0.20878053576039918,
+          "software": 0.1679570327982126
+        },
+        "priority": {
+          "critical": 0.11935677635628981,
+          "high": 0.08180164477675109,
+          "low": 0.47492698987957077,
+          "medium": 0.32391458898738834
+        }
+      }
+    },
+    "latency_s": 0.002683003000129247
+  },
+  {
+    "ticket_id": "ru-followup-065",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.4320715768787594,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.07740114436116652,
+          "email": 0.07708090684126064,
+          "hardware": 0.060524204997675385,
+          "network": 0.546218353717997,
+          "security": 0.16081258708919924,
+          "software": 0.07796280299270127
+        },
+        "priority": {
+          "critical": 0.07930895150419323,
+          "high": 0.3167857090609851,
+          "low": 0.4320715768787594,
+          "medium": 0.17183376255606236
+        }
+      }
+    },
+    "latency_s": 0.002863613999579684
+  },
+  {
+    "ticket_id": "ru-followup-066",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3339134768328086,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.12866951251214226,
+          "email": 0.21637034947940845,
+          "hardware": 0.10525538324706286,
+          "network": 0.3339134768328086,
+          "security": 0.11061044741564789,
+          "software": 0.10518083051292998
+        },
+        "priority": {
+          "critical": 0.30963833959963216,
+          "high": 0.44099205094706795,
+          "low": 0.0905883019138824,
+          "medium": 0.15878130753941735
+        }
+      }
+    },
+    "latency_s": 0.004087999000148557
+  },
+  {
+    "ticket_id": "ru-followup-067",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3197851102990547,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.12205405971023546,
+          "email": 0.3197851102990547,
+          "hardware": 0.07063746647448277,
+          "network": 0.15557045366466685,
+          "security": 0.2440639118989875,
+          "software": 0.08788899795257275
+        },
+        "priority": {
+          "critical": 0.03167591428116328,
+          "high": 0.2597133922540227,
+          "low": 0.2271740602743499,
+          "medium": 0.4814366331904641
+        }
+      }
+    },
+    "latency_s": 0.0037033510006949655
+  },
+  {
+    "ticket_id": "ru-followup-068",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2396064268387692,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.14712771861769014,
+          "email": 0.23199901554103444,
+          "hardware": 0.12879331176306122,
+          "network": 0.2396064268387692,
+          "security": 0.11922659759198628,
+          "software": 0.13324692964745855
+        },
+        "priority": {
+          "critical": 0.06956449764409627,
+          "high": 0.5290943127013712,
+          "low": 0.20887018922849954,
+          "medium": 0.19247100042603302
+        }
+      }
+    },
+    "latency_s": 0.002829733999533346
+  },
+  {
+    "ticket_id": "ru-followup-069",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2889964355056461,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2219553776504109,
+          "email": 0.08265458504748346,
+          "hardware": 0.1118703731955261,
+          "network": 0.13311259207180096,
+          "security": 0.2889964355056461,
+          "software": 0.1614106365291325
+        },
+        "priority": {
+          "critical": 0.2115715232367072,
+          "high": 0.2893031108632965,
+          "low": 0.2733460914516348,
+          "medium": 0.2257792744483616
+        }
+      }
+    },
+    "latency_s": 0.003280361999713932
+  },
+  {
+    "ticket_id": "ru-followup-070",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2387043701235129,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.193331571821155,
+          "email": 0.1876225121041435,
+          "hardware": 0.14273045936481876,
+          "network": 0.18058441938218506,
+          "security": 0.05702666720418485,
+          "software": 0.2387043701235129
+        },
+        "priority": {
+          "critical": 0.03694669915403649,
+          "high": 0.07851979195746714,
+          "low": 0.060238092701029713,
+          "medium": 0.8242954161874666
+        }
+      }
+    },
+    "latency_s": 0.002534265000576852
+  },
+  {
+    "ticket_id": "ru-followup-071",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.4324284872361468,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.10171451848736168,
+          "email": 0.07081126398567575,
+          "hardware": 0.4324284872361468,
+          "network": 0.16433954803706322,
+          "security": 0.09380063286660163,
+          "software": 0.13690554938715083
+        },
+        "priority": {
+          "critical": 0.037134324498331546,
+          "high": 0.1440318370477251,
+          "low": 0.7159913164714865,
+          "medium": 0.10284252198245691
+        }
+      }
+    },
+    "latency_s": 0.003396678999706637
+  },
+  {
+    "ticket_id": "ru-followup-072",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.414402221378537,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.16875992182678407,
+          "email": 0.06617895512880165,
+          "hardware": 0.0801166841978513,
+          "network": 0.08818376268576139,
+          "security": 0.4664702277513002,
+          "software": 0.13029044840950144
+        },
+        "priority": {
+          "critical": 0.17154523258677778,
+          "high": 0.414402221378537,
+          "low": 0.18051969543622498,
+          "medium": 0.23353285059846016
+        }
+      }
+    },
+    "latency_s": 0.0025961290002669557
+  },
+  {
+    "ticket_id": "ru-followup-073",
+    "category": "access",
+    "priority": "low",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29452222462487254,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.29452222462487254,
+          "email": 0.21867695561355194,
+          "hardware": 0.12250712235630322,
+          "network": 0.11247495815424603,
+          "security": 0.16274817280209403,
+          "software": 0.08907056644893219
+        },
+        "priority": {
+          "critical": 0.061722912615892765,
+          "high": 0.08108915109327036,
+          "low": 0.7182122870383727,
+          "medium": 0.13897564925246422
+        }
+      }
+    },
+    "latency_s": 0.0035546509998312104
+  },
+  {
+    "ticket_id": "ru-followup-074",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29109159943837876,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.09744122435713168,
+          "email": 0.12050819784285066,
+          "hardware": 0.125930145881611,
+          "network": 0.29109159943837876,
+          "security": 0.27839879037646237,
+          "software": 0.0866300421035654
+        },
+        "priority": {
+          "critical": 0.17178179273041655,
+          "high": 0.2613328520014334,
+          "low": 0.2933175752350161,
+          "medium": 0.273567780033134
+        }
+      }
+    },
+    "latency_s": 0.0026155089999519987
+  },
+  {
+    "ticket_id": "ru-followup-075",
+    "category": "access",
+    "priority": "high",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.26012855710424765,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.26012855710424765,
+          "email": 0.19844752099276394,
+          "hardware": 0.17934477069757015,
+          "network": 0.22168132116835243,
+          "security": 0.07474920735192561,
+          "software": 0.06564862268514007
+        },
+        "priority": {
+          "critical": 0.056169658433483684,
+          "high": 0.5688286345591803,
+          "low": 0.19226017865586184,
+          "medium": 0.18274152835147423
+        }
+      }
+    },
+    "latency_s": 0.0033976650001932285
+  },
+  {
+    "ticket_id": "ru-followup-076",
+    "category": "security",
+    "priority": "critical",
+    "responsible_team": "information_security",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.483661791676679,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1132176885412374,
+          "email": 0.0406540502837687,
+          "hardware": 0.0732825895826042,
+          "network": 0.1526222713604505,
+          "security": 0.5626422882671572,
+          "software": 0.05758111196478183
+        },
+        "priority": {
+          "critical": 0.483661791676679,
+          "high": 0.3135543957260008,
+          "low": 0.06103918771259453,
+          "medium": 0.14174462488472564
+        }
+      }
+    },
+    "latency_s": 0.0029098099994371296
+  },
+  {
+    "ticket_id": "ru-followup-077",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.57226237375036,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.07356055053181156,
+          "email": 0.11563825473272585,
+          "hardware": 0.062331222049947406,
+          "network": 0.0906577436642552,
+          "security": 0.08554985527089994,
+          "software": 0.57226237375036
+        },
+        "priority": {
+          "critical": 0.046633773676728434,
+          "high": 0.08970784153701103,
+          "low": 0.1403402832684362,
+          "medium": 0.7233181015178243
+        }
+      }
+    },
+    "latency_s": 0.003802076000283705
+  },
+  {
+    "ticket_id": "ru-followup-078",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2932683682023054,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.048851701647885944,
+          "email": 0.508877791392248,
+          "hardware": 0.04053721111342072,
+          "network": 0.15730193579906943,
+          "security": 0.0953293080879915,
+          "software": 0.14910205195938436
+        },
+        "priority": {
+          "critical": 0.2317318028561259,
+          "high": 0.2932683682023054,
+          "low": 0.18313125728952873,
+          "medium": 0.2918685716520401
+        }
+      }
+    },
+    "latency_s": 0.0036464049999267445
+  },
+  {
+    "ticket_id": "ru-followup-079",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2600742807237253,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.21679778530339225,
+          "email": 0.15132239761493171,
+          "hardware": 0.1204028762045553,
+          "network": 0.15037889495629128,
+          "security": 0.2600742807237253,
+          "software": 0.10102376519710418
+        },
+        "priority": {
+          "critical": 0.10065061495697192,
+          "high": 0.6258172930893315,
+          "low": 0.08153252186657872,
+          "medium": 0.19199957008711774
+        }
+      }
+    },
+    "latency_s": 0.0031100149999474525
+  },
+  {
+    "ticket_id": "ru-followup-080",
+    "category": "email",
+    "priority": "low",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.44011200714079424,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.08950775013858461,
+          "email": 0.5668004660954488,
+          "hardware": 0.12565399477278427,
+          "network": 0.07677271950309268,
+          "security": 0.05698490847450407,
+          "software": 0.08428016101558551
+        },
+        "priority": {
+          "critical": 0.041578094470271575,
+          "high": 0.10172359611383333,
+          "low": 0.44011200714079424,
+          "medium": 0.41658630227510085
+        }
+      }
+    },
+    "latency_s": 0.0030372979999810923
+  },
+  {
+    "ticket_id": "ru-followup-081",
+    "category": "access",
+    "priority": "high",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3032271508067402,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.3032271508067402,
+          "email": 0.06442948186367349,
+          "hardware": 0.13308505679369798,
+          "network": 0.14803323311923153,
+          "security": 0.09799068165334426,
+          "software": 0.2532343957633126
+        },
+        "priority": {
+          "critical": 0.08836249300670317,
+          "high": 0.49867777133752345,
+          "low": 0.27281671493559423,
+          "medium": 0.1401430207201792
+        }
+      }
+    },
+    "latency_s": 0.0025200529998983257
+  },
+  {
+    "ticket_id": "ru-followup-082",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3242266157403119,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.172357191788821,
+          "email": 0.07273426459907584,
+          "hardware": 0.09407843927203471,
+          "network": 0.3242266157403119,
+          "security": 0.12568855729005562,
+          "software": 0.21091493130970093
+        },
+        "priority": {
+          "critical": 0.20266282209631198,
+          "high": 0.30786067730492056,
+          "low": 0.105698765260797,
+          "medium": 0.38377773533797044
+        }
+      }
+    },
+    "latency_s": 0.003449786000601307
+  },
+  {
+    "ticket_id": "ru-followup-083",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2730786303528623,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1476796041556781,
+          "email": 0.17557553668554285,
+          "hardware": 0.19272795137844353,
+          "network": 0.2730786303528623,
+          "security": 0.09746642850776872,
+          "software": 0.11347184891970447
+        },
+        "priority": {
+          "critical": 0.050672429832981675,
+          "high": 0.04773121588510775,
+          "low": 0.5128974039596927,
+          "medium": 0.38869895032221785
+        }
+      }
+    },
+    "latency_s": 0.0025812940002651885
+  },
+  {
+    "ticket_id": "ru-followup-084",
+    "category": "security",
+    "priority": "medium",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.32928454735645724,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.08151969957995114,
+          "email": 0.09521977760311513,
+          "hardware": 0.1678401945552139,
+          "network": 0.20905862135625403,
+          "security": 0.32928454735645724,
+          "software": 0.11707715954900871
+        },
+        "priority": {
+          "critical": 0.05845571934296812,
+          "high": 0.2575496200791466,
+          "low": 0.169456437501874,
+          "medium": 0.5145382230760113
+        }
+      }
+    },
+    "latency_s": 0.0037249989991323673
+  },
+  {
+    "ticket_id": "ru-followup-085",
+    "category": "security",
+    "priority": "low",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3099981519570056,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.11961528902220604,
+          "email": 0.12932458617436476,
+          "hardware": 0.1671097402596629,
+          "network": 0.09114067899122257,
+          "security": 0.3099981519570056,
+          "software": 0.18281155359553816
+        },
+        "priority": {
+          "critical": 0.04421100265481278,
+          "high": 0.22084622038626456,
+          "low": 0.5517902867274428,
+          "medium": 0.1831524902314799
+        }
+      }
+    },
+    "latency_s": 0.002510189000531682
+  },
+  {
+    "ticket_id": "ru-followup-086",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.29896090140907866,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.19564877771774009,
+          "email": 0.11527724009985135,
+          "hardware": 0.29896090140907866,
+          "network": 0.19810307586628714,
+          "security": 0.12223070654769519,
+          "software": 0.06977929835934749
+        },
+        "priority": {
+          "critical": 0.07587238243074289,
+          "high": 0.18588762250204435,
+          "low": 0.4943993223377835,
+          "medium": 0.2438406727294293
+        }
+      }
+    },
+    "latency_s": 0.0026285539997843443
+  },
+  {
+    "ticket_id": "ru-followup-087",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.21382638980304403,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1720474939859087,
+          "email": 0.1323972468100306,
+          "hardware": 0.16983714105698397,
+          "network": 0.21382638980304403,
+          "security": 0.17133453771149504,
+          "software": 0.14055719063253766
+        },
+        "priority": {
+          "critical": 0.07506569673459,
+          "high": 0.2193575629059481,
+          "low": 0.44851022658706663,
+          "medium": 0.25706651377239514
+        }
+      }
+    },
+    "latency_s": 0.003088157999627583
+  },
+  {
+    "ticket_id": "ru-followup-088",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.4051534099602629,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.15452478037011064,
+          "email": 0.4051534099602629,
+          "hardware": 0.09435698598533945,
+          "network": 0.10108402968608167,
+          "security": 0.11544558613440999,
+          "software": 0.1294352078637952
+        },
+        "priority": {
+          "critical": 0.05469511006845982,
+          "high": 0.2605850719735988,
+          "low": 0.14792528311457398,
+          "medium": 0.5367945348433674
+        }
+      }
+    },
+    "latency_s": 0.003494764000606665
+  },
+  {
+    "ticket_id": "ru-followup-089",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2467168559404733,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.16458738117669183,
+          "email": 0.10960360064550698,
+          "hardware": 0.13787184863611332,
+          "network": 0.2467168559404733,
+          "security": 0.10594580847737534,
+          "software": 0.2352745051238391
+        },
+        "priority": {
+          "critical": 0.030475861571139497,
+          "high": 0.8567681671747314,
+          "low": 0.05516365757709721,
+          "medium": 0.057592313677031784
+        }
+      }
+    },
+    "latency_s": 0.0028683930004262947
+  },
+  {
+    "ticket_id": "ru-followup-090",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.4912272131330152,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.11055213749652225,
+          "email": 0.4912272131330152,
+          "hardware": 0.07141776136319307,
+          "network": 0.16423250895104882,
+          "security": 0.09595533696913848,
+          "software": 0.06661504208708215
+        },
+        "priority": {
+          "critical": 0.08482194558478097,
+          "high": 0.1925303413845284,
+          "low": 0.13852545595087054,
+          "medium": 0.5841222570798201
+        }
+      }
+    },
+    "latency_s": 0.0026204109999525826
+  },
+  {
+    "ticket_id": "ru-followup-091",
+    "category": "security",
+    "priority": "critical",
+    "responsible_team": "information_security",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.39872986782202613,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.03886865203126789,
+          "email": 0.08317384808781682,
+          "hardware": 0.1340653367073637,
+          "network": 0.2765146386404418,
+          "security": 0.39872986782202613,
+          "software": 0.06864765671108351
+        },
+        "priority": {
+          "critical": 0.4430169991325501,
+          "high": 0.2324688299874964,
+          "low": 0.21015238678130746,
+          "medium": 0.1143617840986461
+        }
+      }
+    },
+    "latency_s": 0.002401851999820792
+  },
+  {
+    "ticket_id": "ru-followup-092",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.23774985354821893,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.15154550556298946,
+          "email": 0.1259464000283198,
+          "hardware": 0.23774985354821893,
+          "network": 0.15709149723292723,
+          "security": 0.15447575442410036,
+          "software": 0.17319098920344433
+        },
+        "priority": {
+          "critical": 0.057641309250804275,
+          "high": 0.31557502155171213,
+          "low": 0.25694909523295,
+          "medium": 0.3698345739645334
+        }
+      }
+    },
+    "latency_s": 0.0025332900004286785
+  },
+  {
+    "ticket_id": "ru-followup-093",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2280583066762018,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.2276701616125061,
+          "email": 0.21890929661579436,
+          "hardware": 0.08452101656688833,
+          "network": 0.2280583066762018,
+          "security": 0.11897711189097497,
+          "software": 0.12186410663763436
+        },
+        "priority": {
+          "critical": 0.03657510789203999,
+          "high": 0.10656673580868392,
+          "low": 0.5322807603723617,
+          "medium": 0.32457739592691437
+        }
+      }
+    },
+    "latency_s": 0.002881039000385499
+  },
+  {
+    "ticket_id": "ru-followup-094",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.2758556994861358,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.20026505616922613,
+          "email": 0.07328935781913974,
+          "hardware": 0.10587357782557388,
+          "network": 0.2758556994861358,
+          "security": 0.13388771146483097,
+          "software": 0.2108285972350933
+        },
+        "priority": {
+          "critical": 0.12556898303488054,
+          "high": 0.27162276634978394,
+          "low": 0.14478080319170503,
+          "medium": 0.45802744742363055
+        }
+      }
+    },
+    "latency_s": 0.002885347000301408
+  },
+  {
+    "ticket_id": "ru-followup-095",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.47314984599743787,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1621774841793638,
+          "email": 0.1430061515653756,
+          "hardware": 0.05353124274300939,
+          "network": 0.05886149751576702,
+          "security": 0.028742953629407774,
+          "software": 0.5536806703670765
+        },
+        "priority": {
+          "critical": 0.05597245875571226,
+          "high": 0.47314984599743787,
+          "low": 0.27298647055795894,
+          "medium": 0.19789122468889092
+        }
+      }
+    },
+    "latency_s": 0.002456539999911911
+  },
+  {
+    "ticket_id": "ru-followup-096",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.38830038418088125,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.049214915659076854,
+          "email": 0.1329060718819781,
+          "hardware": 0.1500610061966378,
+          "network": 0.38830038418088125,
+          "security": 0.13619931829048385,
+          "software": 0.14331830379094226
+        },
+        "priority": {
+          "critical": 0.17395509619843363,
+          "high": 0.10152294405161721,
+          "low": 0.08372596125843305,
+          "medium": 0.6407959984915162
+        }
+      }
+    },
+    "latency_s": 0.0029661469998245593
+  },
+  {
+    "ticket_id": "ru-followup-097",
+    "category": "security",
+    "priority": "critical",
+    "responsible_team": "information_security",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": 0.6824738173622419,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.058215742548648405,
+          "email": 0.033039993568877046,
+          "hardware": 0.0790094343168023,
+          "network": 0.09243867569161675,
+          "security": 0.6824738173622419,
+          "software": 0.05482233651181361
+        },
+        "priority": {
+          "critical": 0.8416559854505373,
+          "high": 0.0950845380747873,
+          "low": 0.03194453271578519,
+          "medium": 0.031314943758890205
+        }
+      }
+    },
+    "latency_s": 0.0027256740004304447
+  },
+  {
+    "ticket_id": "ru-followup-098",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.3397968421226929,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.07173972779042458,
+          "email": 0.09957470768756795,
+          "hardware": 0.19875026087026548,
+          "network": 0.16792548274952027,
+          "security": 0.0845017002740678,
+          "software": 0.37750812062815403
+        },
+        "priority": {
+          "critical": 0.081694435053562,
+          "high": 0.2912982556116917,
+          "low": 0.28721046721205346,
+          "medium": 0.3397968421226929
+        }
+      }
+    },
+    "latency_s": 0.003906739000740345
+  },
+  {
+    "ticket_id": "ru-followup-099",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.28211150552206543,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.1313847740457834,
+          "email": 0.13370818115230795,
+          "hardware": 0.09181647126816102,
+          "network": 0.24322708410338403,
+          "security": 0.11775198390829816,
+          "software": 0.28211150552206543
+        },
+        "priority": {
+          "critical": 0.15968841077035253,
+          "high": 0.48950227885961917,
+          "low": 0.18064882643337496,
+          "medium": 0.17016048393665334
+        }
+      }
+    },
+    "latency_s": 0.003404551999665273
+  },
+  {
+    "ticket_id": "ru-followup-100",
+    "category": "security",
+    "priority": "medium",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.32575503646539133,
+    "explanation": "Метки с наибольшими вероятностями по TF-IDF и логистической регрессии.",
+    "status": "classified",
+    "branch": "tfidf_logreg",
+    "reason": null,
+    "rule_covered": null,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "probabilities": {
+        "category": {
+          "access": 0.14733308274378412,
+          "email": 0.09905420242297715,
+          "hardware": 0.10326350324998732,
+          "network": 0.265402833108456,
+          "security": 0.32575503646539133,
+          "software": 0.0591913420094042
+        },
+        "priority": {
+          "critical": 0.04142664479451506,
+          "high": 0.34364448956812205,
+          "low": 0.2029644544982374,
+          "medium": 0.41196441113912546
+        }
+      }
+    },
+    "latency_s": 0.002679080000234535
+  }
+]

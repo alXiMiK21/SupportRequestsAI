@@ -100,6 +100,19 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual(critical["valid_iterations"], 0)
         self.assertTrue(math.isnan(critical["estimate"]))
 
+    def test_followup_bootstrap_distinguishes_human_escalation_from_critical_label(self):
+        gold, followup = make_fixture()
+        followup[1].update(priority="unknown", is_critical=False)
+        legacy = [dict(row) for row in followup]
+        legacy[1]["escalation_required"] = False
+        bootstrap = {**BOOTSTRAP, "critical_escalation_comparators": ["hybrid_legacy"]}
+        report = paired_bootstrap(gold, {"hybrid": followup, "hybrid_legacy": legacy}, TAXONOMY, EVALUATION, bootstrap)
+        comparison = next(row for row in report["comparisons"] if row["metric"] == "critical_escalation_recall")
+        self.assertEqual((comparison["estimate"], comparison["lower"], comparison["upper"]), (1, 1, 1))
+        critical = next(row for row in report["intervals"] if row["system"] == "hybrid" and row["slice"] == "pooled"
+                        and row["metric"] == "critical_recall")
+        self.assertEqual(critical["estimate"], 0)
+
     def test_mixed_families_remain_together(self):
         gold, _ = make_fixture()
         gold[1]["scenario_family_id"] = "a"

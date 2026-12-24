@@ -45,7 +45,7 @@ def _family_draws(gold_rows: Rows, family_field: str, strata_fields: list[str],
 
 
 def _stratum_tasks(gold: Rows, predictions: Rows, membership: np.ndarray, draws: np.ndarray,
-                   spaces: Mapping, critical_field: str, zero_division: int):
+                   spaces: Mapping, critical_field: str, zero_division: int, include_escalation: bool):
     for target, (labels, abstention) in spaces.items():
         height = len(labels)
         width = height + 1
@@ -67,6 +67,13 @@ def _stratum_tasks(gold: Rows, predictions: Rows, membership: np.ndarray, draws:
     critical_counts = draws @ per_family_critical
     detected, gold_count = per_family_critical.sum(axis=0)
     yield critical_field, "critical_recall", float(divide(detected, gold_count)), divide(critical_counts[:, 0], critical_counts[:, 1])
+    if include_escalation:
+        escalated = np.array([flag(row["escalation_required"]) for row in predictions], dtype=np.int64)
+        per_family_escalated = np.zeros(draws.shape[1], dtype=np.int64)
+        np.add.at(per_family_escalated, membership, true_critical * escalated)
+        yield "escalation", "critical_escalation_recall", float(divide(per_family_escalated.sum(), gold_count)), divide(
+            draws @ per_family_escalated, critical_counts[:, 1],
+        )
 
 
 def _interval(samples: np.ndarray, confidence: float) -> dict:
@@ -95,7 +102,11 @@ def paired_bootstrap(gold_rows: Rows, predictions_by_system: Mapping[str, Rows],
     membership, draws = _family_draws(gold_rows, bootstrap["unit"], bootstrap["strata"], iterations, seed)
 
     intervals = []
-    primary = {}
+    escalation_comparators = bootstrap.get("critical_escalation_comparators", [])
+    paired_metrics = {bootstrap["primary_metric"]: bootstrap["primary_hybrid_comparators"]}
+    if escalation_comparators:
+        paired_metrics["critical_escalation_recall"] = escalation_comparators
+    primary = {metric: {} for metric in paired_metrics}
     for slice_name, indices in slice_indices(gold_rows, evaluation).items():
         gold = [gold_rows[i] for i in indices]
         members = membership[np.asarray(indices, dtype=np.intp)]
@@ -104,25 +115,29 @@ def paired_bootstrap(gold_rows: Rows, predictions_by_system: Mapping[str, Rows],
         for name, rows in aligned.items():
             predictions = [rows[i] for i in indices]
             for target, metric, estimate, values in _stratum_tasks(
-                gold, predictions, members, draws, spaces, critical_field, evaluation.get("zero_division", 0)
+                gold, predictions, members, draws, spaces, critical_field,
+                evaluation.get("zero_division", 0), bool(escalation_comparators),
             ):
                 intervals.append({"system": name, "target": target, "metric": metric, "estimate": estimate,
                                   **metadata, **_interval(values, confidence)})
-                if slice_name == "pooled" and f"{target}_{metric}" == bootstrap["primary_metric"]:
-                    primary[name] = (estimate, values, metadata)
+                paired_key = metric if target == "escalation" else f"{target}_{metric}"
+                if slice_name == "pooled" and paired_key in primary:
+                    primary[paired_key][name] = (estimate, values, metadata)
 
     comparisons = []
-    comparators = bootstrap["primary_hybrid_comparators"]
-    if "hybrid" in primary and comparators:
-        hybrid_estimate, hybrid_samples, metadata = primary["hybrid"]
+    for metric, comparators in paired_metrics.items():
+        estimates = primary[metric]
+        if "hybrid" not in estimates or not comparators:
+            continue
+        hybrid_estimate, hybrid_samples, metadata = estimates["hybrid"]
         adjusted_confidence = 1 - (1 - family_confidence) / len(comparators)
         for comparator in comparators:
-            if comparator not in primary:
+            if comparator not in estimates:
                 continue
-            baseline_estimate, baseline_samples, _ = primary[comparator]
+            baseline_estimate, baseline_samples, _ = estimates[comparator]
             differences = hybrid_samples - baseline_samples
             for adjustment, level in (("none", confidence), ("bonferroni", adjusted_confidence)):
-                comparisons.append({"system": "hybrid", "comparator": comparator, "metric": bootstrap["primary_metric"],
+                comparisons.append({"system": "hybrid", "comparator": comparator, "metric": metric,
                                     "estimate": hybrid_estimate - baseline_estimate, "adjustment": adjustment,
                                     **metadata, **_interval(differences, level)})
     return {"intervals": intervals, "comparisons": comparisons}

@@ -94,6 +94,21 @@ class RuleAndHybridTest(unittest.TestCase):
         self.assertFalse(decision.llm_valid)
         self.assertEqual(decision.branch, "hybrid_fallback")
 
+    def test_followup_preserves_rule_escalation_after_complete_llm_answer(self):
+        text = "I have a printer and a browser."
+        original_rule = self.rules(text)
+        llm = self.llm_decision("software", "medium")
+        legacy = HybridTriage(self.taxonomy, self.rules, lambda _: llm, 0.55)
+        followup = HybridTriage(self.taxonomy, self.rules, lambda _: llm, 0.55, preserve_rule_escalation=True)
+        legacy_result, fixed = legacy(text), followup(text)
+        self.assertTrue(original_rule.result.escalation_required)
+        self.assertFalse(legacy_result.result.escalation_required)
+        self.assertEqual((fixed.result.category, fixed.result.priority), ("software", "medium"))
+        self.assertTrue(fixed.result.escalation_required)
+        self.assertFalse(fixed.result.is_critical)
+        self.assertEqual(fixed.reason, "rule_escalation_preserved")
+        self.assertTrue(fixed.trace["rule_escalation_preserved"])
+
 
 if __name__ == "__main__":
     unittest.main()

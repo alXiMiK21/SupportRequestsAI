@@ -1,0 +1,101 @@
+schema_version: 1
+seed: 42
+
+systems:
+  comparison:
+    - majority
+    - tfidf_logreg
+    - rules
+    - small_llm
+    - hybrid
+  english_transfer_diagnostic: tfidf_logreg_en_train
+
+evaluation:
+  id_column: ticket_id
+  family_column: scenario_family_id
+  source_column: source
+  language_column: language
+  classification_targets: [category, priority, responsible_team]
+  critical_target: is_critical
+  abstention_values:
+    category: unknown
+    priority: unknown
+    responsible_team: service_desk
+  metrics: [macro_f1, accuracy, macro_precision, macro_recall, weighted_f1]
+  zero_division: 0
+  test_manifest: data/eval/manifest.json
+  reviewed_russian_test_size: 100
+  english_validation_cap: 100
+  english_test_cap: 100
+  slices:
+    - name: pooled
+    - name: ru_course_synthetic
+      language: ru
+      source: course_ru_synthetic
+    - name: en_open_synthetic
+      language: en
+      source: open_hf_synthetic
+
+hybrid:
+  tune_on: validation
+  rule_acceptance_operator: greater_equal
+  threshold_grid: [0.00, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00]
+  include_no_rule_bypass_diagnostic: true
+  tolerance: 1.0e-12
+  ranking:
+    - {metric: category_macro_f1, order: max}
+    - {metric: critical_recall, order: max}
+    - {metric: critical_without_escalation_count, order: min}
+    - {metric: llm_call_rate, order: min}
+    - {metric: threshold, order: max}
+
+bootstrap:
+  unit: scenario_family_id
+  strata: [source, language]
+  mixed_stratum_policy: keep_together
+  iterations: 2000
+  confidence: 0.95
+  primary_metric: category_macro_f1
+  primary_hybrid_comparators: [rules, small_llm]
+  primary_familywise_confidence: 0.95
+
+latency:
+  batch_size: 1
+  warmup_requests: 5
+  primary_passes: 1
+  statistics: [mean, median, p95]
+  synchronize_gpu: true
+
+error_analysis:
+  target_unique_tickets: 40
+  systems: [tfidf_logreg, rules, small_llm, hybrid]
+
+cost_extension:
+  enabled: false
+  tune_on: validation
+  category_error_weight:
+    hardware: 2
+    software: 1
+    network: 3
+    access: 3
+    email: 2
+    security: 5
+  priority_order: [low, medium, high, critical]
+  priority_underestimate_per_step: 2
+  priority_overestimate_per_step: 1
+  priority_abstention: 2
+  critical_without_escalation: 12
+  human_escalation: 1
+  llm_call: 0.1
+
+tracking:
+  experiment_name: iis_variant5_ticket_triage
+  backend: file
+  directory_relative_to_drive_root: mlruns
+  allow_file_store_environment_variable: MLFLOW_ALLOW_FILE_STORE
+  artifacts:
+    comparison: results/comparison.csv
+    threshold_validation: results/threshold_validation.csv
+    error_cases: results/error_cases.csv
+    disagreements: results/disagreements.csv
+    figures: results/figures

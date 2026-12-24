@@ -1,0 +1,7262 @@
+[
+  {
+    "ticket_id": "ru-followup-001",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {},
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.602405579000333
+  },
+  {
+    "ticket_id": "ru-followup-002",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_object": [
+            1
+          ],
+          "access_object": [
+            2
+          ],
+          "email_symptom": [
+            1
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "network"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.719491520999327
+  },
+  {
+    "ticket_id": "ru-followup-003",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_symptom": [
+            2
+          ],
+          "active_time": [
+            1
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.8740277000006245
+  },
+  {
+    "ticket_id": "ru-followup-004",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: equipment_mention. Правила приоритета: advice_or_planned.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "active_time": [
+            2
+          ],
+          "routine_request": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "hardware",
+          "rule_id": "equipment_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0005712009997296263
+  },
+  {
+    "ticket_id": "ru-followup-005",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            2
+          ],
+          "email_object": [
+            1,
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "email"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.597497013000066
+  },
+  {
+    "ticket_id": "ru-followup-006",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "access_object": [
+            1
+          ],
+          "email_symptom": [
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.3448214159998315
+  },
+  {
+    "ticket_id": "ru-followup-007",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: application_symptom. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "software_symptom": [
+            3
+          ],
+          "functional_fault": [
+            3
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "application_symptom",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0010736630001701997
+  },
+  {
+    "ticket_id": "ru-followup-008",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: mail_mention. Правила приоритета: degraded_service.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_symptom": [
+            1
+          ],
+          "email_object": [
+            1
+          ],
+          "service_outage": [
+            1
+          ],
+          "degraded_work": [
+            3
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "service_outage"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "degraded_service",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "degraded_service",
+              "label": "medium",
+              "premises": [
+                "degraded_work"
+              ],
+              "rule_priority": 65,
+              "specificity": 1
+            },
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0008627130000604666
+  },
+  {
+    "ticket_id": "ru-followup-009",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "degraded_work": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "degraded_service",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "degraded_service",
+              "label": "medium",
+              "premises": [
+                "degraded_work"
+              ],
+              "rule_priority": 65,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.347489353000128
+  },
+  {
+    "ticket_id": "ru-followup-010",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: mail_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            1,
+            2,
+            3
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0011090099997090874
+  },
+  {
+    "ticket_id": "ru-followup-011",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.75,
+    "explanation": "Правила категории: mail_delivery. Правила приоритета: deadline_with_fault.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "software_symptom": [
+            2
+          ],
+          "email_object": [
+            1
+          ],
+          "email_signature": [
+            1
+          ],
+          "active_time": [
+            1
+          ],
+          "exact_deadline": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_delivery",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_delivery",
+              "label": "email",
+              "premises": [
+                "email_signature"
+              ],
+              "rule_priority": 98,
+              "specificity": 1
+            },
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "high",
+          "rule_id": "deadline_with_fault",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "deadline_with_fault",
+              "label": "high",
+              "premises": [
+                "exact_deadline",
+                "reported_fault"
+              ],
+              "rule_priority": 87,
+              "specificity": 4
+            },
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0010671710006135982
+  },
+  {
+    "ticket_id": "ru-followup-012",
+    "category": "unknown",
+    "priority": "low",
+    "responsible_team": "service_desk",
+    "is_critical": false,
+    "escalation_required": true,
+    "confidence": null,
+    "explanation": "Вывод LLM проверен. Для неопределённых полей сохранены доступные оценки правил.",
+    "status": "partial_abstention",
+    "branch": "hybrid_llm",
+    "reason": "partial_llm_response",
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_symptom": [
+            1
+          ],
+          "network_symptom": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.344225674999507
+  },
+  {
+    "ticket_id": "ru-followup-013",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            1
+          ],
+          "email_symptom": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.315892745999918
+  },
+  {
+    "ticket_id": "ru-followup-014",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            2
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.131481786999757
+  },
+  {
+    "ticket_id": "ru-followup-015",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "email_object": [
+            1
+          ],
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "email",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.545914579000055
+  },
+  {
+    "ticket_id": "ru-followup-016",
+    "category": "security",
+    "priority": "low",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "network_object": [
+            1
+          ],
+          "service_outage": [
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "service_outage",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "hardware",
+            "network"
+          ],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.580347860999609
+  },
+  {
+    "ticket_id": "ru-followup-017",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: network_service. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            3
+          ],
+          "network_object": [
+            1
+          ],
+          "network_symptom": [
+            2
+          ],
+          "access_object": [
+            3
+          ],
+          "active_time": [
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "network_context",
+            "premises": [
+              "network_object",
+              "network_symptom"
+            ],
+            "conclusions": [
+              "connection_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "connection_fault",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "network",
+          "rule_id": "network_service",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "network_service",
+              "label": "network",
+              "premises": [
+                "connection_fault"
+              ],
+              "rule_priority": 82,
+              "specificity": 1
+            },
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.000741081000342092
+  },
+  {
+    "ticket_id": "ru-followup-018",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.8009676960000434
+  },
+  {
+    "ticket_id": "ru-followup-019",
+    "category": "access",
+    "priority": "medium",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: access_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_symptom": [
+            1
+          ],
+          "access_object": [
+            1
+          ],
+          "active_time": [
+            2
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0008041060000323341
+  },
+  {
+    "ticket_id": "ru-followup-020",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "active_time": [
+            2
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.544264996000493
+  },
+  {
+    "ticket_id": "ru-followup-021",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "active_time": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.5488231919998725
+  },
+  {
+    "ticket_id": "ru-followup-022",
+    "category": "email",
+    "priority": "medium",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: mail_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            3
+          ],
+          "service_outage": [
+            3
+          ],
+          "active_time": [
+            3
+          ],
+          "functional_fault": [
+            3
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "current_service_disruption",
+            "premises": [
+              "service_outage",
+              "active_time"
+            ],
+            "conclusions": [
+              "ongoing_disruption"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "service_outage",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.001105127000300854
+  },
+  {
+    "ticket_id": "ru-followup-023",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {},
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.459154075000697
+  },
+  {
+    "ticket_id": "ru-followup-024",
+    "category": "security",
+    "priority": "medium",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: security_specific. Правила приоритета: unverified_security_report.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "security_signal": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "security",
+          "rule_id": "security_specific",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "security_specific",
+              "label": "security",
+              "premises": [
+                "security_signal"
+              ],
+              "rule_priority": 110,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unverified_security_report",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unverified_security_report",
+              "label": "medium",
+              "premises": [
+                "security_signal"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0008854190000420203
+  },
+  {
+    "ticket_id": "ru-followup-025",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "broad_scope": [
+            3
+          ],
+          "active_time": [
+            3
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.708228804999635
+  },
+  {
+    "ticket_id": "ru-followup-026",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "access_object": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "hardware"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.7089408409992757
+  },
+  {
+    "ticket_id": "ru-followup-027",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_object": [
+            1
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "network",
+          "rule_id": "network_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.737824613000157
+  },
+  {
+    "ticket_id": "ru-followup-028",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: application_symptom. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_symptom": [
+            1
+          ],
+          "software_object": [
+            1,
+            2
+          ],
+          "software_symptom": [
+            1
+          ],
+          "active_time": [
+            2
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "application_symptom",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0009016430003612186
+  },
+  {
+    "ticket_id": "ru-followup-029",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: software_mention. Правила приоритета: advice_or_planned.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0005497180000020307
+  },
+  {
+    "ticket_id": "ru-followup-030",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_symptom": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.1609038130000044
+  },
+  {
+    "ticket_id": "ru-followup-031",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "hardware",
+          "rule_id": "equipment_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.398679584999627
+  },
+  {
+    "ticket_id": "ru-followup-032",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {},
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.1433512160001555
+  },
+  {
+    "ticket_id": "ru-followup-033",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: application_symptom. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "software_symptom": [
+            1
+          ],
+          "access_object": [
+            1
+          ],
+          "service_outage": [
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault",
+              "service_outage",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "application_symptom",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0009163599997918936
+  },
+  {
+    "ticket_id": "ru-followup-034",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: application_symptom. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "software_symptom": [
+            1
+          ],
+          "network_object": [
+            1
+          ],
+          "access_object": [
+            1
+          ],
+          "service_outage": [
+            1
+          ],
+          "active_time": [
+            1,
+            2
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "current_service_disruption",
+            "premises": [
+              "service_outage",
+              "active_time"
+            ],
+            "conclusions": [
+              "ongoing_disruption"
+            ]
+          },
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault",
+              "service_outage",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "application_symptom",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.001184864000606467
+  },
+  {
+    "ticket_id": "ru-followup-035",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.615857728999799
+  },
+  {
+    "ticket_id": "ru-followup-036",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "network",
+          "rule_id": "network_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.006921457000317
+  },
+  {
+    "ticket_id": "ru-followup-037",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            1
+          ],
+          "broad_scope": [
+            1
+          ],
+          "active_time": [
+            3
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.5106925969994336
+  },
+  {
+    "ticket_id": "ru-followup-038",
+    "category": "access",
+    "priority": "low",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: access_mention. Правила приоритета: advice_or_planned.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            1,
+            2
+          ],
+          "active_time": [
+            2
+          ],
+          "routine_request": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0005290480003168341
+  },
+  {
+    "ticket_id": "ru-followup-039",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.75,
+    "explanation": "Правила категории: application_symptom. Правила приоритета: functioning_workaround.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "software_object": [
+            1
+          ],
+          "software_symptom": [
+            1
+          ],
+          "network_object": [
+            2
+          ],
+          "active_time": [
+            2
+          ],
+          "exact_deadline": [
+            2
+          ],
+          "workaround": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "application_symptom",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "functioning_workaround",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "functioning_workaround",
+              "label": "low",
+              "premises": [
+                "workaround"
+              ],
+              "rule_priority": 57,
+              "specificity": 1
+            },
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0006031960001564585
+  },
+  {
+    "ticket_id": "ru-followup-040",
+    "category": "hardware",
+    "priority": "low",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: equipment_mention. Правила приоритета: advice_or_planned.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            2
+          ],
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "hardware",
+          "rule_id": "equipment_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.00037133800014998997
+  },
+  {
+    "ticket_id": "ru-followup-041",
+    "category": "network",
+    "priority": "medium",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: network_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_symptom": [
+            3
+          ],
+          "network_object": [
+            1
+          ],
+          "service_outage": [
+            3
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "service_outage"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "network",
+          "rule_id": "network_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0005871950006621773
+  },
+  {
+    "ticket_id": "ru-followup-042",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.542050021999785
+  },
+  {
+    "ticket_id": "ru-followup-043",
+    "category": "access",
+    "priority": "medium",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: access_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_symptom": [
+            2
+          ],
+          "network_symptom": [
+            2
+          ],
+          "access_object": [
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0007243199997901684
+  },
+  {
+    "ticket_id": "ru-followup-044",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "service_outage": [
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "service_outage",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.0108712569999625
+  },
+  {
+    "ticket_id": "ru-followup-045",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.339912837999691
+  },
+  {
+    "ticket_id": "ru-followup-046",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_object": [
+            1
+          ],
+          "email_object": [
+            1
+          ],
+          "broad_scope": [
+            1
+          ],
+          "active_time": [
+            2
+          ],
+          "major_impact": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "email",
+            "network"
+          ],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "high",
+          "rule_id": "blocked_work",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "blocked_work",
+              "label": "high",
+              "premises": [
+                "major_impact"
+              ],
+              "rule_priority": 90,
+              "specificity": 3
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.342099477999909
+  },
+  {
+    "ticket_id": "ru-followup-047",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "access_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.299076911999691
+  },
+  {
+    "ticket_id": "ru-followup-048",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "routine_request": [
+            3
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.128583085000173
+  },
+  {
+    "ticket_id": "ru-followup-049",
+    "category": "software",
+    "priority": "critical",
+    "responsible_team": "application_support",
+    "is_critical": true,
+    "escalation_required": true,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": "critical_review",
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "hardware",
+          "rule_id": "equipment_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.163522849999936
+  },
+  {
+    "ticket_id": "ru-followup-050",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: software_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "broad_scope": [
+            1
+          ],
+          "active_time": [
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.000906165000742476
+  },
+  {
+    "ticket_id": "ru-followup-051",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: application_symptom. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            2
+          ],
+          "software_symptom": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "application_symptom",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0011496850002004066
+  },
+  {
+    "ticket_id": "ru-followup-052",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: equipment_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "network_symptom": [
+            2
+          ],
+          "email_symptom": [
+            1
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "hardware",
+          "rule_id": "equipment_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.001127427000028547
+  },
+  {
+    "ticket_id": "ru-followup-053",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_symptom": [
+            1
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.617295373000161
+  },
+  {
+    "ticket_id": "ru-followup-054",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: application_symptom. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "software_symptom": [
+            1
+          ],
+          "service_outage": [
+            1
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault",
+              "service_outage",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "application_symptom",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0007309830007216078
+  },
+  {
+    "ticket_id": "ru-followup-055",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1,
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.6580066300002727
+  },
+  {
+    "ticket_id": "ru-followup-056",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            2
+          ],
+          "network_object": [
+            1
+          ],
+          "access_object": [
+            2
+          ],
+          "broad_scope": [
+            1
+          ],
+          "active_time": [
+            1
+          ],
+          "major_impact": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "network",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "high",
+          "rule_id": "blocked_work",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "blocked_work",
+              "label": "high",
+              "premises": [
+                "major_impact"
+              ],
+              "rule_priority": 90,
+              "specificity": 3
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.5013408089998848
+  },
+  {
+    "ticket_id": "ru-followup-057",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "broad_scope": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.7211069709992444
+  },
+  {
+    "ticket_id": "ru-followup-058",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: mail_mention. Правила приоритета: deadline_with_fault.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            1
+          ],
+          "service_outage": [
+            2
+          ],
+          "active_time": [
+            3
+          ],
+          "exact_deadline": [
+            3
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "current_service_disruption",
+            "premises": [
+              "service_outage",
+              "active_time",
+              "exact_deadline"
+            ],
+            "conclusions": [
+              "ongoing_disruption"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "service_outage",
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "high",
+          "rule_id": "deadline_with_fault",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "deadline_with_fault",
+              "label": "high",
+              "premises": [
+                "exact_deadline",
+                "reported_fault"
+              ],
+              "rule_priority": 87,
+              "specificity": 4
+            },
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0011043459999200422
+  },
+  {
+    "ticket_id": "ru-followup-059",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: software_mention. Правила приоритета: advice_or_planned.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0007634889998371364
+  },
+  {
+    "ticket_id": "ru-followup-060",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "access_object": [
+            1
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "hardware"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.12009174800005
+  },
+  {
+    "ticket_id": "ru-followup-061",
+    "category": "access",
+    "priority": "medium",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: authorization_failure. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            2
+          ],
+          "access_object": [
+            1
+          ],
+          "access_symptom": [
+            2
+          ],
+          "active_time": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "access_context",
+            "premises": [
+              "access_object",
+              "access_symptom"
+            ],
+            "conclusions": [
+              "identity_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "identity_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "authorization_failure",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "authorization_failure",
+              "label": "access",
+              "premises": [
+                "identity_fault"
+              ],
+              "rule_priority": 85,
+              "specificity": 1
+            },
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0008116760000120848
+  },
+  {
+    "ticket_id": "ru-followup-062",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            1
+          ],
+          "active_time": [
+            3
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.5614521560000867
+  },
+  {
+    "ticket_id": "ru-followup-063",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "hardware",
+          "rule_id": "equipment_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.6410822210000333
+  },
+  {
+    "ticket_id": "ru-followup-064",
+    "category": "access",
+    "priority": "high",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "active_time": [
+            3
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.5292645899999115
+  },
+  {
+    "ticket_id": "ru-followup-065",
+    "category": "network",
+    "priority": "low",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: network_mention. Правила приоритета: advice_or_planned.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_object": [
+            1
+          ],
+          "essential_service": [
+            1
+          ],
+          "active_time": [
+            2
+          ],
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "network",
+          "rule_id": "network_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.000623281000116549
+  },
+  {
+    "ticket_id": "ru-followup-066",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "service_outage": [
+            2
+          ],
+          "active_time": [
+            1
+          ],
+          "exact_deadline": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "current_service_disruption",
+            "premises": [
+              "service_outage",
+              "active_time",
+              "exact_deadline"
+            ],
+            "conclusions": [
+              "ongoing_disruption"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "service_outage"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "high",
+          "rule_id": "deadline_with_fault",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "deadline_with_fault",
+              "label": "high",
+              "premises": [
+                "exact_deadline",
+                "reported_fault"
+              ],
+              "rule_priority": 87,
+              "specificity": 4
+            },
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.352621778999492
+  },
+  {
+    "ticket_id": "ru-followup-067",
+    "category": "email",
+    "priority": "low",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: mail_mention. Правила приоритета: advice_or_planned.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            1,
+            2
+          ],
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0006744959991920041
+  },
+  {
+    "ticket_id": "ru-followup-068",
+    "category": "access",
+    "priority": "medium",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: access_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            1
+          ],
+          "email_symptom": [
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0010674750001271605
+  },
+  {
+    "ticket_id": "ru-followup-069",
+    "category": "hardware",
+    "priority": "medium",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: equipment_mention. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "hardware",
+          "rule_id": "equipment_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0007710340005360194
+  },
+  {
+    "ticket_id": "ru-followup-070",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "active_time": [
+            3
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.290868127000067
+  },
+  {
+    "ticket_id": "ru-followup-071",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.140129743000216
+  },
+  {
+    "ticket_id": "ru-followup-072",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {},
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.329509630000757
+  },
+  {
+    "ticket_id": "ru-followup-073",
+    "category": "security",
+    "priority": "low",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            2
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.032219166999312
+  },
+  {
+    "ticket_id": "ru-followup-074",
+    "category": "access",
+    "priority": "low",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: access_mention. Правила приоритета: advice_or_planned.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            2
+          ],
+          "active_time": [
+            2
+          ],
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0008605279999756021
+  },
+  {
+    "ticket_id": "ru-followup-075",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_symptom": [
+            1
+          ],
+          "access_object": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.105534780999733
+  },
+  {
+    "ticket_id": "ru-followup-076",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "active_time": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "hardware",
+          "rule_id": "equipment_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.2248370420002175
+  },
+  {
+    "ticket_id": "ru-followup-077",
+    "category": "software",
+    "priority": "medium",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: application_symptom. Правила приоритета: unspecified_fault_extent.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "software_symptom": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "software_context",
+            "premises": [
+              "software_object",
+              "software_symptom"
+            ],
+            "conclusions": [
+              "application_fault"
+            ]
+          },
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "application_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "application_symptom",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "application_symptom",
+              "label": "software",
+              "premises": [
+                "application_fault"
+              ],
+              "rule_priority": 80,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0009169129998554126
+  },
+  {
+    "ticket_id": "ru-followup-078",
+    "category": "access",
+    "priority": "high",
+    "responsible_team": "identity_access",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_object": [
+            2
+          ],
+          "email_object": [
+            1
+          ],
+          "broad_scope": [
+            2
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "email",
+            "network"
+          ],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.308813980000195
+  },
+  {
+    "ticket_id": "ru-followup-079",
+    "category": "security",
+    "priority": "medium",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": 0.55,
+    "explanation": "Правила категории: security_specific. Правила приоритета: unverified_security_report.",
+    "status": "classified",
+    "branch": "hybrid_rules",
+    "reason": null,
+    "rule_covered": true,
+    "llm_called": false,
+    "llm_valid": null,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "security_signal": [
+            3
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "security",
+          "rule_id": "security_specific",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "security_specific",
+              "label": "security",
+              "premises": [
+                "security_signal"
+              ],
+              "rule_priority": 110,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unverified_security_report",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unverified_security_report",
+              "label": "medium",
+              "premises": [
+                "security_signal"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": null
+    },
+    "latency_s": 0.0009938919993146555
+  },
+  {
+    "ticket_id": "ru-followup-080",
+    "category": "security",
+    "priority": "low",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.160208745000091
+  },
+  {
+    "ticket_id": "ru-followup-081",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            1
+          ],
+          "active_time": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.269747733999793
+  },
+  {
+    "ticket_id": "ru-followup-082",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "access_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.407275595999636
+  },
+  {
+    "ticket_id": "ru-followup-083",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.322915834000014
+  },
+  {
+    "ticket_id": "ru-followup-084",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {},
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.354007255999932
+  },
+  {
+    "ticket_id": "ru-followup-085",
+    "category": "network",
+    "priority": "high",
+    "responsible_team": "network_operations",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.448274997000226
+  },
+  {
+    "ticket_id": "ru-followup-086",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.147324122999635
+  },
+  {
+    "ticket_id": "ru-followup-087",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "access_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "access",
+          "rule_id": "access_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.285334840999894
+  },
+  {
+    "ticket_id": "ru-followup-088",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.22718586999963
+  },
+  {
+    "ticket_id": "ru-followup-089",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "software_object": [
+            1
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "hardware",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 4.086328181999306
+  },
+  {
+    "ticket_id": "ru-followup-090",
+    "category": "email",
+    "priority": "high",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "email_object": [
+            1,
+            2
+          ],
+          "email_signature": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "email",
+          "rule_id": "mail_delivery",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "mail_delivery",
+              "label": "email",
+              "premises": [
+                "email_signature"
+              ],
+              "rule_priority": 98,
+              "specificity": 1
+            },
+            {
+              "rule_id": "mail_mention",
+              "label": "email",
+              "premises": [
+                "email_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.7993838069996855
+  },
+  {
+    "ticket_id": "ru-followup-091",
+    "category": "unknown",
+    "priority": "high",
+    "responsible_team": "service_desk",
+    "is_critical": false,
+    "escalation_required": true,
+    "confidence": null,
+    "explanation": "Вывод LLM проверен. Для неопределённых полей сохранены доступные оценки правил.",
+    "status": "partial_abstention",
+    "branch": "hybrid_llm",
+    "reason": "partial_llm_response",
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.605467714000042
+  },
+  {
+    "ticket_id": "ru-followup-092",
+    "category": "software",
+    "priority": "low",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "access_object": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "hardware"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.545175145999565
+  },
+  {
+    "ticket_id": "ru-followup-093",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "routine_request": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "low",
+          "rule_id": "advice_or_planned",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "advice_or_planned",
+              "label": "low",
+              "premises": [
+                "routine_request"
+              ],
+              "rule_priority": 62,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.4940468129998408
+  },
+  {
+    "ticket_id": "ru-followup-094",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "access_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.579694758000187
+  },
+  {
+    "ticket_id": "ru-followup-095",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1
+          ],
+          "active_time": [
+            2
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "software",
+          "rule_id": "software_mention",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.699262914999963
+  },
+  {
+    "ticket_id": "ru-followup-096",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_symptom": [
+            1
+          ],
+          "functional_fault": [
+            1
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.589688409999326
+  },
+  {
+    "ticket_id": "ru-followup-097",
+    "category": "software",
+    "priority": "high",
+    "responsible_team": "application_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "software_object": [
+            1,
+            2
+          ],
+          "access_object": [
+            2
+          ],
+          "essential_service": [
+            1
+          ],
+          "active_time": [
+            1,
+            2
+          ],
+          "functional_fault": [
+            2
+          ]
+        },
+        "firings": [
+          {
+            "rule_id": "disruptions_are_faults",
+            "premises": [
+              "functional_fault"
+            ],
+            "conclusions": [
+              "reported_fault"
+            ]
+          }
+        ],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "medium",
+          "rule_id": "unspecified_fault_extent",
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": [
+            {
+              "rule_id": "unspecified_fault_extent",
+              "label": "medium",
+              "premises": [
+                "reported_fault"
+              ],
+              "rule_priority": 35,
+              "specificity": 1
+            }
+          ]
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.593021898999723
+  },
+  {
+    "ticket_id": "ru-followup-098",
+    "category": "hardware",
+    "priority": "high",
+    "responsible_team": "workplace_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "hardware_object": [
+            1
+          ],
+          "software_object": [
+            2
+          ],
+          "active_time": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "hardware",
+            "software"
+          ],
+          "candidates": [
+            {
+              "rule_id": "equipment_mention",
+              "label": "hardware",
+              "premises": [
+                "hardware_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "software_mention",
+              "label": "software",
+              "premises": [
+                "software_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.7050157800003944
+  },
+  {
+    "ticket_id": "ru-followup-099",
+    "category": "security",
+    "priority": "high",
+    "responsible_team": "information_security",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {},
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.767658843999925
+  },
+  {
+    "ticket_id": "ru-followup-100",
+    "category": "email",
+    "priority": "low",
+    "responsible_team": "messaging_support",
+    "is_critical": false,
+    "escalation_required": false,
+    "confidence": null,
+    "explanation": "Метка выбрана по валидированному ответу малой LLM.",
+    "status": "classified",
+    "branch": "hybrid_llm",
+    "reason": null,
+    "rule_covered": false,
+    "llm_called": true,
+    "llm_valid": true,
+    "suspected_critical": false,
+    "trace": {
+      "threshold": 0.55,
+      "rules": {
+        "input_facts": {
+          "network_object": [
+            1
+          ],
+          "access_object": [
+            1
+          ]
+        },
+        "firings": [],
+        "category": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": true,
+          "conflicting_candidates": [
+            "access",
+            "network"
+          ],
+          "candidates": [
+            {
+              "rule_id": "access_mention",
+              "label": "access",
+              "premises": [
+                "access_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            },
+            {
+              "rule_id": "network_mention",
+              "label": "network",
+              "premises": [
+                "network_object"
+              ],
+              "rule_priority": 30,
+              "specificity": 1
+            }
+          ]
+        },
+        "priority": {
+          "selected_label": "unknown",
+          "rule_id": null,
+          "conflict": false,
+          "conflicting_candidates": [],
+          "candidates": []
+        },
+        "suspected_critical_signals": []
+      },
+      "llm": {
+        "prompt_version": "triage_v1"
+      }
+    },
+    "latency_s": 3.727017827999589
+  }
+]

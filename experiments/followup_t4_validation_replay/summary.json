@@ -1,0 +1,27 @@
+{
+  "study": "followup_validation_replay",
+  "source_validation_run_id": "0bbf1d4c23c0430397a0493ec5836d23",
+  "source_validation_cache_sha256": "0fa1e903065b26463e686bfb8c2ca2ea0910d123b50cd8d41fd1a9a4097f04bc",
+  "validation_sha256": "f178b29e54e3dc4f4dd961f352390167eb91ee6ca4424524f6886aed43dea1ee",
+  "execution_mode_of_cached_predictions": "cuda_nf4_fp16",
+  "validation_rows": 180,
+  "fresh_test_evaluated": false,
+  "selection": {
+    "policy": "preserve_rules",
+    "threshold": 0.55,
+    "category_macro_f1": 0.8159274587846017,
+    "critical_count": 17,
+    "critical_detected_count": 12,
+    "critical_recall": 0.7058823529411765,
+    "critical_without_escalation_count": 4,
+    "noncritical_escalation_count": 64,
+    "escalation_count": 77,
+    "llm_call_count": 77,
+    "rule_coverage_count": 117,
+    "rule_coverage": 0.65,
+    "rule_escalations_lost": 0,
+    "critical_rule_escalations_lost": 0,
+    "expected_cost": 1.9650000000000014,
+    "selected": true
+  }
+}

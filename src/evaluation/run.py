@@ -20,6 +20,7 @@ import yaml
 
 from src.baseline.classifiers import MajorityTriage, TfidfLogregTriage
 from src.data.prepare import ROOT, read_csv, sha256
+from src.evaluation.followup import assert_rule_escalations_preserved, validation_grid
 from src.evaluation.metrics import evaluate_slices, evaluate_system, expected_cost, error_analysis
 from src.evaluation.plots import save_evaluation_plots
 from src.evaluation.statistics import paired_bootstrap
@@ -89,7 +90,7 @@ def runtime_versions():
 
 
 class Experiment:
-    def __init__(self, root, output, device, cpu_threads):
+    def __init__(self, root, output, device, cpu_threads, protocol="original"):
         import torch
 
         self.root = root
@@ -99,6 +100,13 @@ class Experiment:
                        for name in ("data", "models", "rules", "experiment")}
         self.experiment = self.config["experiment"]
         self.evaluation = self.experiment["evaluation"]
+        self.followup = None
+        if protocol == "followup":
+            from src.evaluation.environment import verify_followup_runtime
+
+            self.followup = yaml.safe_load((root / "configs/followup.yaml").read_text(encoding="utf-8"))
+            self.evaluation = {**self.evaluation, "slices": [{"name": "pooled"}]}
+            runtime = verify_followup_runtime(torch, use_cuda=device == "cuda" or (device == "auto" and torch.cuda.is_available()))
         self.taxonomy = self.config["data"]["taxonomy"]
         self.seed = self.experiment["seed"]
         set_seed(self.seed)
@@ -129,6 +137,8 @@ class Experiment:
             "model_revision": self.model_config["revision"],
             "seed": self.seed,
         }
+        if self.followup is not None:
+            self.fingerprint.update({"protocol": "followup", "runtime_verification": runtime})
         os.environ[self.experiment["tracking"]["allow_file_store_environment_variable"]] = "true"
         import mlflow
 
@@ -137,8 +147,11 @@ class Experiment:
         mlflow.set_tracking_uri(log_dir.resolve().as_uri())
         mlflow.set_experiment(self.experiment["tracking"]["experiment_name"])
 
-    def hybrid(self, threshold):
-        return HybridTriage(self.taxonomy, self.systems["rules"], self.systems["small_llm"], threshold)
+    def hybrid(self, threshold, *, preserve_rule_escalation=False):
+        return HybridTriage(
+            self.taxonomy, self.systems["rules"], self.systems["small_llm"], threshold,
+            preserve_rule_escalation=preserve_rule_escalation,
+        )
 
     def warmup_rows(self):
         count = self.experiment["latency"]["warmup_requests"]
@@ -166,7 +179,8 @@ class Experiment:
 
     def log(self, phase, system, report, data_hash, *, threshold=None, artifacts=()):
         with self.mlflow.start_run(run_name=f"{phase}:{system}") as run:
-            self.mlflow.set_tags({"role": phase, "system": system, "mode": self.backend.mode})
+            self.mlflow.set_tags({"role": phase, "system": system, "mode": self.backend.mode,
+                                  "protocol": "followup" if self.followup is not None else "original"})
             params = {
                 "data_sha256": data_hash,
                 "seed": self.seed,
@@ -180,6 +194,8 @@ class Experiment:
                 **{f"version.{key}": value for key, value in self.versions.items()},
                 **{f"generation.{key}": value for key, value in self.model_config["generation"].items()},
             }
+            if self.followup is not None and threshold is not None:
+                params["escalation_policy"] = "preserve_rules" if system == "hybrid" else "legacy"
             self.mlflow.log_params({key: value for key, value in params.items() if value is not None})
             metrics = {"model_load_s": self.model_load_s}
             for scope, evaluation in report.items():
@@ -198,7 +214,7 @@ class Experiment:
     def smoke(self):
         rows = self.warmup_rows()
         output = self.results / "smoke"
-        self.systems["hybrid"] = self.hybrid(0.75)
+        self.systems["hybrid"] = self.hybrid(0.75, preserve_rule_escalation=self.followup is not None)
         runs = {}
         for name, system in self.systems.items():
             predictions = self.predict(system, rows)
@@ -210,7 +226,7 @@ class Experiment:
         write_json(output / "summary.json", {"mode": self.backend.mode, "load_s": self.model_load_s, "runs": runs})
         pprint({name: record["run_id"] for name, record in runs.items()})
 
-    def validate(self):
+    def validation_decisions(self):
         rows = self.validation
         rules = [self.systems["rules"](row["text"]) for row in rows]
         language_model = []
@@ -221,6 +237,49 @@ class Experiment:
                 print(f"Validation LLM: {index}/{len(rows)}", flush=True)
         if not any(item.llm_valid for item in language_model):
             raise RuntimeError("No LLM validation response passed the structured output schema")
+        return rules, language_model
+
+    def save_validation_predictions(self, rules, language_model):
+        destination = self.results / "validation_predictions.json"
+        write_json(destination, {
+            "rules": [self.decision_record(row, decision, None) for row, decision in zip(self.validation, rules, strict=True)],
+            "small_llm": [self.decision_record(row, decision, None) for row, decision in zip(self.validation, language_model, strict=True)],
+        })
+        return destination
+
+    def validate_followup(self, rules, language_model):
+        scores, reports, sensitivities, selected = validation_grid(
+            self.validation, rules, language_model, self.taxonomy, self.evaluation,
+            self.followup, self.experiment["cost_extension"],
+        )
+        path = self.results / "threshold_validation.csv"
+        sensitivity_path = self.results / "cost_sensitivity.csv"
+        write_table(path, scores)
+        write_table(sensitivity_path, sensitivities)
+        predictions = self.save_validation_predictions(rules, language_model)
+        figures = save_evaluation_plots(self.results / "figures", {}, [row for row in scores if row["policy"] == "preserve_rules"])
+        threshold = selected["threshold"]
+        val_hash = sha256(self.root / "data/processed/validation.csv")
+        run_id = self.log(
+            "validation", "hybrid", {"pooled": reports[(selected["policy"], threshold)]}, val_hash,
+            threshold=threshold, artifacts=[path, sensitivity_path, predictions, *figures],
+        )
+        selection = {
+            "source": "validation", "protocol": "followup", "run_id": run_id,
+            "threshold": threshold, "policy": selected["policy"],
+            "legacy_threshold": self.followup["legacy_threshold"], "expected_cost": selected["expected_cost"],
+            "validation_sha256": val_hash, "train_sha256": sha256(self.root / "data/processed/train.csv"),
+            "fingerprint": self.fingerprint,
+        }
+        write_json(self.results / "validation_selection.json", selection)
+        print(f"Validation threshold: {threshold:.2f} ({selection['policy']}); run_id={run_id}", flush=True)
+        return selection
+
+    def validate(self):
+        rows = self.validation
+        rules, language_model = self.validation_decisions()
+        if self.followup is not None:
+            return self.validate_followup(rules, language_model)
         ranking = self.experiment["hybrid"]["ranking"]
         tolerance = self.experiment["hybrid"]["tolerance"]
         scores = []
@@ -250,11 +309,7 @@ class Experiment:
 
         path = self.results / "threshold_validation.csv"
         write_table(path, scores)
-        validation_predictions = self.results / "validation_predictions.json"
-        write_json(validation_predictions, {
-            "rules": [self.decision_record(row, decision, None) for row, decision in zip(rows, rules, strict=True)],
-            "small_llm": [self.decision_record(row, decision, None) for row, decision in zip(rows, language_model, strict=True)],
-        })
+        validation_predictions = self.save_validation_predictions(rules, language_model)
         figures = save_evaluation_plots(self.results / "figures", {}, scores)
         val_hash = sha256(self.root / "data/processed/validation.csv")
         run_id = self.log(
@@ -284,10 +339,18 @@ class Experiment:
         selected = client.get_run(selection["run_id"])
         if selected.data.tags.get("role") != "validation" or float(selected.data.params["threshold"]) != selection["threshold"]:
             raise ValueError("The selected threshold is not documented by the validation run")
+        followup = self.followup is not None
+        if followup and (selection.get("protocol") != "followup" or selection.get("policy") != "preserve_rules"
+                         or selected.data.params.get("escalation_policy") != selection["policy"]
+                         or selection["legacy_threshold"] != self.followup["legacy_threshold"]):
+            raise ValueError("The rule escalation policy differs from the frozen validation selection")
 
-        manifest_path = self.root / self.evaluation["test_manifest"]
+        manifest_path = self.root / (self.followup["test_manifest"] if followup else self.evaluation["test_manifest"])
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        if manifest["state"] != "test_data_sealed" or manifest["manual_review"]["status"] != "confirmed":
+        test_path = self.root / (self.followup["test_csv"] if followup else self.config["data"]["paths"]["processed_test"])
+        expected_state = "followup_test_sealed" if followup else "test_data_sealed"
+        if (manifest["state"] != expected_state or manifest["manual_review"]["status"] != "confirmed"
+                or str(test_path.relative_to(self.root)) not in manifest["file_sha256"]):
             raise ValueError("The test set is not sealed and reviewed")
         for relative, expected in manifest["file_sha256"].items():
             if sha256(self.root / relative) != expected:
@@ -308,19 +371,33 @@ class Experiment:
             raise ValueError("Complete the original test run before reproducing it")
         write_json(freeze_path, frozen)
 
-        test_path = self.root / self.config["data"]["paths"]["processed_test"]
         test = read_csv(test_path)
         if [row["ticket_id"] for row in test] != manifest["test_ids"]:
             raise ValueError("The test IDs do not match the frozen data manifest")
         warmup = self.warmup_rows()
-        self.systems["hybrid"] = self.hybrid(selection["threshold"])
-        transfer = self.experiment["systems"]["english_transfer_diagnostic"]
-        english_train = [row for row in self.training if row["language"] == "en"]
-        self.systems[transfer] = TfidfLogregTriage(self.taxonomy, self.config["models"]["tfidf_logreg"], self.seed).fit(
-            english_train,
-        )
-        if "cost_threshold" in selection:
-            self.systems["hybrid_cost"] = self.hybrid(selection["cost_threshold"])
+        thresholds = {"hybrid": selection["threshold"]}
+        self.systems["hybrid"] = self.hybrid(selection["threshold"], preserve_rule_escalation=followup)
+        bootstrap_config = self.experiment["bootstrap"]
+        if followup:
+            thresholds["hybrid_legacy"] = selection["legacy_threshold"]
+            category_comparators = list(self.followup["comparison"]["category_comparators"])
+            escalation_comparators = list(self.followup["comparison"]["critical_escalation_comparators"])
+            if selection["threshold"] != selection["legacy_threshold"]:
+                thresholds["hybrid_legacy_matched"] = selection["threshold"]
+                category_comparators.append("hybrid_legacy_matched")
+                escalation_comparators.append("hybrid_legacy_matched")
+            for name, threshold in thresholds.items():
+                if name != "hybrid":
+                    self.systems[name] = self.hybrid(threshold)
+            bootstrap_config = {**bootstrap_config, "primary_hybrid_comparators": category_comparators,
+                                "critical_escalation_comparators": escalation_comparators}
+        else:
+            transfer = self.experiment["systems"]["english_transfer_diagnostic"]
+            english_train = [row for row in self.training if row["language"] == "en"]
+            self.systems[transfer] = TfidfLogregTriage(self.taxonomy, self.config["models"]["tfidf_logreg"], self.seed).fit(english_train)
+            if "cost_threshold" in selection:
+                thresholds["hybrid_cost"] = selection["cost_threshold"]
+                self.systems["hybrid_cost"] = self.hybrid(thresholds["hybrid_cost"])
 
         checkpoint_path = target / "test_checkpoint.json"
         runs = json.loads(checkpoint_path.read_text(encoding="utf-8")) if checkpoint_path.exists() else {}
@@ -338,11 +415,12 @@ class Experiment:
             reports[name] = report
             if name not in runs:
                 write_json(path, predictions)
-                threshold = {"hybrid": selection["threshold"], "hybrid_cost": selection.get("cost_threshold")}.get(name)
-                runs[name] = self.log(role, name, report, sha256(test_path), threshold=threshold, artifacts=[path, freeze_path])
+                runs[name] = self.log(role, name, report, sha256(test_path), threshold=thresholds.get(name), artifacts=[path, freeze_path])
                 write_json(checkpoint_path, runs)
 
-        bootstrap = paired_bootstrap(test, prediction_sets, self.taxonomy, self.evaluation, self.experiment["bootstrap"], seed=self.seed)
+        if followup:
+            assert_rule_escalations_preserved(prediction_sets["rules"], prediction_sets["hybrid"])
+        bootstrap = paired_bootstrap(test, prediction_sets, self.taxonomy, self.evaluation, bootstrap_config, seed=self.seed)
         errors, disagreements = error_analysis(test, prediction_sets, self.taxonomy, self.evaluation, self.experiment["error_analysis"])
         write_table(target / "bootstrap_intervals.csv", bootstrap["intervals"])
         write_table(target / "paired_comparisons.csv", bootstrap["comparisons"])
@@ -362,7 +440,8 @@ class Experiment:
         write_table(target / "comparison.csv", comparison)
         write_table(target / "operations.csv", operations)
         with self.mlflow.start_run(run_name=f"{role}:comparison"):
-            self.mlflow.set_tags({"role": role, "system": "comparison", "mode": self.backend.mode})
+            self.mlflow.set_tags({"role": role, "system": "comparison", "mode": self.backend.mode,
+                                  "protocol": "followup" if followup else "original"})
             self.mlflow.log_artifacts(str(target / "figures"), artifact_path="figures")
             for name in ("comparison", "operations", "bootstrap_intervals", "paired_comparisons", "error_cases", "disagreements"):
                 self.mlflow.log_artifact(str(target / f"{name}.csv"))
@@ -385,11 +464,16 @@ def main():
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--output", type=Path, default=ROOT)
     parser.add_argument("--phase", choices=("smoke", "validation", "test", "all", "reproduction"), default="all")
+    parser.add_argument("--protocol", choices=("original", "followup"), default="original")
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
     parser.add_argument("--cpu-threads", type=int, default=6)
     args = parser.parse_args()
     if args.cpu_threads <= 0:
         parser.error("--cpu-threads must be positive")
+    if args.protocol == "followup" and args.phase in ("all", "test", "reproduction"):
+        for name in ("manifest.json", "test.csv"):
+            if not (args.root / "data/followup" / name).is_file():
+                parser.error("Seal the newly reviewed data before running the follow-up test. Use --phase validation for development.")
     results = args.output / "results"
     if args.phase == "all" and (results / "test_runs.json").exists():
         print(f"The evaluation is already complete: {results / 'comparison.csv'}")
@@ -397,7 +481,7 @@ def main():
     frozen = (results / "test_freeze.json").exists()
     if args.phase == "validation" and frozen:
         parser.error("Use a separate output directory for validation after this experiment is frozen")
-    experiment = Experiment(args.root.resolve(), args.output.resolve(), args.device, args.cpu_threads)
+    experiment = Experiment(args.root.resolve(), args.output.resolve(), args.device, args.cpu_threads, args.protocol)
     if args.phase == "smoke":
         experiment.smoke()
     if args.phase == "validation" or (args.phase == "all" and not frozen):

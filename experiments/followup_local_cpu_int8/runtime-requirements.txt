@@ -1,0 +1,14 @@
+# Python 3.12.14 on Linux x86-64. Install torch==2.11.0+cpu from the PyTorch CPU index first.
+matplotlib==3.10.0
+mlflow==3.18.0
+numpy==2.5.5
+openpyxl==3.1.5
+pandas==3.1.1
+pyarrow==26.0.1
+pydantic==2.14.1
+PyYAML==6.0.3
+safetensors==0.8.0
+scikit-learn==1.6.1
+scipy==1.18.1
+tokenizers==0.23.3
+transformers==5.20.2

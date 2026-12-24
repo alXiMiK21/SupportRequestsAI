@@ -16,6 +16,8 @@ class HybridTriage:
         rules: Callable[[str], Decision],
         llm: Callable[[str], Decision],
         threshold: float | None,
+        *,
+        preserve_rule_escalation: bool = False,
     ):
         if threshold is not None and not 0 <= threshold <= 1:
             raise ValueError("Threshold must be between 0 and 1 or None to disable bypass")
@@ -23,6 +25,7 @@ class HybridTriage:
         self.rules = rules
         self.llm = llm
         self.threshold = threshold
+        self.preserve_rule_escalation = preserve_rule_escalation
 
     def needs_llm(self, rule: Decision) -> bool:
         if rule.reason == "empty_input":
@@ -93,6 +96,12 @@ class HybridTriage:
             )
 
         partial = theirs.category == unknown_category or theirs.priority == unknown_priority
+        kept_rule_escalation = self.preserve_rule_escalation and ours.escalation_required
+        escalation = metadata["suspected_critical"] or partial or theirs.escalation_required
+        explanation = (
+            "Вывод LLM проверен. Для неопределённых полей сохранены доступные оценки правил."
+            if partial else "Метка выбрана по валидированному ответу малой LLM."
+        )
         reason = None
         if metadata["suspected_critical"]:
             reason = "suspected_critical"
@@ -100,15 +109,17 @@ class HybridTriage:
             reason = "critical_review"
         elif partial:
             reason = "partial_llm_response"
+        if self.preserve_rule_escalation:
+            metadata["trace"]["rule_escalation_preserved"] = kept_rule_escalation
+        if kept_rule_escalation and not escalation:
+            reason = "rule_escalation_preserved"
+            explanation += " Сохранена передача оператору по результату правил."
         return make_decision(
             self.taxonomy, category, priority,
             branch="hybrid_llm",
-            explanation=(
-                "Вывод LLM проверен. Для неопределённых полей сохранены доступные оценки правил."
-                if partial else "Метка выбрана по валидированному ответу малой LLM."
-            ),
+            explanation=explanation,
             confidence=None,
-            escalation_required=metadata["suspected_critical"] or partial or theirs.escalation_required,
+            escalation_required=escalation or kept_rule_escalation,
             reason=reason,
             **metadata, **llm_metadata,
         )
