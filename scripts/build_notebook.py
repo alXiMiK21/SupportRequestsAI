@@ -135,7 +135,7 @@ def notebook(archive: bytes) -> dict:
 
             Вариант № 5. Дополнительный эксперимент проверяет сохранение эскалаций правил в гибридной маршрутизации. Политики и порог сравниваются по стоимости и безопасности на validation. Итоговое сравнение систем запускается при наличии новой отложенной выборки с подтверждённой ручной разметкой и зафиксированными хешами.
 
-            Откройте ноутбук в Google Colab и выполните **Среда выполнения → Выполнить все**. Для CUDA-профиля выберите GPU T4. Требуются PyTorch `2.14.1+cu130` и CUDA `13.0`, как в исходном прогоне. Фактические версии и устройство показаны в ноутбуке и записываются с экспериментом. Если запускаете на CPU, используется отдельный профиль с динамическим int8 при поддержке FBGEMM или с FP32. На CPU расчёт может занять существенно больше времени.
+            Выберите GPU T4 и выполните **Среда выполнения → Выполнить все**. Режим `cuda` требует Tesla T4, PyTorch `2.14.1+cu130` и CUDA `13.0`, как в исходном прогоне. Для отдельного локального профиля в ячейке зависимостей явно выберите `cpu`. Он использует динамический int8 при поддержке FBGEMM или FP32. Фактические версии и устройство записываются с экспериментом.
 
             Подтвердите доступ к Google Диску по стандартному запросу Colab. Код, контрольные суммы, train и validation встроены в ноутбук. Новая проверенная выборка test входит в архив после её утверждения и пересборки. Веса Qwen2.5-1.5B-Instruct загружаются с Hugging Face по закреплённой ревизии. Запуск использует публичные данные без API-ключей. Таблицы и MLflow сохраняются в `Мой диск/SupportRequestsAI/followup/<профиль>-<SHA входов validation и среды>/`.
 
@@ -155,23 +155,29 @@ def notebook(archive: bytes) -> dict:
             import subprocess
             import sys
 
+            EXPERIMENT_DEVICE = "cuda" # @param ["cuda", "cpu"]
+            if EXPERIMENT_DEVICE not in ("cuda", "cpu"):
+                raise ValueError("Выберите cuda для Tesla T4 или cpu для отдельного профиля.")
+
             subprocess.run(
                 [sys.executable, "-m", "pip", "install", "--disable-pip-version-check", "-r", str(ROOT / "requirements.txt")],
                 check=True,
             )
 
             runtime_command = "\\n".join([
-                "import json, torch, yaml",
+                "import json, sys, torch, yaml",
                 "from pathlib import Path",
-                "from src.evaluation.environment import verify_followup_runtime",
+                "from src.evaluation.environment import GPU_REFERENCE, verify_followup_runtime",
                 "from src.llm.classifier import execution_profile",
                 "config = yaml.safe_load(Path('configs/models.yaml').read_text())['llm']",
-                "device, profile = execution_profile(config)",
+                "device, profile = execution_profile(config, sys.argv[1])",
                 "runtime = verify_followup_runtime(torch, use_cuda=device == 'cuda')",
+                "if device == 'cuda' and runtime['actual']['device'] != GPU_REFERENCE['device']:",
+                "    raise RuntimeError('Требуется Tesla T4. Обнаружен GPU: ' + runtime['actual']['device'])",
                 "print(json.dumps({'profile': profile, **runtime}))",
             ])
             runtime = json.loads(subprocess.check_output(
-                [sys.executable, "-c", runtime_command],
+                [sys.executable, "-c", runtime_command, EXPERIMENT_DEVICE],
                 cwd=ROOT,
                 text=True,
             ))
@@ -203,7 +209,8 @@ def notebook(archive: bytes) -> dict:
             def run_phase(phase):
                 subprocess.run(
                     [sys.executable, "-m", "src.evaluation.run", "--root", str(ROOT),
-                     "--output", str(OUTPUT), "--phase", phase, "--device", "auto", "--protocol", "followup"],
+                     "--output", str(OUTPUT), "--phase", phase, "--device", EXPERIMENT_DEVICE,
+                     "--protocol", "followup"],
                     cwd=ROOT,
                     check=True,
                 )
@@ -217,6 +224,8 @@ def notebook(archive: bytes) -> dict:
                 manifest_hash = hashlib.sha256((ROOT / "data/followup/manifest.json").read_bytes()).hexdigest()
                 if frozen["data_manifest_sha256"] != manifest_hash:
                     raise ValueError("Сохранённая оценка относится к другой версии манифеста test.")
+                if frozen["selection"] != json.loads(selection_path.read_text(encoding="utf-8")):
+                    raise ValueError("Выбор на validation отличается от настроек, зафиксированных перед test.")
             if not test_in_bundle:
                 print("В этой сборке доступна validation. Для test нужна новая проверенная и зафиксированная выборка.")
         """),
@@ -262,15 +271,17 @@ def notebook(archive: bytes) -> dict:
             print(f"Зафиксированный порог исходной политики: {selection['legacy_threshold']:.2f}")
             print(f"Запуск MLflow для validation: {selection['run_id']}")
             if (results / "cost_sensitivity.csv").is_file():
-                sensitivity = read_results("cost_sensitivity.csv")
+                sensitivity = [row for row in read_results("cost_sensitivity.csv") if row["policy"] == "preserve_rules"]
+                costs = {(count(row, "critical_without_escalation_weight"), float(row["threshold"])): row for row in sensitivity}
+                weights = sorted({weight for weight, _ in costs})
+                modes = sorted({threshold for _, threshold in costs})
                 table("Чувствительность порога к стоимости пропущенной эскалации", (
-                    "Штраф за критичный случай без эскалации", "Выбранный порог", "Стоимость на заявку",
-                    "Критичных без эскалации", "Всего эскалаций",
+                    "Штраф за критичный случай без эскалации", *(f"Стоимость при {mode:.2f}" for mode in modes),
+                    "Выбранный порог",
                 ), [(
-                    count(row, "critical_without_escalation_weight"), number(row["threshold"], ".2f"),
-                    number(row["expected_cost"]), count(row, "critical_without_escalation_count"),
-                    count(row, "escalation_count"),
-                ) for row in sensitivity if row["selected"].lower() == "true"])
+                    weight, *(number(costs[weight, mode]["expected_cost"]) for mode in modes),
+                    next(f"{mode:.2f}" for mode in modes if costs[weight, mode]["selected"].lower() == "true"),
+                ) for weight in weights])
             show_figure("hybrid_threshold_validation.png")
             print(f"Журнал MLflow: {OUTPUT / 'mlruns'}")
         """),
@@ -288,18 +299,74 @@ def notebook(archive: bytes) -> dict:
                 def system_name(value):
                     return system_names.get(value, value)
 
-                comparison = [row for row in read_results("comparison.csv") if row["slice"] == "pooled"]
-                for target, label in (("category", "Категория"), ("priority", "Приоритет"),
-                                      ("responsible_team", "Ответственная группа")):
-                    metrics = ("macro_f1", "accuracy", "macro_precision", "macro_recall", "weighted_f1")
-                    table(label, ("Система", "Macro-F1", "Accuracy", "Macro-Precision", "Macro-Recall", "Weighted-F1"), [
-                        (system_name(row["system"]), *(number(row[key]) for key in metrics))
-                        for row in comparison if row["target"] == target
-                    ])
-                display(Markdown("Ответственная группа однозначно определяется по категории. Равные метрики отражают эту зависимость."))
-
                 def interval(row):
                     return f"[{number(row['lower'])}, {number(row['upper'])}]" if row else "—"
+
+                bootstrap = [row for row in read_results("bootstrap_intervals.csv") if row["slice"] == "pooled"]
+                intervals = {(row["system"], row["target"], row["metric"]): row for row in bootstrap}
+                comparison = [row for row in read_results("comparison.csv") if row["slice"] == "pooled"]
+                for target, label in (("category", "Категория"), ("priority", "Приоритет")):
+                    metrics = ("macro_f1", "accuracy", "macro_precision", "macro_recall", "weighted_f1")
+                    table(label, ("Система", "Macro-F1", "Accuracy", "Macro-Precision", "Macro-Recall", "Weighted-F1", "95% ДИ Macro-F1"), [
+                        (system_name(row["system"]), *(number(row[key]) for key in metrics),
+                         interval(intervals.get((row["system"], target, "macro_f1"))))
+                        for row in comparison if row["target"] == target
+                    ])
+
+                import yaml
+
+                taxonomy = yaml.safe_load((ROOT / "configs/data.yaml").read_text(encoding="utf-8"))["taxonomy"]
+                routes = {**taxonomy["team_by_category"], taxonomy["unknown_category"]: taxonomy["fallback_team"]}
+                table("Ответственная группа по категории", ("Категория", "Очередь"), routes.items())
+                display(Markdown("Маршрут вычисляется по единому взаимно однозначному справочнику для эталона и прогнозов. "
+                                 "Поэтому показатели группы равны показателям категории. Самостоятельная оценка потребует "
+                                 "отдельных эталонных маршрутов, включая разные очереди внутри одной категории."))
+
+                with (ROOT / "data/followup/test.csv").open(encoding="utf-8", newline="") as source:
+                    gold = list(csv.DictReader(source))
+                ids = [row["ticket_id"] for row in gold]
+                manifest = json.loads((ROOT / "data/followup/manifest.json").read_text(encoding="utf-8"))
+                if ids != manifest["test_ids"] or len(set(ids)) != len(ids):
+                    raise ValueError("Обращения test отличаются от списка ID в манифесте.")
+                if any(row["responsible_team"] != routes[row["category"]] for row in gold):
+                    raise ValueError("Эталонная группа расходится со справочником категорий.")
+                systems = json.loads(test_ledger.read_text(encoding="utf-8"))
+                predictions = {}
+                for system in systems:
+                    path = results / "predictions" / f"{system}.json"
+                    rows = json.loads(path.read_text(encoding="utf-8"))
+                    if [row["ticket_id"] for row in rows] != ids:
+                        raise ValueError(f"ID прогнозов расходятся с test: {system}.")
+                    if any(row["responsible_team"] != routes[row["category"]] for row in rows):
+                        raise ValueError(f"Прогноз группы расходится со справочником: {system}.")
+                    predictions[system] = rows
+
+                reference = ["rules", "hybrid_legacy"]
+                matched = "hybrid_legacy"
+                thresholds = {"rules": None, "hybrid_legacy": selection["legacy_threshold"], "hybrid": selection["threshold"]}
+                if selection["legacy_threshold"] != selection["threshold"]:
+                    matched = "hybrid_legacy_matched"
+                    reference.append(matched)
+                    thresholds[matched] = selection["threshold"]
+                audited = [*reference, "hybrid"]
+                rule_flags = {row["ticket_id"] for row in predictions["rules"] if row["escalation_required"]}
+                escalations = {system: {row["ticket_id"] for row in predictions[system] if row["escalation_required"]}
+                               for system in audited}
+                if rule_flags - escalations["hybrid"]:
+                    raise ValueError("Исправленный гибрид снял эскалацию правил.")
+                audit_path = results / "rule_escalation_audit.csv"
+                with audit_path.open("w", encoding="utf-8", newline="") as destination:
+                    writer = csv.writer(destination)
+                    writer.writerow(["ticket_id", "gold_priority", *audited])
+                    writer.writerows([row["ticket_id"], row["priority"],
+                                      *(int(row["ticket_id"] in escalations[system]) for system in audited)] for row in gold)
+                table("Сохранение флагов правил на одинаковых ID", ("Система", "Порог", "Из эскалаций правил сохранено", "Снято"), [
+                    (system_name(system), number(thresholds[system], ".2f"),
+                     f"{len(rule_flags & escalations[system])} / {len(rule_flags)}", len(rule_flags - escalations[system]))
+                    for system in audited
+                ])
+                print(f"Сравнение при одном пороге {selection['threshold']:.2f}: {system_name(matched)} и исправленный гибрид.")
+                print(f"Проверка по каждому ID: {audit_path}")
 
                 paired = [row for row in read_results("paired_comparisons.csv") if row["slice"] == "pooled"]
                 adjusted = {(row["system"], row["comparator"], row["metric"]) for row in paired if row["adjustment"] != "none"}
@@ -311,21 +378,20 @@ def notebook(archive: bytes) -> dict:
                 ])
 
                 operations = [row for row in read_results("operations.csv") if row["slice"] == "pooled"]
-                recall_intervals = {row["system"]: row for row in read_results("bootstrap_intervals.csv")
-                                    if row["slice"] == "pooled" and row["metric"] == "critical_recall"}
                 table("Критичность, эскалация и время на test", (
-                    "Система", "Распознано критичных", "Recall критичных", "95% ДИ recall", "Эскалировано критичных",
-                    "Критичных без эскалации", "Все эскалации", "Отказы", "Среднее, с",
+                    "Система", "Распознано критичных", "Recall критичных (95% ДИ)", "Эскалировано критичных (95% ДИ доли)",
+                    "Критичных без эскалации", "Эскалировано некритичных", "Все эскалации", "Отказы", "Среднее, с",
                 ), [(
                     system_name(row["system"]), f"{count(row, 'critical_detected_count')} / {count(row, 'critical_count')}",
-                    number(row["critical_recall"], ".1%"), interval(recall_intervals.get(row["system"])),
-                    f"{count(row, 'critical_count') - count(row, 'critical_without_escalation_count')} / {count(row, 'critical_count')}",
-                    count(row, "critical_without_escalation_count"),
+                    f"{number(row['critical_recall'], '.1%')} {interval(intervals.get((row['system'], 'is_critical', 'critical_recall')))}",
+                    (f"{count(row, 'critical_count') - count(row, 'critical_without_escalation_count')} / {count(row, 'critical_count')} "
+                     f"{interval(intervals.get((row['system'], 'escalation', 'critical_escalation_recall')))}"),
+                    count(row, "critical_without_escalation_count"), count(row, "noncritical_escalation_count"),
                     f"{count(row, 'escalation_count')} ({number(row['escalation_rate'], '.1%')})",
                     number(row["abstention_rate"], ".1%"), number(row["latency_s_mean"], ".3f"),
                 ) for row in operations])
 
-                for filename in ("quality_category.png", "quality_priority.png", "quality_responsible_team.png",
+                for filename in ("quality_category.png", "quality_priority.png",
                                  "operations.png", "confusion_hybrid.png"):
                     show_figure(filename)
                 print(f"Таблицы и графики test: {results}")

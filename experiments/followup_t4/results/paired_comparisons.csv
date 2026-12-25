@@ -1,0 +1,11 @@
+system,comparator,metric,estimate,adjustment,slice,n,n_families,n_critical,confidence,lower,upper,valid_iterations,iterations
+hybrid,rules,category_macro_f1,0.06670121244976668,none,pooled,100,20,20,0.95,-0.037421663809337605,0.1628215524142412,2000,2000
+hybrid,rules,category_macro_f1,0.06670121244976668,bonferroni,pooled,100,20,20,0.9833333333333333,-0.056626617176460094,0.1815391786202556,2000,2000
+hybrid,small_llm,category_macro_f1,0.07364191610132542,none,pooled,100,20,20,0.95,0.008352107884613906,0.13736120366208127,2000,2000
+hybrid,small_llm,category_macro_f1,0.07364191610132542,bonferroni,pooled,100,20,20,0.9833333333333333,-0.004334126191002988,0.15020405952962235,2000,2000
+hybrid,hybrid_legacy,category_macro_f1,0.0,none,pooled,100,20,20,0.95,0.0,0.0,2000,2000
+hybrid,hybrid_legacy,category_macro_f1,0.0,bonferroni,pooled,100,20,20,0.9833333333333333,0.0,0.0,2000,2000
+hybrid,rules,critical_escalation_recall,0.0,none,pooled,100,20,20,0.95,0.0,0.0,2000,2000
+hybrid,rules,critical_escalation_recall,0.0,bonferroni,pooled,100,20,20,0.975,0.0,0.0,2000,2000
+hybrid,hybrid_legacy,critical_escalation_recall,0.5499999999999999,none,pooled,100,20,20,0.95,0.3333333333333333,0.7693181818181813,2000,2000
+hybrid,hybrid_legacy,critical_escalation_recall,0.5499999999999999,bonferroni,pooled,100,20,20,0.975,0.29992647058823535,0.8125,2000,2000

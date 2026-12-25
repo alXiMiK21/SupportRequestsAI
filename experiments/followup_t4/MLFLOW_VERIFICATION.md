@@ -1,0 +1,64 @@
+# Проверка журнала дополнительного прогона Colab
+
+По журналу подтверждены Tesla T4, режим `cuda_nf4_fp16` и одна тестовая выборка для шести запусков. В обеих гибридных конфигурациях зафиксирован порог 0,55 с источником `validation`. Сверены теги, параметры и контрольные суммы артефактов. [Исходная папка Colab](https://drive.google.com/drive/folders/14uAemFvRfIpL23M8MHXVO23KO_4p7nHP?usp=sharing), [журнал MLflow](https://drive.google.com/drive/folders/1WSmE_KrKe0u-EB3mlTEtxACxfuQFvLXG), [итоговые таблицы](README.md).
+
+## Запуски и порядок записи
+
+В таблице указано время создания папок на Google Диске 25 декабря 2026 года, МСК. Эти отметки относятся к записи файлов, а не к моменту начала вычислений.
+
+| Роль | Система | Run ID и папка | Создание, МСК | Параметр хеша входа | Артефакты журнала |
+| --- | --- | --- | --- | --- | --- |
+| `validation` | `hybrid` | [`f8d93078cc124fd2b3e5e0db2806def1`](https://drive.google.com/drive/folders/1ujAgICyVqgFqZEyczyow23xNVRU05Si2) | 01:58:50.665 | [validation.csv](https://drive.google.com/file/d/1GS1h18wwTpvpUd17LBcDWa6pv-YoJwKF/view) | [fingerprint](https://drive.google.com/file/d/1nAvg33Rzg8WoOmjE_xdu1RMSGQI65Ect/view) |
+| `test` | `majority` | [`584941ffb939478fa8638a449c81719d`](https://drive.google.com/drive/folders/1xK8xSzBprAdKK7Dkayo3ZlzMyf_ERGCn) | 01:59:19.745 | [test.csv](https://drive.google.com/file/d/1BkznOKznD75Hj3VMxRkHIJkIn1LFgb4b/view) | [fingerprint](https://drive.google.com/file/d/1Ew6AtVWiiEEgjvui3GF7N2EEmp7Wv1bs/view), [freeze](https://drive.google.com/file/d/1EvpK2PHbcr98MTDkkrhxpSPB1Ufpp7YA/view) |
+| `test` | `tfidf_logreg` | [`1ba08ef8af4e41aa99848b320df01e39`](https://drive.google.com/drive/folders/1_oM01Toq3Wg9yKS0MPFcKnvI-hUK9cpn) | 01:59:21.119 | [test.csv](https://drive.google.com/file/d/1OTgbVwdVIZRvZV5duxeRQ2sqBzwVMumt/view) | [fingerprint](https://drive.google.com/file/d/1lp_EqD-_HppntUqJ55m2KMaKvMu_gqui/view), [freeze](https://drive.google.com/file/d/1yuYw4LXqe7-77_qLeu4Y2Um8AWcfgtAI/view) |
+| `test` | `rules` | [`b51281a8879f44c6a5425c5f34ae3bbe`](https://drive.google.com/drive/folders/1Ob8YJ47QocsKtnxEvJji1R_RSke24ykO) | 01:59:22.310 | [test.csv](https://drive.google.com/file/d/18TBDdvlC1PBKo1d3ChXehqW2sbnqZxSV/view) | [fingerprint](https://drive.google.com/file/d/1tJjFxei3UEUfw7r427xkthoi69yIBayJ/view), [freeze](https://drive.google.com/file/d/1vO_OpD8m9EZfRqwfGYGTCZRLjYg5Y45l/view) |
+| `test` | `small_llm` | [`2f1e84c290e445fdbd9dfb2d6df821d7`](https://drive.google.com/drive/folders/1EH8ZoJBlJyIvAIizYBj6AMjnsrFu3vjb) | 02:00:15.744 | [test.csv](https://drive.google.com/file/d/133zh4E3b6G75d19X73fmqpLvZ8RN3Avg/view) | [fingerprint](https://drive.google.com/file/d/1vUMgf0pOMTRTlPi9_IMR-eIYmTyimV_V/view), [freeze](https://drive.google.com/file/d/1kutOZqt_jp8_RoE786iYKlmVeEr73XLx/view) |
+| `test` | `hybrid` | [`09235eb7da974a7eb4ec5d2d10443e69`](https://drive.google.com/drive/folders/1TDDXduZ3l6-pZysrO0X8WxlH15DQAdQB) | 02:00:50.854 | [test.csv](https://drive.google.com/file/d/1G0QLcTac47RPBmmdH2Q5XPzgU7_dka4Y/view) | [fingerprint](https://drive.google.com/file/d/1-LujmrLOhHOg4MuNOEDONS_ft6OjsopH/view), [freeze](https://drive.google.com/file/d/1mV5LzQGEOpg9lBTd-jCT_w4FxnnZ1ig1/view) |
+| `test` | `hybrid_legacy` | [`e483586c79a34c45be28acbc91fd9825`](https://drive.google.com/drive/folders/1fuIQPbPXisoc8poodE2n9_eIi41KdqFJ) | 02:01:26.835 | [test.csv](https://drive.google.com/file/d/1nJYVL7uieIC0I6VtTEMdKDIgdiPmt_B8/view) | [fingerprint](https://drive.google.com/file/d/1luod2AxHwYU0lPsDP4FJ3uoujqGwa5w2/view), [freeze](https://drive.google.com/file/d/19ksK-HpP7lZlg1GAqWjCCva_c9BcLfoz/view) |
+
+`validation_selection.json` появился в 01:58:51.770, `test_freeze.json` в 01:59:19.485, первый файл тестовых прогнозов в 01:59:19.511, сводный реестр в 02:01:34.386. Это даты создания файлов Drive. [Выбор](https://drive.google.com/file/d/13cIofMvvL7vGCSs-arhxO4uboELnWKH3/view), [фиксация](https://drive.google.com/file/d/1V05j0E2o-_EmKReKybGqCRVI8FBpY1Ty/view), [первый файл прогнозов](https://drive.google.com/file/d/1vCjeZe4mKspKwD3aD4zCQ8b1-_hjKZhx/view), [реестр](https://drive.google.com/file/d/1xWu2Z8xVUaKBvpppMCM-BiWNmvBpxRbW/view).
+
+Локальный [test.csv](../../data/followup/test.csv) содержит 100 обращений, из них 20 критичных. Его SHA-256 `6f70636a29fb51e5f279b4717e6c064e5e5d14948a81f0daedceea226a04d680` совпадает с полем `file_sha256` локального [запечатанного манифеста](../../data/followup/manifest.json) и со значением `data_sha256` во всех шести запусках test. В validation использована другая выборка с SHA-256 `f178b29e54e3dc4f4dd961f352390167eb91ee6ca4424524f6886aed43dea1ee`. Операционный аудит увязывает 100 ID с замороженным набором. [Validation CSV](../../data/processed/validation.csv), [метрики](results/operations.csv), [аудит эскалаций](../../results/followup_t4_rule_escalation_audit.csv).
+
+## Сверка значений параметров
+
+Для однострочного поля MLflow рассчитана SHA-256 известного значения в UTF-8 без завершающего перевода строки. Google Drive вернул ту же контрольную сумму для файла поля. Таблица содержит контрольные суммы файлов параметров. В строке `data_sha256` сам параметр содержит контрольную сумму входного CSV, поэтому эти два хеша различаются.
+
+| Поле | Подтверждённое значение | SHA-256 файла поля в Drive | Охват и ссылки на файлы полей |
+| --- | --- | --- | --- |
+| `params.device` | `Tesla T4` | `131365bfb01f49fcae291516b376e3ac83106565762f6db198e4f207fefd860f` | все семь. [validation](https://drive.google.com/file/d/1o9LRo6rMmTX5Y_hKOiMS3ogoXGLyBUdv/view), [исходный](https://drive.google.com/file/d/1zamU5DJWJYa8nkbxKiYQUODY27O5BrFj/view) |
+| `tags.mode` | `cuda_nf4_fp16` | `e8bd1760ca2fd6b033a839490e94d5219d68cbabb5a21f2ebeac554e4f13f843` | все семь. [validation](https://drive.google.com/file/d/15SDIN9YzHUeKljt9f6eBs0FvoJtbU1iE/view), [исходный](https://drive.google.com/file/d/1FZM9OQOIkkL52vyTwHCJKU35cpVwYTc0/view) |
+| `tags.protocol` | `followup` | `c990fae1b539eca722543751d422ae1ec1df9a606ec7d7cccffc17e00e5698ae` | все семь. [validation](https://drive.google.com/file/d/1AT6ObULf4VlCX2QuJNAz1o9CcbcM5aiJ/view), [исходный](https://drive.google.com/file/d/1pwyVjy1kWn-rsEWM-DMjnPlqo74U29uR/view) |
+| `tags.role` | `validation` | `98c41dcd20b86b86830ec0794559835614458ceaae0f0ec77a3ed1cd3a1f7d55` | validation. [validation](https://drive.google.com/file/d/1wuW5J-8K4mbvbu2SBUhog8-ViiHDUY-D/view) |
+| `tags.role` | `test` | `9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08` | все шесть test. [majority](https://drive.google.com/file/d/1gCVw-GQm2poTCAWGYHHOw-pWJdrdyBgC/view), [исходный](https://drive.google.com/file/d/1n6yQYuulSoob2YEUa6YCzIioX9ofwadk/view) |
+| `params.data_sha256` | `f178b29e54e3dc4f4dd961f352390167eb91ee6ca4424524f6886aed43dea1ee` | `5e96a2ac45b9ad2a64449a2d1a2974b4624c003e3ca7c4fcbdbc19aee9740ff5` | validation. [validation](https://drive.google.com/file/d/1GS1h18wwTpvpUd17LBcDWa6pv-YoJwKF/view) |
+| `params.data_sha256` | `6f70636a29fb51e5f279b4717e6c064e5e5d14948a81f0daedceea226a04d680` | `b9ffebd54fe33310100acb5654bbafddef0d22e73698509a0f9526bf046a81a9` | все шесть test. [majority](https://drive.google.com/file/d/1BkznOKznD75Hj3VMxRkHIJkIn1LFgb4b/view), [исходный](https://drive.google.com/file/d/1nJYVL7uieIC0I6VtTEMdKDIgdiPmt_B8/view) |
+| `params.threshold` | `0.55` | `a2cffa866c48b997372a62104161ba89e68fb439c418fc2559e2a32c44987ce8` | validation и обе политики test. [validation](https://drive.google.com/file/d/1YFBIg_8X2mw-RJ_06lFg7ASJUZ225Nds/view), [исправленный](https://drive.google.com/file/d/1tyPE7vDmcJXlQheGDrNH0xqWPfpGRnUH/view), [исходный](https://drive.google.com/file/d/1ntr2wGp-55kFfQOnlkuUa0MBqSxr5uRc/view) |
+| `params.threshold_source` | `validation` | `98c41dcd20b86b86830ec0794559835614458ceaae0f0ec77a3ed1cd3a1f7d55` | validation и обе политики test. [validation](https://drive.google.com/file/d/1idhmEOD3OxSxOgFcO98cjN_l459JVcvZ/view), [исправленный](https://drive.google.com/file/d/1eqTYOXy7C53v6w90lDDompydMJSlKVzq/view), [исходный](https://drive.google.com/file/d/1WcvzA1LgTcrB668Hx8Rl1_uEuh-bh74_/view) |
+| `params.escalation_policy` | `preserve_rules` | `98cb8c7db3efc09a7c1daea7c10d1cc728436a27ef0e0e5800dc6aea771b12e2` | validation и исправленная. [validation](https://drive.google.com/file/d/19_8OrIjVztYJFGw_10JPlQVrewZl3HzV/view), [исправленный](https://drive.google.com/file/d/1s2nKz5pqd_qgaaPhz4eY9cczzkU-ChiZ/view) |
+| `params.escalation_policy` | `legacy` | `c49fea7425fa7f8699897a97c159c6690267d9003bb78c53fafa8fc15c325d84` | исходная. [исходный](https://drive.google.com/file/d/1-MHFlxADAnoESHBoMFEMl62khVNJ7qIF/view) |
+| `params.version.torch` | `2.14.1+cu130` | `d38a0bdf6c331bcfd0a68316f13045788ea3746dffa7feb03128cf6355711415` | validation и обе политики test. [validation](https://drive.google.com/file/d/1F-HActvg2Lkx8EMkXDdke8UirGTEx99N/view), [исправленный](https://drive.google.com/file/d/15MZ8WkImLhsn__J7NpbQ_gyjUEPkgBS6/view), [исходный](https://drive.google.com/file/d/1hTJ4cxfWRMZuQ9CvnIFmEPU1nuaJEK49/view) |
+| `params.version.bitsandbytes` | `0.50.2` | `438da9907d81678ca6500d2299421c16f8020741027086749a0f4a34617e38e0` | validation и обе политики test. [validation](https://drive.google.com/file/d/13M0rK0uyv6nDszzlUEN__QrDvTLlQ549/view), [исправленный](https://drive.google.com/file/d/1e4roHY1GDHweFfWW3c9pQkjRznn9oW1r/view), [исходный](https://drive.google.com/file/d/1kNYASYhkhg7e57swDc7WpY4Hm2V8Mo7D/view) |
+| `params.model_revision` | `989aa7980e4cf806f80c7fef2b1adb7bc71aa306` | `84c68d9f58f3aafc5fc475e64b262308c658f8fcd529138916f8c8837b66e29b` | validation и обе политики test. [validation](https://drive.google.com/file/d/1xGtmX74cBUxsja6kxa4nhddjF-TZLN8L/view), [исправленный](https://drive.google.com/file/d/1hMCS_5hTVLmBpd2Lnart7Yhi1C_7Ttbq/view), [исходный](https://drive.google.com/file/d/1HIruBMyRfCJvVAYnsuX-pqKKYWPjmR0N/view) |
+| `params.prompt_sha256` | `637f5bd6f26562f0e5b36bacc196ece447bf2bed7222579ceef2a8987a68558c` | `6938cfa4016d1b4db7d77832cd9e7270bdb3caba7b0f3de034756e551f0b025e` | validation и обе политики test. [validation](https://drive.google.com/file/d/1wbcYmoSd1g_k2nCovfjJMkKkRMCi3JVJ/view), [исправленный](https://drive.google.com/file/d/1KuKw7AaSM2HU5qFXcRWrDoIqJxcNCa8h/view), [исходный](https://drive.google.com/file/d/12z88x7Tfm8RbNWf3_S-6SiHk1BbvtqJ8/view) |
+
+Версия `2.14.1+cu130` подтверждает сборку PyTorch для CUDA 13.0. Отдельное поле фактической версии CUDA runtime в проверенных однострочных параметрах отсутствует. Поля полного окружения хранятся в `fingerprint.json`.
+
+## Сверка целых файлов
+
+| Файл в Drive | SHA-256 | Результат проверки |
+| --- | --- | --- |
+| [test_runs.json](https://drive.google.com/file/d/1xWu2Z8xVUaKBvpppMCM-BiWNmvBpxRbW/view) | `7e052aaafc492cd365381e11a4a79431d9b43ccad701f0967f73463c33fdf7a7` | Локальный реестр из шести ID восстановлен из `operations.csv` с сериализацией исходного кода. Размер 308 байт и SHA совпали полностью. [Побайтово эквивалентный реестр](results/test_runs.json), [исходные операции](results/operations.csv). |
+| [validation_selection.json](https://drive.google.com/file/d/13cIofMvvL7vGCSs-arhxO4uboELnWKH3/view) | `4b6dd9e09a8ba6e421b6e3117fd0362a6a9aaed1ad4487cdbe8824a4d825f0df` | Контрольная сумма и время получены из метаданных Google Диска. Порог и источник сверены отдельно по журналу. |
+| [validation_predictions.json](https://drive.google.com/file/d/1fFgwM6k4jmlSsXqeV_R3gx11A7zfEDMm/view) | `0fa1e903065b26463e686bfb8c2ca2ea0910d123b50cd8d41fd1a9a4097f04bc` | Размер 546 161 байт и SHA совпадают у файла нового запуска, [его копии в MLflow](https://drive.google.com/file/d/1egyRsiX_Nq3pYewLOzyJNm2Bjp8ggtLw/view) и [локального файла validation исходного T4](../cuda_nf4_fp16-c80fff21a5f5/results/validation_predictions.json). |
+| [Основной test_freeze.json](https://drive.google.com/file/d/1V05j0E2o-_EmKReKybGqCRVI8FBpY1Ty/view) | `08ff637c0682041399916dbb10c242b0a5443d9a95617245bf88ef703fce0ce5` | SHA основного файла совпадает с SHA копии в каждом из шести test-run. Ссылки на копии приведены в таблице запусков. |
+| `fingerprint.json` | `8fd62f26c60016f28c98a761537b096acf4e5e45b2cbfb6f3488759fe37dc1fd` | SHA одинаков у файлов из validation и всех шести test-run. Ссылки на файлы приведены в таблице запусков. |
+
+Восемь локальных CSV сверены с SHA-256 Google Диска. Из них проверены показатели, парные интервалы по категории и сохранение эскалаций правил исправленной системой. Полные исходные `validation_selection.json`, `test_freeze.json`, прогнозы всех систем и журнал с содержимым `fingerprint.json` нужны для считывания всех полей окружения, SHA файла манифеста внутри фиксации и посрочного сравнения с исходным гибридом. [Манифест и статус проверки](../../docs/T4_FOLLOWUP_STATUS.md).
+
+```bash
+printf %s 'Tesla T4' | sha256sum
+printf %s '0.55' | sha256sum
+sha256sum data/followup/test.csv data/processed/validation.csv
+sha256sum experiments/followup_t4/results/test_runs.json
+```

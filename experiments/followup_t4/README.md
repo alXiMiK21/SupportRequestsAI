@@ -1,0 +1,15 @@
+# Экспорт дополнительного запуска Colab на Tesla T4
+
+Папка в Google Диске называется `cuda_nf4_fp16-3662627f82d5`. В ней видны каталоги `results` и `mlruns`, реестр test, файлы фиксации и прогнозов. В `results/` этой локальной копии сохранены восемь CSV. Размер и SHA-256 каждого совпали с метаданными исходного файла в Google Диске. [Исходная папка Colab](https://drive.google.com/drive/folders/14uAemFvRfIpL23M8MHXVO23KO_4p7nHP?usp=sharing), [исходные результаты](https://drive.google.com/drive/folders/1RUxiUU-5D2S9UT76Dv9SdRX9z3GnLJ9t), [исходный журнал MLflow](https://drive.google.com/drive/folders/1WSmE_KrKe0u-EB3mlTEtxACxfuQFvLXG).
+
+| Файл в Google Диске | Время создания, МСК, 25.12.2026 | SHA-256 по метаданным Диска |
+| --- | --- | --- |
+| [validation_selection.json](https://drive.google.com/file/d/13cIofMvvL7vGCSs-arhxO4uboELnWKH3/view?usp=drivesdk) | 01:58:51.770 | `4b6dd9e09a8ba6e421b6e3117fd0362a6a9aaed1ad4487cdbe8824a4d825f0df` |
+| [test_freeze.json](https://drive.google.com/file/d/1V05j0E2o-_EmKReKybGqCRVI8FBpY1Ty/view?usp=drivesdk) | 01:59:19.485 | `08ff637c0682041399916dbb10c242b0a5443d9a95617245bf88ef703fce0ce5` |
+| [test_runs.json](https://drive.google.com/file/d/1xWu2Z8xVUaKBvpppMCM-BiWNmvBpxRbW/view?usp=drivesdk) | 02:01:34.386 | `7e052aaafc492cd365381e11a4a79431d9b43ccad701f0967f73463c33fdf7a7` |
+
+Метаданные Google Диска показывают, что выбор порога сохранён перед фиксацией test. Первый файл прогнозов ([Majority](https://drive.google.com/file/d/1vCjeZe4mKspKwD3aD4zCQ8b1-_hjKZhx/view?usp=drivesdk)) создан в 01:59:19.511, после фиксации. По контрольным суммам файлов параметров MLflow подтверждены устройство `Tesla T4`, профиль `cuda_nf4_fp16`, PyTorch `2.14.1+cu130`, bitsandbytes `0.50.2`, хеши зафиксированных validation и test и порог 0,55 обеих политик. `test_runs.json` восстановлен из идентификаторов в итоговых таблицах и совпал с оригиналом по SHA-256. Полные исходные прогнозы, JSON фиксации и журнал доступны на Google Диске. [Сверка MLflow](MLFLOW_VERIFICATION.md), [локальный реестр](results/test_runs.json), [статус проверки](../../docs/T4_FOLLOWUP_STATUS.md).
+
+- Подбор порога 0,55 при базовых весах и три режима. [Подбор на validation](results/threshold_validation.csv), [чувствительность](results/cost_sensitivity.csv).
+- Метрики качества, эскалаций и доверительные интервалы на 100 обращениях. [Macro-F1](results/comparison.csv), [операционные показатели](results/operations.csv), [bootstrap](results/bootstrap_intervals.csv), [парные разности](results/paired_comparisons.csv).
+- Аудит по 100 ID построен локально на основе опубликованной таблицы расхождений и полных счётчиков эскалаций. В 96 строках флаги непосредственно присутствуют в CSV, ещё в четырёх нули следуют из совпадения всех уже учтённых положительных флагов с агрегированными счётчиками. Исходный гибрид представлен в операционных итогах, а в таблице расхождений его флагов нет. [Расхождения](results/disagreements.csv), [аудит](../../results/followup_t4_rule_escalation_audit.csv), [выборка](../../data/followup/manifest.json).
