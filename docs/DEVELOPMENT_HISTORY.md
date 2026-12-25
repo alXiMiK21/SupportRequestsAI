@@ -1,6 +1,6 @@
 # История разработки проекта
 
-История версий проекта состоит из двух основных коммитов. `3968888` от 30 ноября 2026 года фиксирует исходную курсовую работу, `803c3d7` от 25 декабря 2026 года — правки после рецензии. Между коммитами прошло 24 дня 2 часа 36 минут. Архивы и журналы экспериментов дополняют эту историю. Время в таблице московское.
+В локальной истории проекта три коммита. `3968888` от 30 ноября 2026 года фиксирует исходную работу, `803c3d7` от 25 декабря — первые правки после рецензии, а `d57074e` от 25 декабря — версию 1.1 с результатами дополнительного прогона Tesla T4 и обновлёнными материалами сдачи. На момент сверки на GitHub были доступны первые два коммита. Архивы и журналы экспериментов дополняют историю версий. Время в таблице московское.
 
 | Дата | Изменение | Подтверждение |
 | --- | --- | --- |
@@ -13,6 +13,7 @@
 | 25.12.2026, 00:17–00:34 | После подтверждения меток выполнен новый тест CPU int8 на 100 обращениях с двумя политиками эскалации. | Валидационный run `013fa95c6c56442fae6f9969eeb7b16d` в 00:17:46 и test-run исправленного гибрида `3c1b148ae1944848a92802d2f97e03f0` в 00:29:29. Реестр всего test сохранён после окончания шести запусков. [Манифест](../data/followup/manifest.json), [фиксация](../experiments/followup_local_cpu_int8/results/test_freeze.json), [реестр](../experiments/followup_local_cpu_int8/results/test_runs.json), [журнал](../experiments/followup_local_cpu_int8/mlruns/). |
 | 25.12.2026, 01:52:59 | Опубликован снимок правок `803c3d7` с новой политикой, обновлённым ноутбуком, зафиксированным дополнительным набором и результатами CPU. | Дерево `103f6042ae608744541a582969d88ffec01156f6`. В reflog обновление `origin/master` в 01:53:26. [Коммит GitHub](https://github.com/alXiMiK21/SupportRequestsAI/commit/803c3d7f0a5e29e7dda546014f28f7b1268991f8). |
 | 25.12.2026, 01:58–02:01 | Сохранён экспорт дополнительного прогона Colab на Tesla T4 на 100 обращениях. | Времена взяты из метаданных Google Диска. Восемь CSV сверены по SHA-256. Устройство, выборки и порог подтверждены сверкой файлов параметров MLflow. [Экспорт](../experiments/followup_t4/README.md), [сверка MLflow](../experiments/followup_t4/MLFLOW_VERIFICATION.md). |
+| 25.12.2026, 13:36:04 | Создан локальный коммит `d57074e` с результатами дополнительного прогона T4, аудитом эскалаций и комплектом сдачи. | `d57074e5321135a60b44287ee2c2e167f4c7fb89` (`1.1 version`), дерево `c4f2e2501890d1b7461ed3f1b5ec673fde8b793b`. [Результаты T4](../experiments/followup_t4/README.md), [аудит эскалаций](../results/followup_t4_rule_escalation_audit.csv). |
 
 ## Архивы
 
@@ -26,7 +27,7 @@
 
 ## Критерий A5
 
-Для проверки A5 представлены два опубликованных коммита и датированные артефакты из таблицы. Локальный `git rev-list --all --count` вернул `2`, на GitHub в ветке `master` опубликованы те же два коммита. [Критерии и подтверждения](REQUIREMENTS_TRACEABILITY.md), [история GitHub](https://github.com/alXiMiK21/SupportRequestsAI/commits/master/).
+Для проверки A5 доступны три локальных коммита и датированные артефакты из таблицы. От первого до последнего коммита прошло 24 дня 14 часов 19 минут. В опубликованной ветке `master` доступны первые два коммита, между ними 24 дня 2 часа 36 минут. [Критерии и подтверждения](REQUIREMENTS_TRACEABILITY.md), [история GitHub](https://github.com/alXiMiK21/SupportRequestsAI/commits/master/).
 
 ## Команды проверки
 
@@ -36,9 +37,10 @@
 git log --all --format='%H %T %aI %cI %s'
 git reflog --all --date=iso-strict
 git fsck --full --no-reflogs --no-progress
-git diff --stat 3968888 803c3d7
+git diff --stat 3968888 d57074e
 sha256sum ./*.zip
 git show 3968888:notebooks/main_experiment.ipynb | sha256sum
 git show 803c3d7:notebooks/main_experiment.ipynb | sha256sum
 git show 803c3d7:experiments/followup_local_cpu_int8/results/test_runs.json | sha256sum
+git show d57074e:experiments/followup_t4/results/test_runs.json | sha256sum
 ```
